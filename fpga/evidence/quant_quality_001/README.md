@@ -21,4 +21,15 @@ The 30-image pilot completed (`evaluation_pilot_2pc.json`). Mean absolute top-k 
 
 ## Second result: 20 normal calibration images per category
 
-The 300-image normal training calibration completed. Archive SHA256: `81d7e71e72f26dbf18534504f848c39c27ed635114c42f0838dfff92fdf2e69d`. On the same fixed 30-image pilot (`evaluation_pilot_20pc.json`), mean absolute top-k score change was 0.1403 and maximum 0.3405. Frozen-threshold disagreements increased to 12/30; the quantized path matched the known label on 15/30. Thus simply increasing this calibration sample did not resolve the drift. The overnight full-test evaluation will characterize the failure on all 1,725 images; it is not a claim that the 20pc model is usable.
+The 300-image normal training calibration completed. Archive SHA256: `81d7e71e72f26dbf18534504f848c39c27ed635114c42f0838dfff92fdf2e69d`. On the same fixed 30-image pilot (`evaluation_pilot_20pc.json`), mean absolute top-k score change was 0.1403 and maximum 0.3405. Frozen-threshold disagreements increased to 12/30; the quantized path matched the known label on 15/30. Thus simply increasing this calibration sample did not resolve the drift. The full-test result below confirms the 20pc model is unusable with the frozen float thresholds.
+
+## Full held-out test result: 20pc model
+
+The overnight evaluation completed all 15 categories and all 1,725 labelled test images. `full_eval_20pc_summary.json` records the per-category report hashes and aggregates; raw per-image reports remain outside Git under `C:\AMDDesignTools\Downloads\fpga_dpu_model_prep_001\quantized\full_eval_20pc`.
+
+- Macro-average image AUROC: float **0.9708**, quantized **0.8516**. The largest drops were pill (0.960 to 0.448) and screw (0.795 to 0.404).
+- With the unchanged float thresholds, **all 467 good images were rejected** by the quantized path. The float path passed 393/467. All 1,258 defect images were rejected by the quantized path; that alone is not useful when every good image is also rejected.
+- 416/1,725 decisions changed, all from float-normal to quantized-anomalous (393 good and 23 defect images). No decision changed in the opposite direction.
+- The mean per-image absolute difference across all normalized patch-feature components was 0.0108. Small per-component changes can still change nearest-bank distances and threshold decisions.
+
+**Conclusion:** this 20pc quantized candidate does not meet the detector-quality requirement. Do not promote it to the board design as a validated model. Investigate feature quantization and score calibration with a separate validation split, then repeat all-category held-out evaluation without tuning on the test images. The full test report is an outcome, not a license to select a threshold on that same test set.

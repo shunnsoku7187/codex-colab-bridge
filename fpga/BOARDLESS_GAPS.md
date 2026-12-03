@@ -1,6 +1,6 @@
 # Boardless completion gaps
 
-Status: 2026-11-26. Target: Ultra96-V2 (`xczu3eg-sbva484-1-i`), shared CNN on a PL DPU. Source of truth for the research claim: `docs/RESEARCH_HANDOFF.md` and `results/mvtec_patchcore_kcenter_default_system_compare_002_summary.json`.
+Status: 2026-12-03. Target: Ultra96-V2 (`xczu3eg-sbva484-1-i`), shared CNN on a PL DPU. Source of truth for the research claim: `docs/RESEARCH_HANDOFF.md` and `results/mvtec_patchcore_kcenter_default_system_compare_002_summary.json`.
 
 ## Present
 
@@ -8,6 +8,7 @@ Status: 2026-11-26. Target: Ultra96-V2 (`xczu3eg-sbva484-1-i`), shared CNN on a 
 - Vivado/Vitis 2023.1 and Vitis AI 3.5 CPU container are installed. DPUCZDX8G B512 was synthesized alone and in a PS+DPU base design. The latter used 34,443 LUT, 42,776 registers, 72 BRAM tiles, and 134 DSP at synthesis. The same PS+DPU base routed with WNS +4.706 ns but 98 warning-level DRC findings; this is a component capacity/timing check, not a full-system result.
 - A shared WideResNet50-2 feature extractor was quantized with 30 normal training images and compiled for B512 as a toolchain check. Its first compiled graph exposed only one of two needed intermediate outputs. The small calibration set does not establish detection accuracy.
 - The packed-output revision exposes both feature maps. A 15-normal-image comparison found lowest float/quantized cosine similarity 0.9369 for layer 1 and 0.8442 for layer 2. These measurements expose drift; they are not detection-accuracy acceptance results.
+- Full test evaluation now covers all 1,725 images in 15 categories with the selected K=3000 float banks. The 20-normal-images-per-category quantized CNN candidate failed quality: macro AUROC 0.8516 versus float 0.9708, and all 467 good images were rejected under the frozen float thresholds. See `evidence/quant_quality_001/full_eval_20pc_summary.json`. This is an observed failure, not phase-1 completion.
 - Generated-HDL checks found the expected ID/LOCK zero-extension and padding at five sites. AXI USER and overlapping transaction behavior remain unverified.
 - A self-checking synthetic simulation of category bank/profile register switching and scalar signed-int8 squared-L2 nearest-neighbor search (`sim/tb_profiled_nn_scalar.v`).
 - A target-part Vivado synthesis/implementation script (`vivado/implement_profiled_nn.tcl`).
@@ -20,7 +21,7 @@ Status: 2026-11-26. Target: Ultra96-V2 (`xczu3eg-sbva484-1-i`), shared CNN on a 
 | Input or work | Why it is needed | Evidence required |
 |---|---|---|
 | Full-image DPU input and feature export | MVTec images and model weights are available outside Git, but both intermediate outputs and all-patch numerical matching remain unverified | Source/weight hashes, preprocessing contract, both layer outputs and all-patch test vectors |
-| Numeric contract | Floating-point PatchCore result cannot be assumed to survive int8 conversion | Scaling/zero-point, rounding/saturation, distance accumulator width, score aggregation, threshold rule; software-vs-hardware score/error report |
+| Numeric contract and quality | Full test scores were produced, and the current 20pc quantized model failed the frozen-threshold quality check | Diagnose quantization/feature-score drift, select calibration/thresholds on training or validation data only, then rerun all-category held-out quality and software-vs-hardware score/error checks |
 | Shared CNN on PL DPU | The RTL starts after feature extraction; B512 IP and a first compiled model passed isolated checks, but the complete data path is unproved | Resolve AXI width warnings, verify the packed feature outputs numerically, integrate DPU and NN, and account for latency/resources |
 | 64-lane or chosen parallel NN engine | Scalar prototype does not test the paper's 64-dimension/cycle estimate | Cycle-accurate RTL, randomized oracle tests, post-route timing/resource report |
 | Complete profile controller | The prototype changes base/count/dimension for one patch only | Layer/grid/top-k/threshold configuration, multi-patch image sequencing, switching between images, invalid/busy/reset behavior |
