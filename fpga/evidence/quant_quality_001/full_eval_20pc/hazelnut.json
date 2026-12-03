@@ -1,0 +1,1013 @@
+{
+  "category": "hazelnut",
+  "scope": "all materialized test images, selected K=3000 float bank, 20pc-quantized CNN, unchanged frozen threshold",
+  "bank_raw_sha256": "78c3646553bdb874ca6a287c5f85982d447bf42847242f43732af18700c5d1d0",
+  "threshold": 0.640482,
+  "image_count": 110,
+  "good_count": 40,
+  "defect_count": 70,
+  "float_quality": {
+    "image_auroc": 0.9992857142857143,
+    "good_pass_rate": 1.0,
+    "false_pass_rate_defect": 0.014285714285714285
+  },
+  "quant_quality": {
+    "image_auroc": 0.8464285714285714,
+    "good_pass_rate": 0.0,
+    "false_pass_rate_defect": 0.0
+  },
+  "score_mean_abs_delta": 0.07940773638811978,
+  "decision_disagreements": 41,
+  "rows": [
+    {
+      "image": "images/crack/hazelnut_000000_52689017cce1.png",
+      "image_sha256": "f665cadf214a877819b78892cd7c5517b4e29775a58d47e8c5987618c1eb375f",
+      "label": 1,
+      "float_topk": 0.6478796601295471,
+      "quant_topk": 0.735005795955658,
+      "patch_mean_abs_delta": 0.014263786375522614,
+      "patch_max_abs_delta": 0.33968085050582886
+    },
+    {
+      "image": "images/crack/hazelnut_000001_a4a4c9137e54.png",
+      "image_sha256": "c6079ab363e34f2425024144956db0f2b210ddd09826a75f7f3d50072d8cafc3",
+      "label": 1,
+      "float_topk": 0.6613601446151733,
+      "quant_topk": 0.7272846698760986,
+      "patch_mean_abs_delta": 0.01412538718432188,
+      "patch_max_abs_delta": 0.3273673355579376
+    },
+    {
+      "image": "images/crack/hazelnut_000002_76f6c7957341.png",
+      "image_sha256": "652d1a9381aaa46b6bb6cb5311e7562afcbb30e863539cc8ffca65abe5c4583c",
+      "label": 1,
+      "float_topk": 0.7182965874671936,
+      "quant_topk": 0.7603751420974731,
+      "patch_mean_abs_delta": 0.014689339324831963,
+      "patch_max_abs_delta": 0.3316664695739746
+    },
+    {
+      "image": "images/crack/hazelnut_000003_a7cb8e21ef0a.png",
+      "image_sha256": "2fe2eb104c4763f66aaf4deb82cb4be993b43d4a20dd696ef3015399f30ea5b9",
+      "label": 1,
+      "float_topk": 0.6614261269569397,
+      "quant_topk": 0.7393860816955566,
+      "patch_mean_abs_delta": 0.014675924554467201,
+      "patch_max_abs_delta": 0.32676106691360474
+    },
+    {
+      "image": "images/crack/hazelnut_000004_088567143c50.png",
+      "image_sha256": "3729d9f5d43a8057ca5fe9b29862164f4f5bce842c98f6dfdaaefb2e0edf39bd",
+      "label": 1,
+      "float_topk": 0.686346709728241,
+      "quant_topk": 0.7376852035522461,
+      "patch_mean_abs_delta": 0.014347425661981106,
+      "patch_max_abs_delta": 0.33494657278060913
+    },
+    {
+      "image": "images/crack/hazelnut_000005_7c4fe6ead636.png",
+      "image_sha256": "61cd7de69fac78944059a79e73233d3cba5c731f5937ca689721c15993a1b228",
+      "label": 1,
+      "float_topk": 0.7110745906829834,
+      "quant_topk": 0.7434366941452026,
+      "patch_mean_abs_delta": 0.014581775292754173,
+      "patch_max_abs_delta": 0.3473873734474182
+    },
+    {
+      "image": "images/crack/hazelnut_000006_039fd8e465e3.png",
+      "image_sha256": "401afa43467650441f92d1c69ad48d7a2a0f3032141adb3af51b40209a9e5e5f",
+      "label": 1,
+      "float_topk": 0.6853983402252197,
+      "quant_topk": 0.7424720525741577,
+      "patch_mean_abs_delta": 0.014489421620965004,
+      "patch_max_abs_delta": 0.3374062776565552
+    },
+    {
+      "image": "images/crack/hazelnut_000007_defb50572e33.png",
+      "image_sha256": "bef5259a7cd72c81c7843912b6e8ff04a92aa4b43818669fd42d733c6c45d36c",
+      "label": 1,
+      "float_topk": 0.6774762272834778,
+      "quant_topk": 0.7292871475219727,
+      "patch_mean_abs_delta": 0.014163545332849026,
+      "patch_max_abs_delta": 0.32259267568588257
+    },
+    {
+      "image": "images/crack/hazelnut_000008_7a687c26f620.png",
+      "image_sha256": "8181562ece7a5796536b0675a6b58a4708561b856a6a8056072d4faacd77a777",
+      "label": 1,
+      "float_topk": 0.6873728036880493,
+      "quant_topk": 0.7495698928833008,
+      "patch_mean_abs_delta": 0.013664642348885536,
+      "patch_max_abs_delta": 0.32168492674827576
+    },
+    {
+      "image": "images/crack/hazelnut_000009_ec727bb4528a.png",
+      "image_sha256": "7b22e449667817185b10758304f682af608a7416179cae743c8a752cbab1d6cb",
+      "label": 1,
+      "float_topk": 0.6785537004470825,
+      "quant_topk": 0.7379859089851379,
+      "patch_mean_abs_delta": 0.014529265463352203,
+      "patch_max_abs_delta": 0.330569863319397
+    },
+    {
+      "image": "images/crack/hazelnut_000010_ed0003f5673f.png",
+      "image_sha256": "cd972b6eaf4bb90d37e75d5f4db558b8b8887f5021514304677a350ddce1c0d5",
+      "label": 1,
+      "float_topk": 0.6809667348861694,
+      "quant_topk": 0.7384257316589355,
+      "patch_mean_abs_delta": 0.014636579900979996,
+      "patch_max_abs_delta": 0.33169829845428467
+    },
+    {
+      "image": "images/crack/hazelnut_000011_dd8ebd97af71.png",
+      "image_sha256": "d29b151e693765e17fd18383f9b7202bbfcaca7d59176ae6ddcca4a54daa7462",
+      "label": 1,
+      "float_topk": 0.7088883519172668,
+      "quant_topk": 0.7563111782073975,
+      "patch_mean_abs_delta": 0.014126786962151527,
+      "patch_max_abs_delta": 0.3333926498889923
+    },
+    {
+      "image": "images/crack/hazelnut_000012_53b5de2bbaa6.png",
+      "image_sha256": "9f3c102fdda543c30a44e9270866296cc575817befbe2961b5f88293297f2ce8",
+      "label": 1,
+      "float_topk": 0.7076607346534729,
+      "quant_topk": 0.7681002020835876,
+      "patch_mean_abs_delta": 0.013615314848721027,
+      "patch_max_abs_delta": 0.33568689227104187
+    },
+    {
+      "image": "images/crack/hazelnut_000013_35d5922f7daf.png",
+      "image_sha256": "207073ef6c4147d3e681f6b70a52dc2290a4f127e714535b8a4a291b4b28052d",
+      "label": 1,
+      "float_topk": 0.6912925243377686,
+      "quant_topk": 0.7525096535682678,
+      "patch_mean_abs_delta": 0.014585542492568493,
+      "patch_max_abs_delta": 0.32827869057655334
+    },
+    {
+      "image": "images/crack/hazelnut_000014_e675310f0f8c.png",
+      "image_sha256": "3512f5f61c755610bea7fcecfb251ba0aab01c6a12532796732985ae62af1a23",
+      "label": 1,
+      "float_topk": 0.674513578414917,
+      "quant_topk": 0.7379844188690186,
+      "patch_mean_abs_delta": 0.0147349638864398,
+      "patch_max_abs_delta": 0.3394375145435333
+    },
+    {
+      "image": "images/crack/hazelnut_000015_3fb1a79219a2.png",
+      "image_sha256": "f8551f99969876f2fa8e29356fb03185aa8bd5a62b424bdb35d648f5f5d780d0",
+      "label": 1,
+      "float_topk": 0.7218900918960571,
+      "quant_topk": 0.7747236490249634,
+      "patch_mean_abs_delta": 0.014145909808576107,
+      "patch_max_abs_delta": 0.3350726068019867
+    },
+    {
+      "image": "images/crack/hazelnut_000016_214e8991248a.png",
+      "image_sha256": "e74dffb17eb9b94219caf6c295762a210353f3c0f907f4886d9f1883898408c4",
+      "label": 1,
+      "float_topk": 0.6967229247093201,
+      "quant_topk": 0.7547805905342102,
+      "patch_mean_abs_delta": 0.014309282414615154,
+      "patch_max_abs_delta": 0.3309353291988373
+    },
+    {
+      "image": "images/crack/hazelnut_000017_1dada75d3b67.png",
+      "image_sha256": "3be6334c8b8f94f9cd6c540391e0b93a5820f15cd9c99f86f39f40de38b60003",
+      "label": 1,
+      "float_topk": 0.7075172662734985,
+      "quant_topk": 0.7608413100242615,
+      "patch_mean_abs_delta": 0.013924629427492619,
+      "patch_max_abs_delta": 0.32912999391555786
+    },
+    {
+      "image": "images/cut/hazelnut_000075_0cb44722434a.png",
+      "image_sha256": "fe708138276b19a3b5eb71873784160f2177593b16f1812c4ed02c775f8f91aa",
+      "label": 1,
+      "float_topk": 0.7161672711372375,
+      "quant_topk": 0.7471050024032593,
+      "patch_mean_abs_delta": 0.014284007251262665,
+      "patch_max_abs_delta": 0.3325290381908417
+    },
+    {
+      "image": "images/cut/hazelnut_000076_ea386b7b71f6.png",
+      "image_sha256": "9d71e55009b441e1eddb64d5eff3ae830c03282ae874e89627a3e89421477a34",
+      "label": 1,
+      "float_topk": 0.7700215578079224,
+      "quant_topk": 0.7729271650314331,
+      "patch_mean_abs_delta": 0.0144418403506279,
+      "patch_max_abs_delta": 0.33073291182518005
+    },
+    {
+      "image": "images/cut/hazelnut_000077_8ef0119b7557.png",
+      "image_sha256": "443c21b51006120ada65d3f5c590ab4462db852a57884b89ca120334a0b61fc3",
+      "label": 1,
+      "float_topk": 0.788512110710144,
+      "quant_topk": 0.798265814781189,
+      "patch_mean_abs_delta": 0.014325091615319252,
+      "patch_max_abs_delta": 0.32683202624320984
+    },
+    {
+      "image": "images/cut/hazelnut_000078_f8f265e29ecc.png",
+      "image_sha256": "d5ef6e9209d92fa3150f9398ef25095fd4fed7ba3487e9c4cdba4145bf437415",
+      "label": 1,
+      "float_topk": 0.779053270816803,
+      "quant_topk": 0.7825059294700623,
+      "patch_mean_abs_delta": 0.014101514592766762,
+      "patch_max_abs_delta": 0.33274775743484497
+    },
+    {
+      "image": "images/cut/hazelnut_000079_9ff3ea7339f7.png",
+      "image_sha256": "2a3c4aed4ca492c95e0a322431270dd082a3c06561cfee28fdb12875ae384a82",
+      "label": 1,
+      "float_topk": 0.6872252821922302,
+      "quant_topk": 0.7339586615562439,
+      "patch_mean_abs_delta": 0.014041026122868061,
+      "patch_max_abs_delta": 0.32305899262428284
+    },
+    {
+      "image": "images/cut/hazelnut_000080_9d9e07e3444f.png",
+      "image_sha256": "6ae680721655ca68d976181082f00c1cfd018a221fdb926517888ecbecc68ff8",
+      "label": 1,
+      "float_topk": 0.7224892973899841,
+      "quant_topk": 0.7694166302680969,
+      "patch_mean_abs_delta": 0.013851265422999859,
+      "patch_max_abs_delta": 0.33087196946144104
+    },
+    {
+      "image": "images/cut/hazelnut_000081_54778697aabb.png",
+      "image_sha256": "7fe512a1dffea7f596fa792357fe5744d0b17573cbed546c54be96ec34504101",
+      "label": 1,
+      "float_topk": 0.7488237619400024,
+      "quant_topk": 0.7518781423568726,
+      "patch_mean_abs_delta": 0.014442384243011475,
+      "patch_max_abs_delta": 0.33403193950653076
+    },
+    {
+      "image": "images/cut/hazelnut_000082_a09f1333cf53.png",
+      "image_sha256": "8dc4b14e26e69a1b77d19a70d0b8aa5932a4d7d5c28f612ec560fa880d314403",
+      "label": 1,
+      "float_topk": 0.6890314817428589,
+      "quant_topk": 0.7409557104110718,
+      "patch_mean_abs_delta": 0.014661403372883797,
+      "patch_max_abs_delta": 0.3409177362918854
+    },
+    {
+      "image": "images/cut/hazelnut_000083_8c7e673182de.png",
+      "image_sha256": "592934b6d1f408cdd91bda37bc8cb34e1567e539a874984db8c6b59dcbbdde84",
+      "label": 1,
+      "float_topk": 0.7055085897445679,
+      "quant_topk": 0.7498484253883362,
+      "patch_mean_abs_delta": 0.014027814380824566,
+      "patch_max_abs_delta": 0.3285191059112549
+    },
+    {
+      "image": "images/cut/hazelnut_000084_ff0ed508a4ed.png",
+      "image_sha256": "e288ffcff2aa725d424385973e2ee56780c5630fd1956ea57dd4e66d6b2bee84",
+      "label": 1,
+      "float_topk": 0.7807316780090332,
+      "quant_topk": 0.7969034910202026,
+      "patch_mean_abs_delta": 0.014430150389671326,
+      "patch_max_abs_delta": 0.3316487669944763
+    },
+    {
+      "image": "images/cut/hazelnut_000085_9565b9c367b2.png",
+      "image_sha256": "4bc1d68917dee8dbeb6f182769a26c0e169506e0b3b32ca535b9eb1a6d9b234e",
+      "label": 1,
+      "float_topk": 0.7484514713287354,
+      "quant_topk": 0.7908653020858765,
+      "patch_mean_abs_delta": 0.014400878921151161,
+      "patch_max_abs_delta": 0.3212686777114868
+    },
+    {
+      "image": "images/cut/hazelnut_000086_087a5a6653d4.png",
+      "image_sha256": "25474e4b9426bad4997bb088867c1c1387cebd4b43d977d3b0e28bc386e5aad9",
+      "label": 1,
+      "float_topk": 0.7376618385314941,
+      "quant_topk": 0.773237407207489,
+      "patch_mean_abs_delta": 0.01483066100627184,
+      "patch_max_abs_delta": 0.3372851014137268
+    },
+    {
+      "image": "images/cut/hazelnut_000087_de3cdaac7130.png",
+      "image_sha256": "15baa4d766b666f237c7d501aaf26cb6fbd2689cabc94788f579967a886a463c",
+      "label": 1,
+      "float_topk": 0.6944453120231628,
+      "quant_topk": 0.7291537523269653,
+      "patch_mean_abs_delta": 0.014515365473926067,
+      "patch_max_abs_delta": 0.3307882845401764
+    },
+    {
+      "image": "images/cut/hazelnut_000088_300cfaa5a2b7.png",
+      "image_sha256": "8bf93b44c1f3403432df819d9185e6920cd6f2af684012699a5474b0cc06689c",
+      "label": 1,
+      "float_topk": 0.7675060629844666,
+      "quant_topk": 0.8038245439529419,
+      "patch_mean_abs_delta": 0.013745182193815708,
+      "patch_max_abs_delta": 0.3414064943790436
+    },
+    {
+      "image": "images/cut/hazelnut_000089_185ec71dbc3c.png",
+      "image_sha256": "bed035bc65707f57016a4639abb16c36e3a566096e1d0c99bbf1f342b0d9df31",
+      "label": 1,
+      "float_topk": 0.6767931580543518,
+      "quant_topk": 0.7465587854385376,
+      "patch_mean_abs_delta": 0.014524666592478752,
+      "patch_max_abs_delta": 0.3311209976673126
+    },
+    {
+      "image": "images/cut/hazelnut_000090_cafabe3389c2.png",
+      "image_sha256": "35cc5ae15a738257e0b322588dce66496f853334d6cd0e047f9b842132c9034d",
+      "label": 1,
+      "float_topk": 0.7263422608375549,
+      "quant_topk": 0.7551473379135132,
+      "patch_mean_abs_delta": 0.014160350896418095,
+      "patch_max_abs_delta": 0.3378332257270813
+    },
+    {
+      "image": "images/cut/hazelnut_000091_3b0b992912dd.png",
+      "image_sha256": "60b872f7b51f5820d406a018bdb49bb8600486d9287ed1b060a94485f2f70ebe",
+      "label": 1,
+      "float_topk": 0.6975230574607849,
+      "quant_topk": 0.7305727005004883,
+      "patch_mean_abs_delta": 0.01430672500282526,
+      "patch_max_abs_delta": 0.3306523859500885
+    },
+    {
+      "image": "images/good/hazelnut_000035_2802c8e04b8c.png",
+      "image_sha256": "7ea246d303b9cb626b39f522262f6a7c155311183873a3d2ea4474d1a7d38d48",
+      "label": 0,
+      "float_topk": 0.6154063940048218,
+      "quant_topk": 0.7429023385047913,
+      "patch_mean_abs_delta": 0.0145685113966465,
+      "patch_max_abs_delta": 0.33893412351608276
+    },
+    {
+      "image": "images/good/hazelnut_000036_591add50e5b3.png",
+      "image_sha256": "72317b6a50bdb75977346df48d8daf74dd8e7fca39a175f54c0f7e4f80cb2146",
+      "label": 0,
+      "float_topk": 0.5728162527084351,
+      "quant_topk": 0.7371718287467957,
+      "patch_mean_abs_delta": 0.014288036152720451,
+      "patch_max_abs_delta": 0.33395346999168396
+    },
+    {
+      "image": "images/good/hazelnut_000037_9054cf4e9a0b.png",
+      "image_sha256": "51e452712a7299dae0487df04f9a2241a8892b6378fbca04622e09f5dbfe4b10",
+      "label": 0,
+      "float_topk": 0.5791299939155579,
+      "quant_topk": 0.7335929274559021,
+      "patch_mean_abs_delta": 0.014421725645661354,
+      "patch_max_abs_delta": 0.3337911367416382
+    },
+    {
+      "image": "images/good/hazelnut_000038_9545889e69ac.png",
+      "image_sha256": "4fc9f311c9504d4cf449a9fdc78af095c6a3c7406478eb080f17a41b66ab9784",
+      "label": 0,
+      "float_topk": 0.6019866466522217,
+      "quant_topk": 0.7258121967315674,
+      "patch_mean_abs_delta": 0.014600015245378017,
+      "patch_max_abs_delta": 0.33145883679389954
+    },
+    {
+      "image": "images/good/hazelnut_000039_bea758a86edc.png",
+      "image_sha256": "ed507964fdf0221583a7f6edede041b85ad4e4d32fa00a16294c0ad1db3d797a",
+      "label": 0,
+      "float_topk": 0.5738956332206726,
+      "quant_topk": 0.7376039028167725,
+      "patch_mean_abs_delta": 0.014687883667647839,
+      "patch_max_abs_delta": 0.33256056904792786
+    },
+    {
+      "image": "images/good/hazelnut_000040_168338d6f6db.png",
+      "image_sha256": "b20af064e7be490309d7284497f6adac0036009dc054c26faa2585ba5b4d7bdc",
+      "label": 0,
+      "float_topk": 0.5610278248786926,
+      "quant_topk": 0.7361698150634766,
+      "patch_mean_abs_delta": 0.01461473572999239,
+      "patch_max_abs_delta": 0.32941100001335144
+    },
+    {
+      "image": "images/good/hazelnut_000041_93ff8e7f1b65.png",
+      "image_sha256": "67f919b3351200b23f7566ed3bad3529bc06f844d09870788beaeef7e07a84c1",
+      "label": 0,
+      "float_topk": 0.6270347833633423,
+      "quant_topk": 0.7376238703727722,
+      "patch_mean_abs_delta": 0.014335120096802711,
+      "patch_max_abs_delta": 0.3280404210090637
+    },
+    {
+      "image": "images/good/hazelnut_000042_f2d7aafede01.png",
+      "image_sha256": "737c74a5ac8391f15572ccd5af178d1b1554fc22d91a7fe9e003b372d57a6699",
+      "label": 0,
+      "float_topk": 0.5717383623123169,
+      "quant_topk": 0.7267044186592102,
+      "patch_mean_abs_delta": 0.014318023808300495,
+      "patch_max_abs_delta": 0.32410916686058044
+    },
+    {
+      "image": "images/good/hazelnut_000043_502376013795.png",
+      "image_sha256": "01fa09d040972f51df218213f4f0d0000c0e7c40540f96ff51d1aa0028b4fad0",
+      "label": 0,
+      "float_topk": 0.5709680318832397,
+      "quant_topk": 0.7286684513092041,
+      "patch_mean_abs_delta": 0.014306535944342613,
+      "patch_max_abs_delta": 0.33106788992881775
+    },
+    {
+      "image": "images/good/hazelnut_000044_b03219a597d1.png",
+      "image_sha256": "2a24c5809de3340db338420ad9a53e4878e7a7393e9d29b97e45a0bfb03a3501",
+      "label": 0,
+      "float_topk": 0.6019123792648315,
+      "quant_topk": 0.7294589281082153,
+      "patch_mean_abs_delta": 0.014364337548613548,
+      "patch_max_abs_delta": 0.3384697735309601
+    },
+    {
+      "image": "images/good/hazelnut_000045_bf87e84a116a.png",
+      "image_sha256": "38bfab2c77df4a3ad490131e34135a95df64481b4a7df12c14b6add690931534",
+      "label": 0,
+      "float_topk": 0.5763534307479858,
+      "quant_topk": 0.7293673157691956,
+      "patch_mean_abs_delta": 0.014251100830733776,
+      "patch_max_abs_delta": 0.3373580276966095
+    },
+    {
+      "image": "images/good/hazelnut_000046_89cf69c9d82e.png",
+      "image_sha256": "cc1f1b6ab80c3ff56d7af70c8d8c6ea19be3c327ca9395ebfcc6782b3bfd68e8",
+      "label": 0,
+      "float_topk": 0.5500454306602478,
+      "quant_topk": 0.7368378043174744,
+      "patch_mean_abs_delta": 0.013840646483004093,
+      "patch_max_abs_delta": 0.33410659432411194
+    },
+    {
+      "image": "images/good/hazelnut_000047_df145d9c0d2b.png",
+      "image_sha256": "50677406b40383a290da12a4be8c7cabf98488680b59cef6a421568b59cd09a1",
+      "label": 0,
+      "float_topk": 0.5646039247512817,
+      "quant_topk": 0.7336418032646179,
+      "patch_mean_abs_delta": 0.014289510436356068,
+      "patch_max_abs_delta": 0.3393637537956238
+    },
+    {
+      "image": "images/good/hazelnut_000048_18186c3faeaf.png",
+      "image_sha256": "2259fe152efa4fce910bfe6f21fb35fc5f0faebc54c1eedc6c1969f9a4a52bc7",
+      "label": 0,
+      "float_topk": 0.6065719127655029,
+      "quant_topk": 0.7346852421760559,
+      "patch_mean_abs_delta": 0.014000732451677322,
+      "patch_max_abs_delta": 0.33315324783325195
+    },
+    {
+      "image": "images/good/hazelnut_000049_02eeb78a13e9.png",
+      "image_sha256": "bda422a4571c2c219fc7390e28caf4cddcee0f75f342a6f71c24b934333a1ece",
+      "label": 0,
+      "float_topk": 0.5749262571334839,
+      "quant_topk": 0.7409517168998718,
+      "patch_mean_abs_delta": 0.014115178026258945,
+      "patch_max_abs_delta": 0.3323562741279602
+    },
+    {
+      "image": "images/good/hazelnut_000050_4074ec1affff.png",
+      "image_sha256": "cf4e2ddcf67bdcea344ab8e45716b6824bdbe4a25f0bf3d1183759ed6936a20a",
+      "label": 0,
+      "float_topk": 0.5792379379272461,
+      "quant_topk": 0.7511469721794128,
+      "patch_mean_abs_delta": 0.014358154498040676,
+      "patch_max_abs_delta": 0.3444935083389282
+    },
+    {
+      "image": "images/good/hazelnut_000051_e254ffb6b849.png",
+      "image_sha256": "721d42b840c6bb053544007898a1ea95e37179e8ae4166bd9974e897fc9413f9",
+      "label": 0,
+      "float_topk": 0.5895523428916931,
+      "quant_topk": 0.7447687387466431,
+      "patch_mean_abs_delta": 0.014426538720726967,
+      "patch_max_abs_delta": 0.33239617943763733
+    },
+    {
+      "image": "images/good/hazelnut_000052_efcfcc9f04e2.png",
+      "image_sha256": "1ab40d30d6b84cb827f2c4cbe2da1fe1c1777bef0988423173021d18f0710738",
+      "label": 0,
+      "float_topk": 0.6373933553695679,
+      "quant_topk": 0.739999532699585,
+      "patch_mean_abs_delta": 0.014455628581345081,
+      "patch_max_abs_delta": 0.3320920467376709
+    },
+    {
+      "image": "images/good/hazelnut_000053_dbe1c3dee6ca.png",
+      "image_sha256": "8cfcd0e54642c1eebc6bae8f3538d1399b413c74d68099728372f33a37958aed",
+      "label": 0,
+      "float_topk": 0.5645964741706848,
+      "quant_topk": 0.7304720878601074,
+      "patch_mean_abs_delta": 0.014544333331286907,
+      "patch_max_abs_delta": 0.32830071449279785
+    },
+    {
+      "image": "images/good/hazelnut_000054_50e51e41333e.png",
+      "image_sha256": "7f0aa6fedf570df8c78ea9bb56818a3ee22d27eecf9d625daf11c084058dd894",
+      "label": 0,
+      "float_topk": 0.590350329875946,
+      "quant_topk": 0.7387039661407471,
+      "patch_mean_abs_delta": 0.014769971370697021,
+      "patch_max_abs_delta": 0.3367674946784973
+    },
+    {
+      "image": "images/good/hazelnut_000055_b4243939843b.png",
+      "image_sha256": "2a0267ebfad1c66fa27f58883f229db27272cfc14f9aab66dd18db02a735f0b8",
+      "label": 0,
+      "float_topk": 0.5754996538162231,
+      "quant_topk": 0.7213442921638489,
+      "patch_mean_abs_delta": 0.014247158542275429,
+      "patch_max_abs_delta": 0.3319266438484192
+    },
+    {
+      "image": "images/good/hazelnut_000056_1885ab87dc65.png",
+      "image_sha256": "9e9a1c4f039e55aa33f8a89b47fb8ea093bd7228aaf7c78e4eec1ea330a527e7",
+      "label": 0,
+      "float_topk": 0.5691163539886475,
+      "quant_topk": 0.7271360754966736,
+      "patch_mean_abs_delta": 0.014815166592597961,
+      "patch_max_abs_delta": 0.3366275429725647
+    },
+    {
+      "image": "images/good/hazelnut_000057_b45eabcb202a.png",
+      "image_sha256": "f7942a99672db14ff4d5bc23549a3dac18984c07e8d8f4465fb018f7668f2bf2",
+      "label": 0,
+      "float_topk": 0.6088029146194458,
+      "quant_topk": 0.7365809679031372,
+      "patch_mean_abs_delta": 0.014375059865415096,
+      "patch_max_abs_delta": 0.3325338661670685
+    },
+    {
+      "image": "images/good/hazelnut_000058_b0e4df246388.png",
+      "image_sha256": "52db10f67fe784a4b7accc23b4776cfad45068b7853a7fe8df218fb723685a73",
+      "label": 0,
+      "float_topk": 0.5645582675933838,
+      "quant_topk": 0.7201398611068726,
+      "patch_mean_abs_delta": 0.01422689389437437,
+      "patch_max_abs_delta": 0.3304341733455658
+    },
+    {
+      "image": "images/good/hazelnut_000059_b47dbe6b6ddc.png",
+      "image_sha256": "69ff3b5ce835d68b2fce1c373ef23545701210756c314155bf456afd84c9f82e",
+      "label": 0,
+      "float_topk": 0.5721041560173035,
+      "quant_topk": 0.7273274064064026,
+      "patch_mean_abs_delta": 0.014555848203599453,
+      "patch_max_abs_delta": 0.34330108761787415
+    },
+    {
+      "image": "images/good/hazelnut_000060_d833e36defad.png",
+      "image_sha256": "e12c6f6f9f59752b74393c8db326c124ccf49e212dc191a2095a967d65f589a4",
+      "label": 0,
+      "float_topk": 0.5552927851676941,
+      "quant_topk": 0.7277421951293945,
+      "patch_mean_abs_delta": 0.014776157215237617,
+      "patch_max_abs_delta": 0.33269330859184265
+    },
+    {
+      "image": "images/good/hazelnut_000061_568591fa967d.png",
+      "image_sha256": "18e02b911699fbb19921f9000d5fb85f2a3e58483d0c12fd3dc2118456b02cec",
+      "label": 0,
+      "float_topk": 0.6114032864570618,
+      "quant_topk": 0.7389087677001953,
+      "patch_mean_abs_delta": 0.014678237028419971,
+      "patch_max_abs_delta": 0.3325262665748596
+    },
+    {
+      "image": "images/good/hazelnut_000062_d33c60c53fd2.png",
+      "image_sha256": "085c75a120fd1037a1547e286930b8411202c8e1f30a3f96ad04b41708a5fc8d",
+      "label": 0,
+      "float_topk": 0.576790988445282,
+      "quant_topk": 0.7327801585197449,
+      "patch_mean_abs_delta": 0.014536536298692226,
+      "patch_max_abs_delta": 0.3343697786331177
+    },
+    {
+      "image": "images/good/hazelnut_000063_7fc24d2d2522.png",
+      "image_sha256": "d27e528bb8bbfb789a830e4898dc7a4f95f5e10306c29433815f002675fe0ebd",
+      "label": 0,
+      "float_topk": 0.5640829801559448,
+      "quant_topk": 0.7305967807769775,
+      "patch_mean_abs_delta": 0.014341786503791809,
+      "patch_max_abs_delta": 0.33735358715057373
+    },
+    {
+      "image": "images/good/hazelnut_000064_588ad9da7f47.png",
+      "image_sha256": "e58748f604867f0b9bd2643053868ab63fa261e1c1b10d7522399447e0c9fa3c",
+      "label": 0,
+      "float_topk": 0.5666056275367737,
+      "quant_topk": 0.7371231913566589,
+      "patch_mean_abs_delta": 0.014829341322183609,
+      "patch_max_abs_delta": 0.332955539226532
+    },
+    {
+      "image": "images/good/hazelnut_000065_c1ded60e49da.png",
+      "image_sha256": "0d77df89c3503fd127bcaf43d14959e4acab05e1dfa57f9fb76b4d3b80cfafa0",
+      "label": 0,
+      "float_topk": 0.5712928175926208,
+      "quant_topk": 0.7507665157318115,
+      "patch_mean_abs_delta": 0.014632132835686207,
+      "patch_max_abs_delta": 0.33297809958457947
+    },
+    {
+      "image": "images/good/hazelnut_000066_855303fa459d.png",
+      "image_sha256": "3872551c07e527302b6e6f70b3c486f01e26eab1c5325624b3424b1357d486d9",
+      "label": 0,
+      "float_topk": 0.560215950012207,
+      "quant_topk": 0.7451881766319275,
+      "patch_mean_abs_delta": 0.013812399469316006,
+      "patch_max_abs_delta": 0.3261585235595703
+    },
+    {
+      "image": "images/good/hazelnut_000067_749c39d4c062.png",
+      "image_sha256": "220f08aca40ccacddaa99d101fcf0c8a87d551fb257fa504905f7220757629bd",
+      "label": 0,
+      "float_topk": 0.5975746512413025,
+      "quant_topk": 0.7318320274353027,
+      "patch_mean_abs_delta": 0.014058133587241173,
+      "patch_max_abs_delta": 0.3241385817527771
+    },
+    {
+      "image": "images/good/hazelnut_000068_b210b3f841d6.png",
+      "image_sha256": "657979ac1c8abefbfcae5c741a07d5f76987244395c97d203a4562881769327e",
+      "label": 0,
+      "float_topk": 0.5782788991928101,
+      "quant_topk": 0.7424861788749695,
+      "patch_mean_abs_delta": 0.014313018880784512,
+      "patch_max_abs_delta": 0.3301408290863037
+    },
+    {
+      "image": "images/good/hazelnut_000069_0e9a6f01475d.png",
+      "image_sha256": "ce0588f121e3c3aa4a4c992eaae194dd92f761d295caeb635e9c5bdef2ea606c",
+      "label": 0,
+      "float_topk": 0.5774785876274109,
+      "quant_topk": 0.7323676943778992,
+      "patch_mean_abs_delta": 0.013972432352602482,
+      "patch_max_abs_delta": 0.33639565110206604
+    },
+    {
+      "image": "images/good/hazelnut_000070_7d19434382ea.png",
+      "image_sha256": "382b3982a1e299ae301be95e44798ad8b4b8ae8d5c8fe8617a391b5bcaf0cd5c",
+      "label": 0,
+      "float_topk": 0.6117022037506104,
+      "quant_topk": 0.7456136345863342,
+      "patch_mean_abs_delta": 0.014375492930412292,
+      "patch_max_abs_delta": 0.3387981355190277
+    },
+    {
+      "image": "images/good/hazelnut_000071_bbd3ce706a69.png",
+      "image_sha256": "0da1afe037151d87de5a73f7818553722c5d5dc885e7d4c6585998e324d0c86f",
+      "label": 0,
+      "float_topk": 0.5833056569099426,
+      "quant_topk": 0.735378086566925,
+      "patch_mean_abs_delta": 0.014516258612275124,
+      "patch_max_abs_delta": 0.326412558555603
+    },
+    {
+      "image": "images/good/hazelnut_000072_222daf841f74.png",
+      "image_sha256": "e7537257c50758e197f6ee1e3fb117017ac3c6011caa5e76ef6203deaea82ef8",
+      "label": 0,
+      "float_topk": 0.6330040693283081,
+      "quant_topk": 0.7360091805458069,
+      "patch_mean_abs_delta": 0.014268748462200165,
+      "patch_max_abs_delta": 0.33283528685569763
+    },
+    {
+      "image": "images/good/hazelnut_000073_93eb06f75c4c.png",
+      "image_sha256": "d61a0d8da0039219bf69ee15ab04c7c1ad60abb4bcb5d0f6d43ddbd52d5cc24c",
+      "label": 0,
+      "float_topk": 0.5887104868888855,
+      "quant_topk": 0.7471941113471985,
+      "patch_mean_abs_delta": 0.014512217603623867,
+      "patch_max_abs_delta": 0.3400644063949585
+    },
+    {
+      "image": "images/good/hazelnut_000074_0c7c1b6672df.png",
+      "image_sha256": "7cf1de2aff77d069bf2fdd747195cd55fac117c9607f9bb2b5e8e2c993072b90",
+      "label": 0,
+      "float_topk": 0.5864323973655701,
+      "quant_topk": 0.7257869243621826,
+      "patch_mean_abs_delta": 0.014424484223127365,
+      "patch_max_abs_delta": 0.34251701831817627
+    },
+    {
+      "image": "images/hole/hazelnut_000092_3cb20022a955.png",
+      "image_sha256": "ba0a3d1c2a118c3274b9520847bb8be879d29f265448c893d3a18f391b4d3f27",
+      "label": 1,
+      "float_topk": 0.775256872177124,
+      "quant_topk": 0.7965008020401001,
+      "patch_mean_abs_delta": 0.014186397194862366,
+      "patch_max_abs_delta": 0.3360467851161957
+    },
+    {
+      "image": "images/hole/hazelnut_000093_70708a098a2f.png",
+      "image_sha256": "ed65978cc5d8a241b8fb57aa11fa14b6f01c40a2a9c6c53937dd48307068f375",
+      "label": 1,
+      "float_topk": 0.6277466416358948,
+      "quant_topk": 0.7382775545120239,
+      "patch_mean_abs_delta": 0.014477607794106007,
+      "patch_max_abs_delta": 0.3388286828994751
+    },
+    {
+      "image": "images/hole/hazelnut_000094_bd9eff531b35.png",
+      "image_sha256": "1d5f38034f72b66a604762978c494d50b0b09fa52263263a969bd33c3ea46a26",
+      "label": 1,
+      "float_topk": 0.6671513915061951,
+      "quant_topk": 0.7370811104774475,
+      "patch_mean_abs_delta": 0.014390941709280014,
+      "patch_max_abs_delta": 0.3375910520553589
+    },
+    {
+      "image": "images/hole/hazelnut_000095_04c83c859f19.png",
+      "image_sha256": "683b4674c8f795cd0ebcafd374bc70a92fafc2fbf2895c4fd866f0bcf51ba0be",
+      "label": 1,
+      "float_topk": 0.7683351635932922,
+      "quant_topk": 0.7963687777519226,
+      "patch_mean_abs_delta": 0.014786398969590664,
+      "patch_max_abs_delta": 0.33859512209892273
+    },
+    {
+      "image": "images/hole/hazelnut_000096_50112bc93033.png",
+      "image_sha256": "25b5dc2122baf626fc1da036ee2881219b54d3ee784f4a31a39604e0117432c4",
+      "label": 1,
+      "float_topk": 0.7432472705841064,
+      "quant_topk": 0.8091186285018921,
+      "patch_mean_abs_delta": 0.014802991412580013,
+      "patch_max_abs_delta": 0.32931458950042725
+    },
+    {
+      "image": "images/hole/hazelnut_000097_b5befaad3eea.png",
+      "image_sha256": "80070940cdc0e4bf1087f005627fb2b20c9f4148b95752d4f8933e1e72d2f925",
+      "label": 1,
+      "float_topk": 0.7331920266151428,
+      "quant_topk": 0.7612112760543823,
+      "patch_mean_abs_delta": 0.014878681860864162,
+      "patch_max_abs_delta": 0.3367317318916321
+    },
+    {
+      "image": "images/hole/hazelnut_000098_37d89a04613c.png",
+      "image_sha256": "db47d243c37a28640622917139761bf25b13e09d1e3cf6afdb30d3c3f7c5457a",
+      "label": 1,
+      "float_topk": 0.7126580476760864,
+      "quant_topk": 0.7438194751739502,
+      "patch_mean_abs_delta": 0.014732345007359982,
+      "patch_max_abs_delta": 0.3332933187484741
+    },
+    {
+      "image": "images/hole/hazelnut_000099_e63a49c9a96f.png",
+      "image_sha256": "a33a83ba92604aa29835ca62e66d26aa9e83de0a731a7eb0b3563f34ce76c8c7",
+      "label": 1,
+      "float_topk": 0.7268252968788147,
+      "quant_topk": 0.7546897530555725,
+      "patch_mean_abs_delta": 0.014505541883409023,
+      "patch_max_abs_delta": 0.3280446529388428
+    },
+    {
+      "image": "images/hole/hazelnut_000100_5d6dab0f20d5.png",
+      "image_sha256": "584f86f40b9ab98e42d4d1c5ccce40588da8bd1818ec82d39f8aba9150e269bd",
+      "label": 1,
+      "float_topk": 0.7344568371772766,
+      "quant_topk": 0.7801403403282166,
+      "patch_mean_abs_delta": 0.014804551377892494,
+      "patch_max_abs_delta": 0.3317594826221466
+    },
+    {
+      "image": "images/hole/hazelnut_000101_f34efcb0a8bf.png",
+      "image_sha256": "0b2fc45680cc822b839c781af97f31c30a08ad413ebcbba0dbb403b5392b96f3",
+      "label": 1,
+      "float_topk": 0.7181828618049622,
+      "quant_topk": 0.7849189043045044,
+      "patch_mean_abs_delta": 0.014581912197172642,
+      "patch_max_abs_delta": 0.3383167088031769
+    },
+    {
+      "image": "images/hole/hazelnut_000102_114e9a8c745b.png",
+      "image_sha256": "f328867154f1d6de916f682b58fae27b4a048db0b0cbdc17ffe3cc514496569c",
+      "label": 1,
+      "float_topk": 0.6486474871635437,
+      "quant_topk": 0.7447524070739746,
+      "patch_mean_abs_delta": 0.014760760590434074,
+      "patch_max_abs_delta": 0.3376696705818176
+    },
+    {
+      "image": "images/hole/hazelnut_000103_e1d56a382570.png",
+      "image_sha256": "c0b6249f7e63bfab1da6abea1ef727ab6a49ea0cff6974a3188dfeacf7fac5ad",
+      "label": 1,
+      "float_topk": 0.7159163951873779,
+      "quant_topk": 0.7431467175483704,
+      "patch_mean_abs_delta": 0.01466116588562727,
+      "patch_max_abs_delta": 0.3441918194293976
+    },
+    {
+      "image": "images/hole/hazelnut_000104_810b0a849858.png",
+      "image_sha256": "c79c2c3db05a630b65837cacffd86e440ba613c0304f1e0870b882aa3c381f00",
+      "label": 1,
+      "float_topk": 0.8294155597686768,
+      "quant_topk": 0.8232566714286804,
+      "patch_mean_abs_delta": 0.014397609047591686,
+      "patch_max_abs_delta": 0.35506749153137207
+    },
+    {
+      "image": "images/hole/hazelnut_000105_d40a58a4a9aa.png",
+      "image_sha256": "ab9399b47fba555b2f8b254674e60a775c69caaee7723e7ad371d57f0de04e68",
+      "label": 1,
+      "float_topk": 0.6943246126174927,
+      "quant_topk": 0.7527035474777222,
+      "patch_mean_abs_delta": 0.014348156750202179,
+      "patch_max_abs_delta": 0.3309340476989746
+    },
+    {
+      "image": "images/hole/hazelnut_000106_60c143a99a46.png",
+      "image_sha256": "5d4a788e3c450d8496d6d700482e95b0bb76fb4457b3d6bfa15a37169694e1be",
+      "label": 1,
+      "float_topk": 0.7215700149536133,
+      "quant_topk": 0.772977352142334,
+      "patch_mean_abs_delta": 0.014330160804092884,
+      "patch_max_abs_delta": 0.3390748202800751
+    },
+    {
+      "image": "images/hole/hazelnut_000107_86025d92469a.png",
+      "image_sha256": "76cbc619b0cf27783c3e271b886bcbee55177ccb101df7997549be0f1931dd84",
+      "label": 1,
+      "float_topk": 0.70565265417099,
+      "quant_topk": 0.7567370533943176,
+      "patch_mean_abs_delta": 0.014572132378816605,
+      "patch_max_abs_delta": 0.33484482765197754
+    },
+    {
+      "image": "images/hole/hazelnut_000108_3db1a68f5213.png",
+      "image_sha256": "ab90a324472d93e1d61404c6c7fefe5e7eee5cdcf047cc790a47981a570b8751",
+      "label": 1,
+      "float_topk": 0.7195788025856018,
+      "quant_topk": 0.7352617383003235,
+      "patch_mean_abs_delta": 0.014790166169404984,
+      "patch_max_abs_delta": 0.33636656403541565
+    },
+    {
+      "image": "images/hole/hazelnut_000109_a6abb2f0e041.png",
+      "image_sha256": "f54ffdf29d89360b2197ea869252f71aa795fe40d64d315873873c51163a4203",
+      "label": 1,
+      "float_topk": 0.7169708013534546,
+      "quant_topk": 0.7550472617149353,
+      "patch_mean_abs_delta": 0.014879484660923481,
+      "patch_max_abs_delta": 0.3466825485229492
+    },
+    {
+      "image": "images/print/hazelnut_000018_8a8007938069.png",
+      "image_sha256": "4a5ca60d63054ebc003e7b30350f2c31e5e31e6571695757c1961484dda6e486",
+      "label": 1,
+      "float_topk": 0.8057162165641785,
+      "quant_topk": 0.787925660610199,
+      "patch_mean_abs_delta": 0.013620738871395588,
+      "patch_max_abs_delta": 0.3316623866558075
+    },
+    {
+      "image": "images/print/hazelnut_000019_228700eeb5f1.png",
+      "image_sha256": "dec021af4ed80cefceb89635b2c2cfaa4e6d6f36d41e59ee3626dc9a1bdb1a9d",
+      "label": 1,
+      "float_topk": 0.7338366508483887,
+      "quant_topk": 0.7457956671714783,
+      "patch_mean_abs_delta": 0.014454206451773643,
+      "patch_max_abs_delta": 0.33287134766578674
+    },
+    {
+      "image": "images/print/hazelnut_000020_3a0d75df2178.png",
+      "image_sha256": "1a57bdf4787bb178ed0f1dcb6e6ae414b59097f7ccc070bfcd50215f79e7277c",
+      "label": 1,
+      "float_topk": 0.7124818563461304,
+      "quant_topk": 0.7305651903152466,
+      "patch_mean_abs_delta": 0.014333362691104412,
+      "patch_max_abs_delta": 0.32967960834503174
+    },
+    {
+      "image": "images/print/hazelnut_000021_8481a55dd8ea.png",
+      "image_sha256": "756bfb80321b6bc63240f6c4163b9b839e900a78096bd3c5c17256066a8132a2",
+      "label": 1,
+      "float_topk": 0.7151583433151245,
+      "quant_topk": 0.7306145429611206,
+      "patch_mean_abs_delta": 0.014426611363887787,
+      "patch_max_abs_delta": 0.34734976291656494
+    },
+    {
+      "image": "images/print/hazelnut_000022_c2f8590c77aa.png",
+      "image_sha256": "4b56c666d276f6e707a04709f7480ffea20936f0fe6debc3dc5a8fb9d9b50982",
+      "label": 1,
+      "float_topk": 0.7629029154777527,
+      "quant_topk": 0.7671549320220947,
+      "patch_mean_abs_delta": 0.015023195184767246,
+      "patch_max_abs_delta": 0.3405495285987854
+    },
+    {
+      "image": "images/print/hazelnut_000023_8d55cc405fe8.png",
+      "image_sha256": "82abf1d5ee682c8215e096cc5c21df61e0d550bb7d604850f5df8bb80defc578",
+      "label": 1,
+      "float_topk": 0.7478799223899841,
+      "quant_topk": 0.7463712096214294,
+      "patch_mean_abs_delta": 0.014657008461654186,
+      "patch_max_abs_delta": 0.33359578251838684
+    },
+    {
+      "image": "images/print/hazelnut_000024_a55c34f7448b.png",
+      "image_sha256": "4bfba4be77950edf968fb5edb6bf4d9b2c246f22007ca3223483f7de74f0ec95",
+      "label": 1,
+      "float_topk": 0.7420273423194885,
+      "quant_topk": 0.7446571588516235,
+      "patch_mean_abs_delta": 0.014589465223252773,
+      "patch_max_abs_delta": 0.3297829031944275
+    },
+    {
+      "image": "images/print/hazelnut_000025_119e1dab7292.png",
+      "image_sha256": "7b1ff86f6e42d2012663aa74f6fe4c6678830ed55a0179c701c27109528aede8",
+      "label": 1,
+      "float_topk": 0.7905030250549316,
+      "quant_topk": 0.7702335119247437,
+      "patch_mean_abs_delta": 0.014201796613633633,
+      "patch_max_abs_delta": 0.33807817101478577
+    },
+    {
+      "image": "images/print/hazelnut_000026_00c43693e767.png",
+      "image_sha256": "86958ad1a9e24c9c39a0422215d800bd983047e17606576bc9a585a5fec55e81",
+      "label": 1,
+      "float_topk": 0.7551382184028625,
+      "quant_topk": 0.7681288719177246,
+      "patch_mean_abs_delta": 0.01434704102575779,
+      "patch_max_abs_delta": 0.33619412779808044
+    },
+    {
+      "image": "images/print/hazelnut_000027_5e1b968179f7.png",
+      "image_sha256": "a17f0b49d92b1bcf09d5eaf1b137bc71a8c29a2fe13221ae09e0cd286b20d9f3",
+      "label": 1,
+      "float_topk": 0.7085143327713013,
+      "quant_topk": 0.7545523643493652,
+      "patch_mean_abs_delta": 0.014938357286155224,
+      "patch_max_abs_delta": 0.33470475673675537
+    },
+    {
+      "image": "images/print/hazelnut_000028_c54abb519a21.png",
+      "image_sha256": "d124a41f2789a5a3b1255ae656cb4dc3996abfaa80ceda3f9036ae3da9e760be",
+      "label": 1,
+      "float_topk": 0.748813807964325,
+      "quant_topk": 0.7614286541938782,
+      "patch_mean_abs_delta": 0.014487707056105137,
+      "patch_max_abs_delta": 0.3397246301174164
+    },
+    {
+      "image": "images/print/hazelnut_000029_d9324c02a070.png",
+      "image_sha256": "06a863d220902b49a1ae8d79d405a2e58dda7f7597330cec5763aefffee9c3b6",
+      "label": 1,
+      "float_topk": 0.7395045757293701,
+      "quant_topk": 0.7451472282409668,
+      "patch_mean_abs_delta": 0.014434559270739555,
+      "patch_max_abs_delta": 0.3391623795032501
+    },
+    {
+      "image": "images/print/hazelnut_000030_af95d095375f.png",
+      "image_sha256": "148c5942a221b5d8f773588516f60dbdad6ed92e6dfa8e56ab18836d270f10a4",
+      "label": 1,
+      "float_topk": 0.7037882804870605,
+      "quant_topk": 0.7370706796646118,
+      "patch_mean_abs_delta": 0.01429553423076868,
+      "patch_max_abs_delta": 0.35867393016815186
+    },
+    {
+      "image": "images/print/hazelnut_000031_c21f4d1d6bd4.png",
+      "image_sha256": "c997c86ee22bb4644aba1e720a050385469d947f81f6da0491fcbcc17a0f555d",
+      "label": 1,
+      "float_topk": 0.7799254655838013,
+      "quant_topk": 0.7755471467971802,
+      "patch_mean_abs_delta": 0.014395416714251041,
+      "patch_max_abs_delta": 0.3340257406234741
+    },
+    {
+      "image": "images/print/hazelnut_000032_f6729be8f836.png",
+      "image_sha256": "b121f64ab14bd5799a7da073e10a1fb626e31608b5aa04286f6ff789c0079c83",
+      "label": 1,
+      "float_topk": 0.8166218996047974,
+      "quant_topk": 0.8162171244621277,
+      "patch_mean_abs_delta": 0.014980525709688663,
+      "patch_max_abs_delta": 0.33445364236831665
+    },
+    {
+      "image": "images/print/hazelnut_000033_8c742de63641.png",
+      "image_sha256": "ce90343def220dc76f66938fc02d0af41e8be0b25a868230cd0f0f2682ccda48",
+      "label": 1,
+      "float_topk": 0.8756195306777954,
+      "quant_topk": 0.8657640814781189,
+      "patch_mean_abs_delta": 0.014300629496574402,
+      "patch_max_abs_delta": 0.3329307734966278
+    },
+    {
+      "image": "images/print/hazelnut_000034_ffa93d9a5ff3.png",
+      "image_sha256": "d6c0c6d8f3b575ac0f8464b6aea05bfbf5b54f0f8d3b07300baa1356964663b8",
+      "label": 1,
+      "float_topk": 0.6831008195877075,
+      "quant_topk": 0.7364459037780762,
+      "patch_mean_abs_delta": 0.01463311817497015,
+      "patch_max_abs_delta": 0.3383105993270874
+    }
+  ]
+}

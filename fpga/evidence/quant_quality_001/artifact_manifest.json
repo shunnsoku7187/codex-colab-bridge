@@ -1,0 +1,102 @@
+{
+  "scope": "Source hashes for large binaries kept outside Git; all per-image full evaluation JSON reports and small input manifests are tracked",
+  "source_files": {
+    "float_model_checkpoint": {
+      "path": "C:\\AMDDesignTools\\Downloads\\fpga_dpu_model_prep_001\\wrn50_2_l12_timm_1.0.28.pth",
+      "bytes": 16607103,
+      "sha256": "94cee3586e3f6b4a6c83148e4f07e2c73e56da2df2c00ba6077135c26182536c"
+    },
+    "calibration_2pc": {
+      "path": "C:\\AMDDesignTools\\Downloads\\fpga_dpu_model_prep_001\\calibration_train_good_2percategory.tar.gz",
+      "bytes": 31367346,
+      "sha256": "e737d0e91f15b3830a6ce79b3b06a4a1a2b9eba9572e898c6cd9afa2fcc43731"
+    },
+    "calibration_20pc": {
+      "path": "C:\\AMDDesignTools\\Downloads\\fpga_dpu_model_prep_001\\calibration_train_good_20percategory.tar.gz",
+      "bytes": 311223056,
+      "sha256": "81d7e71e72f26dbf18534504f848c39c27ed635114c42f0838dfff92fdf2e69d"
+    },
+    "evaluation_pilot": {
+      "path": "C:\\AMDDesignTools\\Downloads\\fpga_dpu_model_prep_001\\evaluation_pilot_1good_1defect_per_category.tar.gz",
+      "bytes": 112936270,
+      "sha256": "f35d5ebb7295993188b7f24ad26f877bc84c5e6d459065a340102ad84fb31985"
+    },
+    "quantized_2pc_xmodel": {
+      "path": "C:\\AMDDesignTools\\Downloads\\fpga_dpu_model_prep_001\\quantized\\quantize_result_packed\\FeatureExtractor_int.xmodel",
+      "bytes": 16631809,
+      "sha256": "337c71ff19fcd9666f0a580395bf6d556bd27ccc9ae29b7e9d5aaca25c1eb6f5"
+    },
+    "quantized_20pc_xmodel": {
+      "path": "C:\\AMDDesignTools\\Downloads\\fpga_dpu_model_prep_001\\quantized\\quantize_result_packed_20pc\\FeatureExtractor_int.xmodel",
+      "bytes": 16631809,
+      "sha256": "67bf1061a600da6b5eb2bc2c7e7be71a1da7551195f111d9369dcf346548973a"
+    },
+    "compiled_2pc_b512_xmodel": {
+      "path": "C:\\AMDDesignTools\\Downloads\\fpga_dpu_model_prep_001\\quantized\\compiled_packed\\wrn_l12_packed_b512.xmodel",
+      "bytes": 5215068,
+      "sha256": "1e618d0c5fd9e2b3c111c7b096ac5a74d3e34d38658f2e7237b72978aba5aa17"
+    }
+  },
+  "full_test_category_archives": {
+    "bottle": {
+      "path": "C:\\AMDDesignTools\\Downloads\\fpga_dpu_model_prep_001\\full_eval_archive_20pc\\bottle.tar",
+      "sha256_from_completed_state": "5e285ca0b422038b8384a66c3bbb0385c88625c8fd2270ff87b7229174ae4405"
+    },
+    "cable": {
+      "path": "C:\\AMDDesignTools\\Downloads\\fpga_dpu_model_prep_001\\full_eval_archive_20pc\\cable.tar",
+      "sha256_from_completed_state": "e41d1ae742e2f0de373fc2c15abbe0c8596f1869337be00b6b5b4123e9656a91"
+    },
+    "capsule": {
+      "path": "C:\\AMDDesignTools\\Downloads\\fpga_dpu_model_prep_001\\full_eval_archive_20pc\\capsule.tar",
+      "sha256_from_completed_state": "4676f2e43f4469a3ae4dc29c1a05002036f44504ac451ff20bbaa2d95ad71dbe"
+    },
+    "carpet": {
+      "path": "C:\\AMDDesignTools\\Downloads\\fpga_dpu_model_prep_001\\full_eval_archive_20pc\\carpet.tar",
+      "sha256_from_completed_state": "0696a5f39b91a863d70bd28476726fca4ffb938e94cf84d5d1a93b1a8ca43b79"
+    },
+    "grid": {
+      "path": "C:\\AMDDesignTools\\Downloads\\fpga_dpu_model_prep_001\\full_eval_archive_20pc\\grid.tar",
+      "sha256_from_completed_state": "3fa5bb32fe58dba81bc04add64cd37d8a34dc7c2584172a9f2a5fdb0aaa09c95"
+    },
+    "hazelnut": {
+      "path": "C:\\AMDDesignTools\\Downloads\\fpga_dpu_model_prep_001\\full_eval_archive_20pc\\hazelnut.tar",
+      "sha256_from_completed_state": "ca78b048d9cd83ffcf427d563543fadc2a55a8954176b9dad3bf9c51561ae69f"
+    },
+    "leather": {
+      "path": "C:\\AMDDesignTools\\Downloads\\fpga_dpu_model_prep_001\\full_eval_archive_20pc\\leather.tar",
+      "sha256_from_completed_state": "1ed0257b8d1206acc11320c87181576f989778a62eaf18163920e5289b545cef"
+    },
+    "metal_nut": {
+      "path": "C:\\AMDDesignTools\\Downloads\\fpga_dpu_model_prep_001\\full_eval_archive_20pc\\metal_nut.tar",
+      "sha256_from_completed_state": "c2bbecb9c4d54f0b274ed38225e3797e1e8aab9e64674ce37136d52b58fd8651"
+    },
+    "pill": {
+      "path": "C:\\AMDDesignTools\\Downloads\\fpga_dpu_model_prep_001\\full_eval_archive_20pc\\pill.tar",
+      "sha256_from_completed_state": "9a1028042468764c78de9c978c2e2dff7fc55f060f3eb3c3d56ec4d7f1b242b9"
+    },
+    "screw": {
+      "path": "C:\\AMDDesignTools\\Downloads\\fpga_dpu_model_prep_001\\full_eval_archive_20pc\\screw.tar",
+      "sha256_from_completed_state": "3f624f610b860fcfa41148207c6ecc97aed6e13bf05f6271336a4d8a14706452"
+    },
+    "tile": {
+      "path": "C:\\AMDDesignTools\\Downloads\\fpga_dpu_model_prep_001\\full_eval_archive_20pc\\tile.tar",
+      "sha256_from_completed_state": "c6b07c7d1da2b2a9000404d68741c496c6a0e6066bb11462088a5c9ba406470f"
+    },
+    "toothbrush": {
+      "path": "C:\\AMDDesignTools\\Downloads\\fpga_dpu_model_prep_001\\full_eval_archive_20pc\\toothbrush.tar",
+      "sha256_from_completed_state": "36bd45bb46fe4e2901c72247ac88c1439bf6bb78e444958b073a741c91e75ca4"
+    },
+    "transistor": {
+      "path": "C:\\AMDDesignTools\\Downloads\\fpga_dpu_model_prep_001\\full_eval_archive_20pc\\transistor.tar",
+      "sha256_from_completed_state": "0bdd396cf6e457f066aa0069b416b42f2617072c825554c26255b02d7063b81c"
+    },
+    "wood": {
+      "path": "C:\\AMDDesignTools\\Downloads\\fpga_dpu_model_prep_001\\full_eval_archive_20pc\\wood.tar",
+      "sha256_from_completed_state": "55eb5044c23732631e10177a63be970ddac7578883eea95de039c6adae458003"
+    },
+    "zipper": {
+      "path": "C:\\AMDDesignTools\\Downloads\\fpga_dpu_model_prep_001\\full_eval_archive_20pc\\zipper.tar",
+      "sha256_from_completed_state": "069307feda03b7e40825ed76644866b94c0628a3467f0afe0cf66e627981b542"
+    }
+  }
+}

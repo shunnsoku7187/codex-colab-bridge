@@ -25,7 +25,7 @@ The 300-image normal training calibration completed. Archive SHA256: `81d7e71e72
 
 ## Full held-out test result: 20pc model
 
-The overnight evaluation completed all 15 categories and all 1,725 labelled test images. `full_eval_20pc_summary.json` records the per-category report hashes and aggregates; raw per-image reports remain outside Git under `C:\AMDDesignTools\Downloads\fpga_dpu_model_prep_001\quantized\full_eval_20pc`.
+The overnight evaluation completed all 15 categories and all 1,725 labelled test images. `full_eval_20pc_summary.json` records the per-category report hashes and aggregates. Exact per-image JSON reports are now tracked in `full_eval_20pc/`. The finished runner state was copied byte-for-byte from `fpga/vivado/build/full_eval_20pc_state.json` to `full_eval_20pc_state.json` for Git access. `artifact_manifest.json` gives hashes and local paths of the large source/model binaries, which remain outside Git; `inputs/` contains the small archive manifests and quantization settings.
 
 - Macro-average image AUROC: float **0.9708**, quantized **0.8516**. The largest drops were pill (0.960 to 0.448) and screw (0.795 to 0.404).
 - With the unchanged float thresholds, **all 467 good images were rejected** by the quantized path. The float path passed 393/467. All 1,258 defect images were rejected by the quantized path; that alone is not useful when every good image is also rejected.

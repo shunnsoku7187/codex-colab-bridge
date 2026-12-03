@@ -1,0 +1,1373 @@
+{
+  "category": "cable",
+  "scope": "all materialized test images, selected K=3000 float bank, 20pc-quantized CNN, unchanged frozen threshold",
+  "bank_raw_sha256": "91240f2eb51e740ac4f85001f41150274fa8f26bf86560ca8d00e93376436d67",
+  "threshold": 0.548398,
+  "image_count": 150,
+  "good_count": 58,
+  "defect_count": 92,
+  "float_quality": {
+    "image_auroc": 0.9788230884557722,
+    "good_pass_rate": 0.7068965517241379,
+    "false_pass_rate_defect": 0.021739130434782608
+  },
+  "quant_quality": {
+    "image_auroc": 0.9450899550224887,
+    "good_pass_rate": 0.0,
+    "false_pass_rate_defect": 0.0
+  },
+  "score_mean_abs_delta": 0.08325363318125407,
+  "decision_disagreements": 43,
+  "rows": [
+    {
+      "image": "images/bent_wire/cable_000112_9273929fc82f.png",
+      "image_sha256": "0d38ca0cb4eaa64948252e669ecab5e214930742c76cf5a3360e3e311b991218",
+      "label": 1,
+      "float_topk": 0.6753012537956238,
+      "quant_topk": 0.7071985006332397,
+      "patch_mean_abs_delta": 0.009237401187419891,
+      "patch_max_abs_delta": 0.2892434000968933
+    },
+    {
+      "image": "images/bent_wire/cable_000113_a8073fdba239.png",
+      "image_sha256": "08e81b76c653e5392a5b9b12a987f5e284badfb37cab1fbc9951adca683dd334",
+      "label": 1,
+      "float_topk": 0.6350391507148743,
+      "quant_topk": 0.7024956941604614,
+      "patch_mean_abs_delta": 0.009214183315634727,
+      "patch_max_abs_delta": 0.28061941266059875
+    },
+    {
+      "image": "images/bent_wire/cable_000114_7ad6823d6fec.png",
+      "image_sha256": "bc2d8873001125f166784297e04996e33ffb108cc7d79f944ebe8ad41327a0ef",
+      "label": 1,
+      "float_topk": 0.6562906503677368,
+      "quant_topk": 0.7118490934371948,
+      "patch_mean_abs_delta": 0.009317614138126373,
+      "patch_max_abs_delta": 0.28723418712615967
+    },
+    {
+      "image": "images/bent_wire/cable_000115_b8557cca3e4a.png",
+      "image_sha256": "df688abbe92befff42e80e61bf11ea23b06001c61fad3ba80fdc4a7bd2171e52",
+      "label": 1,
+      "float_topk": 0.6645126938819885,
+      "quant_topk": 0.7046066522598267,
+      "patch_mean_abs_delta": 0.009321993216872215,
+      "patch_max_abs_delta": 0.32033395767211914
+    },
+    {
+      "image": "images/bent_wire/cable_000116_458c849f193a.png",
+      "image_sha256": "56c87bcf486f91534e504e52adeda94df8b44993a2890f0af8d5c21f89f6a09f",
+      "label": 1,
+      "float_topk": 0.7468464374542236,
+      "quant_topk": 0.7748411893844604,
+      "patch_mean_abs_delta": 0.009256369434297085,
+      "patch_max_abs_delta": 0.28919708728790283
+    },
+    {
+      "image": "images/bent_wire/cable_000117_efd8d9af3d5c.png",
+      "image_sha256": "0d420509985848ff552c187b7a0668bb400e6f2e1863f8e0e977e833adeac905",
+      "label": 1,
+      "float_topk": 0.7888783812522888,
+      "quant_topk": 0.8076866865158081,
+      "patch_mean_abs_delta": 0.009139182977378368,
+      "patch_max_abs_delta": 0.27988767623901367
+    },
+    {
+      "image": "images/bent_wire/cable_000118_863f891514ee.png",
+      "image_sha256": "d7ad4dff24b261f43070861dfeb59f8e0784c190fcc43d88f21055f4528a21a9",
+      "label": 1,
+      "float_topk": 0.73112952709198,
+      "quant_topk": 0.7675816416740417,
+      "patch_mean_abs_delta": 0.009161134250462055,
+      "patch_max_abs_delta": 0.2876971662044525
+    },
+    {
+      "image": "images/bent_wire/cable_000119_da45ab07cd50.png",
+      "image_sha256": "be86ef236b7623f9fdf9ac071fb1a7796e03222c69243ddb26ed2f1f73070fae",
+      "label": 1,
+      "float_topk": 0.7757486701011658,
+      "quant_topk": 0.8046490550041199,
+      "patch_mean_abs_delta": 0.009282882325351238,
+      "patch_max_abs_delta": 0.2847411036491394
+    },
+    {
+      "image": "images/bent_wire/cable_000120_9d70dddc2dfc.png",
+      "image_sha256": "229d09d659d5d05ed08ff776ca014ec969ea3bc336aac6c5a806964b5ef8508e",
+      "label": 1,
+      "float_topk": 0.6974782347679138,
+      "quant_topk": 0.7316144704818726,
+      "patch_mean_abs_delta": 0.00915841106325388,
+      "patch_max_abs_delta": 0.2903698682785034
+    },
+    {
+      "image": "images/bent_wire/cable_000121_72659127d16a.png",
+      "image_sha256": "f44fcca48b001c70cc15a39f13c5f6d826ffe4a59177e98328893043740e311f",
+      "label": 1,
+      "float_topk": 0.728333592414856,
+      "quant_topk": 0.7604567408561707,
+      "patch_mean_abs_delta": 0.00944276712834835,
+      "patch_max_abs_delta": 0.2851417064666748
+    },
+    {
+      "image": "images/bent_wire/cable_000122_366401f20453.png",
+      "image_sha256": "7a3de9895e2428d9649dfe83502adfea050b2f7e32447ecdca5cabc2ebf808f1",
+      "label": 1,
+      "float_topk": 0.6802255511283875,
+      "quant_topk": 0.7210962772369385,
+      "patch_mean_abs_delta": 0.009213178418576717,
+      "patch_max_abs_delta": 0.2910601794719696
+    },
+    {
+      "image": "images/bent_wire/cable_000123_9e2621b5764e.png",
+      "image_sha256": "aaaa30e1b95a360f5077a3927e40b2bb2e6642fb62878e92742464573704f364",
+      "label": 1,
+      "float_topk": 0.5834762454032898,
+      "quant_topk": 0.6595777869224548,
+      "patch_mean_abs_delta": 0.009451581165194511,
+      "patch_max_abs_delta": 0.2797093689441681
+    },
+    {
+      "image": "images/bent_wire/cable_000124_07dc4716575e.png",
+      "image_sha256": "36c4838161669457a6af16d72f1b4ff894b1900dff93efc634c656ab4f6b8c84",
+      "label": 1,
+      "float_topk": 0.7629748582839966,
+      "quant_topk": 0.7963727712631226,
+      "patch_mean_abs_delta": 0.009100881405174732,
+      "patch_max_abs_delta": 0.2946314811706543
+    },
+    {
+      "image": "images/cable_swap/cable_000020_74116fa5340a.png",
+      "image_sha256": "f792b33809e057dd9ffb2a48df943a251d57baca1e85706a00f653f750645483",
+      "label": 1,
+      "float_topk": 0.5703480839729309,
+      "quant_topk": 0.6530594825744629,
+      "patch_mean_abs_delta": 0.009054850786924362,
+      "patch_max_abs_delta": 0.2769906520843506
+    },
+    {
+      "image": "images/cable_swap/cable_000021_c40ec16d4901.png",
+      "image_sha256": "046620fb75837c5f8adbd75f159442a87ca34310adff175d43cf9219ce397090",
+      "label": 1,
+      "float_topk": 0.5600191354751587,
+      "quant_topk": 0.6437599062919617,
+      "patch_mean_abs_delta": 0.008863626047968864,
+      "patch_max_abs_delta": 0.26603901386260986
+    },
+    {
+      "image": "images/cable_swap/cable_000022_38111dec8cdb.png",
+      "image_sha256": "8a516523d7a1ae51df96dd07420359e8821212eb35e9cbabe6da56293da0bd60",
+      "label": 1,
+      "float_topk": 0.5749172568321228,
+      "quant_topk": 0.6561997532844543,
+      "patch_mean_abs_delta": 0.009209842421114445,
+      "patch_max_abs_delta": 0.27152565121650696
+    },
+    {
+      "image": "images/cable_swap/cable_000023_0e0b79b58144.png",
+      "image_sha256": "8de6cecf303419f3a68091a93c492ead45fa055e5ca14cd461643475066d5874",
+      "label": 1,
+      "float_topk": 0.5430706739425659,
+      "quant_topk": 0.6292807459831238,
+      "patch_mean_abs_delta": 0.008780459873378277,
+      "patch_max_abs_delta": 0.2655641734600067
+    },
+    {
+      "image": "images/cable_swap/cable_000024_cb86fccf6b6b.png",
+      "image_sha256": "f58b99e776fe1c34642f3a91e5f0607f6dad248a6593bff7dcfbc7623892a0f1",
+      "label": 1,
+      "float_topk": 0.555388331413269,
+      "quant_topk": 0.645430326461792,
+      "patch_mean_abs_delta": 0.008937840349972248,
+      "patch_max_abs_delta": 0.2741333544254303
+    },
+    {
+      "image": "images/cable_swap/cable_000025_d33f2e0da81a.png",
+      "image_sha256": "3e994b9a323b2da38ba0b76b141aee19eefd51686b52dffec2e74b1d20f2302c",
+      "label": 1,
+      "float_topk": 0.5808972716331482,
+      "quant_topk": 0.6488582491874695,
+      "patch_mean_abs_delta": 0.009040214121341705,
+      "patch_max_abs_delta": 0.27814045548439026
+    },
+    {
+      "image": "images/cable_swap/cable_000026_2b6595ef4fe6.png",
+      "image_sha256": "64562cfc6fbe95c85a9da4d1098f1ea3eb30b7160a7351feae882238c9225ed0",
+      "label": 1,
+      "float_topk": 0.5613929629325867,
+      "quant_topk": 0.6455186605453491,
+      "patch_mean_abs_delta": 0.00904141180217266,
+      "patch_max_abs_delta": 0.2670373022556305
+    },
+    {
+      "image": "images/cable_swap/cable_000027_96abddabb167.png",
+      "image_sha256": "536f14f7ac6777b6d949b2638a36cee932f8cf04d3761dec386c6a6490339b9f",
+      "label": 1,
+      "float_topk": 0.5467364192008972,
+      "quant_topk": 0.6541171073913574,
+      "patch_mean_abs_delta": 0.008944717235863209,
+      "patch_max_abs_delta": 0.2928907573223114
+    },
+    {
+      "image": "images/cable_swap/cable_000028_dcdc957847c8.png",
+      "image_sha256": "133101fd887cbcefba13c80e6fda270b0f9a227bac25cb2fc335561495c23856",
+      "label": 1,
+      "float_topk": 0.5904590487480164,
+      "quant_topk": 0.6698527336120605,
+      "patch_mean_abs_delta": 0.009239892475306988,
+      "patch_max_abs_delta": 0.28405100107192993
+    },
+    {
+      "image": "images/cable_swap/cable_000029_7f182fa218d7.png",
+      "image_sha256": "35edcdc8ff2c0ebf119d4d61e64328b2e83fa75d2f3cd21c6197d729c769d94a",
+      "label": 1,
+      "float_topk": 0.5571576356887817,
+      "quant_topk": 0.6510995626449585,
+      "patch_mean_abs_delta": 0.009058798663318157,
+      "patch_max_abs_delta": 0.27224767208099365
+    },
+    {
+      "image": "images/cable_swap/cable_000030_5481d78a7ecb.png",
+      "image_sha256": "017433910c16a342fb660427e6930771ef9f0f7ed6584b575fb9b04ce35356d2",
+      "label": 1,
+      "float_topk": 0.5767248868942261,
+      "quant_topk": 0.6535317897796631,
+      "patch_mean_abs_delta": 0.009066763333976269,
+      "patch_max_abs_delta": 0.2897011339664459
+    },
+    {
+      "image": "images/cable_swap/cable_000031_1d76f20f48f0.png",
+      "image_sha256": "6f9ed73263df5d540c0f211d05e8546c131cdacf64c8a8ded6e422e834ed61bc",
+      "label": 1,
+      "float_topk": 0.5609303712844849,
+      "quant_topk": 0.6421591639518738,
+      "patch_mean_abs_delta": 0.008805028162896633,
+      "patch_max_abs_delta": 0.26807427406311035
+    },
+    {
+      "image": "images/combined/cable_000125_b2e6c5760569.png",
+      "image_sha256": "f7c8a66b799d7d5bfa640ffb2cd927da9f4370d5c4e863221395038d3ce1b0a4",
+      "label": 1,
+      "float_topk": 0.6431795954704285,
+      "quant_topk": 0.697443962097168,
+      "patch_mean_abs_delta": 0.009290621615946293,
+      "patch_max_abs_delta": 0.28830888867378235
+    },
+    {
+      "image": "images/combined/cable_000126_f44605912ddd.png",
+      "image_sha256": "5d624f6b13c60f4d18519ea1731ffa78cf656fc6a9b6e25d81e4d20521e3f1cd",
+      "label": 1,
+      "float_topk": 0.6339415311813354,
+      "quant_topk": 0.6832579374313354,
+      "patch_mean_abs_delta": 0.009418174624443054,
+      "patch_max_abs_delta": 0.2759075164794922
+    },
+    {
+      "image": "images/combined/cable_000127_4ea766534b10.png",
+      "image_sha256": "7a71649d12d863f9bfb57fe16301f1362dd0d9b67ce4a50c83dff351dff21c3f",
+      "label": 1,
+      "float_topk": 0.7043229341506958,
+      "quant_topk": 0.7482367157936096,
+      "patch_mean_abs_delta": 0.009501859545707703,
+      "patch_max_abs_delta": 0.2741103172302246
+    },
+    {
+      "image": "images/combined/cable_000128_1abad7182be1.png",
+      "image_sha256": "63ed5337f1c36e999e50d178a47b97aa349899c9d160dc717df360e10ab41318",
+      "label": 1,
+      "float_topk": 0.7121471166610718,
+      "quant_topk": 0.739935040473938,
+      "patch_mean_abs_delta": 0.009584986604750156,
+      "patch_max_abs_delta": 0.30212369561195374
+    },
+    {
+      "image": "images/combined/cable_000129_ce39ad2b5308.png",
+      "image_sha256": "822dcee40448522814d70f5677afc65938ad76850e096dab068ab34f65b5e2d9",
+      "label": 1,
+      "float_topk": 0.6975755095481873,
+      "quant_topk": 0.7986498475074768,
+      "patch_mean_abs_delta": 0.009879260323941708,
+      "patch_max_abs_delta": 0.28582558035850525
+    },
+    {
+      "image": "images/combined/cable_000130_557bd7f29a5e.png",
+      "image_sha256": "97d0b568b714418da3e8d2f0a1166e164680d42818ee785952c80597b81f58fd",
+      "label": 1,
+      "float_topk": 0.6300759315490723,
+      "quant_topk": 0.6981465220451355,
+      "patch_mean_abs_delta": 0.009307277388870716,
+      "patch_max_abs_delta": 0.2812604606151581
+    },
+    {
+      "image": "images/combined/cable_000131_20c163a769b4.png",
+      "image_sha256": "3799b7349611726bc65a37c5cbf1814adc0ba46304f93be38c212ceff1768aa8",
+      "label": 1,
+      "float_topk": 0.7220035791397095,
+      "quant_topk": 0.8257859945297241,
+      "patch_mean_abs_delta": 0.00961799081414938,
+      "patch_max_abs_delta": 0.28257912397384644
+    },
+    {
+      "image": "images/combined/cable_000132_543154abdd3b.png",
+      "image_sha256": "75c3d2b46894e819a099b3478128ee11db25c8198e74a1b0babf5261e7af784c",
+      "label": 1,
+      "float_topk": 0.5804396271705627,
+      "quant_topk": 0.6766155958175659,
+      "patch_mean_abs_delta": 0.009622259996831417,
+      "patch_max_abs_delta": 0.317493736743927
+    },
+    {
+      "image": "images/combined/cable_000133_d4ebf46cb2b7.png",
+      "image_sha256": "09f0b8a8a020494bc5042d6a43abc69aba2f0ec407832b358f7ce3e57d348ae8",
+      "label": 1,
+      "float_topk": 0.7119749188423157,
+      "quant_topk": 0.8069270849227905,
+      "patch_mean_abs_delta": 0.00954247172921896,
+      "patch_max_abs_delta": 0.28775620460510254
+    },
+    {
+      "image": "images/combined/cable_000134_807f98b780d7.png",
+      "image_sha256": "1f509cc53540434bb04d0a2c321c7fa5b4361bcf80001a76f5bfbacf12ae63f4",
+      "label": 1,
+      "float_topk": 0.7475292086601257,
+      "quant_topk": 0.7719137072563171,
+      "patch_mean_abs_delta": 0.009500917978584766,
+      "patch_max_abs_delta": 0.30297648906707764
+    },
+    {
+      "image": "images/combined/cable_000135_3a8c3b62b619.png",
+      "image_sha256": "0ef67602db4328257bce26b11c6cbb081f68c130a7f19fb3a31f7c66cb17c5dc",
+      "label": 1,
+      "float_topk": 0.6218132972717285,
+      "quant_topk": 0.7026916742324829,
+      "patch_mean_abs_delta": 0.00955683458596468,
+      "patch_max_abs_delta": 0.30362194776535034
+    },
+    {
+      "image": "images/cut_inner_insulation/cable_000136_f9fa0d03ad08.png",
+      "image_sha256": "bb02652466e83220674f3f49b9a36d8a094b8efa017595dafb11d4c59ebfbb63",
+      "label": 1,
+      "float_topk": 0.6011406183242798,
+      "quant_topk": 0.6892690658569336,
+      "patch_mean_abs_delta": 0.009290168061852455,
+      "patch_max_abs_delta": 0.28252583742141724
+    },
+    {
+      "image": "images/cut_inner_insulation/cable_000137_09a3897f6b3f.png",
+      "image_sha256": "e4462d4f68ed2e652ff61cdf539b176ad438a922636e406523c01c8ab6d83052",
+      "label": 1,
+      "float_topk": 0.6607305407524109,
+      "quant_topk": 0.7188402414321899,
+      "patch_mean_abs_delta": 0.00894955825060606,
+      "patch_max_abs_delta": 0.3001364767551422
+    },
+    {
+      "image": "images/cut_inner_insulation/cable_000138_1213c4e71e58.png",
+      "image_sha256": "2c3f1566722fe70462d00a462b4dfb248757fe34dcdc7a42daf96782bee27a06",
+      "label": 1,
+      "float_topk": 0.61484694480896,
+      "quant_topk": 0.6846176981925964,
+      "patch_mean_abs_delta": 0.009220460429787636,
+      "patch_max_abs_delta": 0.2927562892436981
+    },
+    {
+      "image": "images/cut_inner_insulation/cable_000139_70693f123987.png",
+      "image_sha256": "10ab226f991ce8135fc3a05a56cddf741d697b2342e69fcac40f4763da870121",
+      "label": 1,
+      "float_topk": 0.5971059203147888,
+      "quant_topk": 0.6923445463180542,
+      "patch_mean_abs_delta": 0.008929313160479069,
+      "patch_max_abs_delta": 0.3047421872615814
+    },
+    {
+      "image": "images/cut_inner_insulation/cable_000140_113bf9d66ac2.png",
+      "image_sha256": "905e38b1049a050363b21c871d8e3e368638d4090d9edfe97cd797fee8c5a782",
+      "label": 1,
+      "float_topk": 0.6255960464477539,
+      "quant_topk": 0.6901408433914185,
+      "patch_mean_abs_delta": 0.008943386375904083,
+      "patch_max_abs_delta": 0.2886265814304352
+    },
+    {
+      "image": "images/cut_inner_insulation/cable_000141_8483af668436.png",
+      "image_sha256": "3e3a16b85817bc26689ab92e3e076512530ddc4d76d6fc85bc318645d5b1ae53",
+      "label": 1,
+      "float_topk": 0.6616676449775696,
+      "quant_topk": 0.7294493913650513,
+      "patch_mean_abs_delta": 0.009094520471990108,
+      "patch_max_abs_delta": 0.2795834243297577
+    },
+    {
+      "image": "images/cut_inner_insulation/cable_000142_ac99048bb599.png",
+      "image_sha256": "21bc9a4afda9efa5c14ddb436ed26ec5c6aa21801d2c195d9c2cd18110f7bce7",
+      "label": 1,
+      "float_topk": 0.6196135878562927,
+      "quant_topk": 0.6937158107757568,
+      "patch_mean_abs_delta": 0.008938385173678398,
+      "patch_max_abs_delta": 0.3010452389717102
+    },
+    {
+      "image": "images/cut_inner_insulation/cable_000143_fe6e017b7248.png",
+      "image_sha256": "826b76805a8f4d4d1d9e7002a07fd7ac0d583c5044755de99713d7a2aaf7a016",
+      "label": 1,
+      "float_topk": 0.6409744024276733,
+      "quant_topk": 0.6936856508255005,
+      "patch_mean_abs_delta": 0.009000449441373348,
+      "patch_max_abs_delta": 0.274014949798584
+    },
+    {
+      "image": "images/cut_inner_insulation/cable_000144_3a9c014cb96a.png",
+      "image_sha256": "4b8bc3dc3926951143a15a39020043daaaa8d155193cccf689ebd30a6d648feb",
+      "label": 1,
+      "float_topk": 0.6345800161361694,
+      "quant_topk": 0.6937615871429443,
+      "patch_mean_abs_delta": 0.00902511179447174,
+      "patch_max_abs_delta": 0.2864407002925873
+    },
+    {
+      "image": "images/cut_inner_insulation/cable_000145_bf1ed39cab11.png",
+      "image_sha256": "59f1bbde855fec69f9c55210cacae410cc6352f6f2f0e36f3b242a11bd7653c1",
+      "label": 1,
+      "float_topk": 0.6382193565368652,
+      "quant_topk": 0.694979727268219,
+      "patch_mean_abs_delta": 0.00896791834384203,
+      "patch_max_abs_delta": 0.2797372341156006
+    },
+    {
+      "image": "images/cut_inner_insulation/cable_000146_4d83d9fb1a4f.png",
+      "image_sha256": "f884c787321708d7ed8c03d0a5b1f7640965d48ba7d7ceaeff19c4660a88383c",
+      "label": 1,
+      "float_topk": 0.66869056224823,
+      "quant_topk": 0.7388332486152649,
+      "patch_mean_abs_delta": 0.008974827826023102,
+      "patch_max_abs_delta": 0.3010624647140503
+    },
+    {
+      "image": "images/cut_inner_insulation/cable_000147_fea841764370.png",
+      "image_sha256": "0f6909b66dba46e7ac06fe1a4931f32424cc7c0e8bfe18f11ef94735578efd3a",
+      "label": 1,
+      "float_topk": 0.5922366380691528,
+      "quant_topk": 0.6769980192184448,
+      "patch_mean_abs_delta": 0.00908638909459114,
+      "patch_max_abs_delta": 0.30991795659065247
+    },
+    {
+      "image": "images/cut_inner_insulation/cable_000148_41e62456c7a0.png",
+      "image_sha256": "41df2aac15c811afcc40e701b3a192112cae31b84919776b8cbedd8995d1f495",
+      "label": 1,
+      "float_topk": 0.6078009605407715,
+      "quant_topk": 0.6938986778259277,
+      "patch_mean_abs_delta": 0.009104510769248009,
+      "patch_max_abs_delta": 0.32187896966934204
+    },
+    {
+      "image": "images/cut_inner_insulation/cable_000149_5c1caf1669f9.png",
+      "image_sha256": "56bc1b59ed1dab2eac76a077e7524ba3a2eed235cbff8639d518becf50fe8442",
+      "label": 1,
+      "float_topk": 0.6629410982131958,
+      "quant_topk": 0.7204549908638,
+      "patch_mean_abs_delta": 0.009234905242919922,
+      "patch_max_abs_delta": 0.28337687253952026
+    },
+    {
+      "image": "images/cut_outer_insulation/cable_000010_31ff00e0bdb1.png",
+      "image_sha256": "2bb1323ab8e49e305adb3cf4dc00ff0583c7293b0622f9c7f53e41dca69f6769",
+      "label": 1,
+      "float_topk": 0.646141529083252,
+      "quant_topk": 0.6993961334228516,
+      "patch_mean_abs_delta": 0.008901231922209263,
+      "patch_max_abs_delta": 0.28260213136672974
+    },
+    {
+      "image": "images/cut_outer_insulation/cable_000011_2abda5401dd3.png",
+      "image_sha256": "5cf430364e0e92e4accb29dd290b8d723f5ebe4ab1a62bc3a6ad12e693252e63",
+      "label": 1,
+      "float_topk": 0.5814517736434937,
+      "quant_topk": 0.6581575274467468,
+      "patch_mean_abs_delta": 0.008738361299037933,
+      "patch_max_abs_delta": 0.2943105399608612
+    },
+    {
+      "image": "images/cut_outer_insulation/cable_000012_b354c770cbb9.png",
+      "image_sha256": "237adceab67d359a2933a7abb979793a2c97ad0faed896867b20a59c46bf1a12",
+      "label": 1,
+      "float_topk": 0.6188186407089233,
+      "quant_topk": 0.691020131111145,
+      "patch_mean_abs_delta": 0.008851660415530205,
+      "patch_max_abs_delta": 0.29648447036743164
+    },
+    {
+      "image": "images/cut_outer_insulation/cable_000013_fd6f3a871271.png",
+      "image_sha256": "4e1cf21a44fd160ba1a2abb93787527cbc7101036bb19ecd4eb002f2cdebb6c8",
+      "label": 1,
+      "float_topk": 0.6397654414176941,
+      "quant_topk": 0.7034029364585876,
+      "patch_mean_abs_delta": 0.009037562645971775,
+      "patch_max_abs_delta": 0.2789593040943146
+    },
+    {
+      "image": "images/cut_outer_insulation/cable_000014_0da9256f8daa.png",
+      "image_sha256": "6913be9746cac942dd51700d0ef33f93e62706c97ed8834341f7e1bc57c2c5c2",
+      "label": 1,
+      "float_topk": 0.5681942701339722,
+      "quant_topk": 0.6573623418807983,
+      "patch_mean_abs_delta": 0.008794767782092094,
+      "patch_max_abs_delta": 0.29033276438713074
+    },
+    {
+      "image": "images/cut_outer_insulation/cable_000015_c90331acf47b.png",
+      "image_sha256": "db158f9ac8d1fe708d4fe16f3194c34cf4d3a4849cc5fd0628268e4a7d42ae1a",
+      "label": 1,
+      "float_topk": 0.6130614280700684,
+      "quant_topk": 0.6868654489517212,
+      "patch_mean_abs_delta": 0.008731422014534473,
+      "patch_max_abs_delta": 0.2850256860256195
+    },
+    {
+      "image": "images/cut_outer_insulation/cable_000016_ee13c7028260.png",
+      "image_sha256": "cccd2ed8967c0772cff26fda9d5ba6fce1979040036e833d683cf1a962a14e17",
+      "label": 1,
+      "float_topk": 0.603001594543457,
+      "quant_topk": 0.672756552696228,
+      "patch_mean_abs_delta": 0.009087911807000637,
+      "patch_max_abs_delta": 0.2948558032512665
+    },
+    {
+      "image": "images/cut_outer_insulation/cable_000017_f90905fcad46.png",
+      "image_sha256": "686f7b46c34360b2ee692eeb3aef05d2559dbd934bb7afd0e8e15bfde8cce71b",
+      "label": 1,
+      "float_topk": 0.6456714868545532,
+      "quant_topk": 0.6890577673912048,
+      "patch_mean_abs_delta": 0.008991464041173458,
+      "patch_max_abs_delta": 0.2865877151489258
+    },
+    {
+      "image": "images/cut_outer_insulation/cable_000018_a97d0884e57f.png",
+      "image_sha256": "445e1721f3efd5d06721168b99624722767fc07c8627e0b4fa7aa36498bc4529",
+      "label": 1,
+      "float_topk": 0.6110472679138184,
+      "quant_topk": 0.6859347820281982,
+      "patch_mean_abs_delta": 0.009085549041628838,
+      "patch_max_abs_delta": 0.27221280336380005
+    },
+    {
+      "image": "images/cut_outer_insulation/cable_000019_c49c0c2dcc52.png",
+      "image_sha256": "778d3123539f7562b8c1386eea27bc3262008dbc770b87ba258ee9dc92d0b897",
+      "label": 1,
+      "float_topk": 0.6230608820915222,
+      "quant_topk": 0.6797553300857544,
+      "patch_mean_abs_delta": 0.008998078294098377,
+      "patch_max_abs_delta": 0.27831900119781494
+    },
+    {
+      "image": "images/good/cable_000032_f2944589cd64.png",
+      "image_sha256": "11e5ffab934e01e13191b62bc5b7ebdc7f4e961c4ee823a1dbae7a67ed3e8bd7",
+      "label": 0,
+      "float_topk": 0.54201740026474,
+      "quant_topk": 0.664985179901123,
+      "patch_mean_abs_delta": 0.009333043359220028,
+      "patch_max_abs_delta": 0.28252196311950684
+    },
+    {
+      "image": "images/good/cable_000033_4916edb8a364.png",
+      "image_sha256": "5da5a9ef42bb0f0dd01fc6e6c18a46d530f8bcd617ade03391ef834d4f66e39c",
+      "label": 0,
+      "float_topk": 0.5352783203125,
+      "quant_topk": 0.6381513476371765,
+      "patch_mean_abs_delta": 0.009376254864037037,
+      "patch_max_abs_delta": 0.27688056230545044
+    },
+    {
+      "image": "images/good/cable_000034_5a949fc144e0.png",
+      "image_sha256": "28b2d95a6376848ea229b6b0598c40573ebb659f3cd4ec6a24135585e47a93b5",
+      "label": 0,
+      "float_topk": 0.5381267666816711,
+      "quant_topk": 0.6331872940063477,
+      "patch_mean_abs_delta": 0.009211348369717598,
+      "patch_max_abs_delta": 0.28266388177871704
+    },
+    {
+      "image": "images/good/cable_000035_33b4a30048dc.png",
+      "image_sha256": "0730a185a0122437313cf7dc22902445e1909ebfe0dea6e1a33391ad99963089",
+      "label": 0,
+      "float_topk": 0.5255973935127258,
+      "quant_topk": 0.6302245259284973,
+      "patch_mean_abs_delta": 0.009374832734465599,
+      "patch_max_abs_delta": 0.2903798222541809
+    },
+    {
+      "image": "images/good/cable_000036_a901a55aa6a0.png",
+      "image_sha256": "05fae501bac88cb213c9ea4baa341a00553601aff242fd8197115c52e9546263",
+      "label": 0,
+      "float_topk": 0.5318673849105835,
+      "quant_topk": 0.6323655247688293,
+      "patch_mean_abs_delta": 0.00906350091099739,
+      "patch_max_abs_delta": 0.29818233847618103
+    },
+    {
+      "image": "images/good/cable_000037_43e23c06f267.png",
+      "image_sha256": "094ed262d15c8f368febeb7c8dd1d824aafa735c9927ee12fa65a67bee3ff161",
+      "label": 0,
+      "float_topk": 0.5370508432388306,
+      "quant_topk": 0.6411181688308716,
+      "patch_mean_abs_delta": 0.009024116210639477,
+      "patch_max_abs_delta": 0.2903684377670288
+    },
+    {
+      "image": "images/good/cable_000038_71280bc20ef1.png",
+      "image_sha256": "1c9d7ba394ab7bd7a74fe63d31b30a1b594c126843c7cb2c4dde0fd5ac86a08f",
+      "label": 0,
+      "float_topk": 0.5408551692962646,
+      "quant_topk": 0.6475169658660889,
+      "patch_mean_abs_delta": 0.0093479473143816,
+      "patch_max_abs_delta": 0.28773415088653564
+    },
+    {
+      "image": "images/good/cable_000039_e68aebd2c60c.png",
+      "image_sha256": "93920fc3c9e5d69243770545968020fad90637579f21ded4b488a110f10206d3",
+      "label": 0,
+      "float_topk": 0.5352461934089661,
+      "quant_topk": 0.6314617395401001,
+      "patch_mean_abs_delta": 0.009062636643648148,
+      "patch_max_abs_delta": 0.27391380071640015
+    },
+    {
+      "image": "images/good/cable_000040_e6ddabd40615.png",
+      "image_sha256": "2a7dd81863c1ba9e274df34472524a3b19f142e78e3eb01bc2f3a5ee553d94bd",
+      "label": 0,
+      "float_topk": 0.5500032901763916,
+      "quant_topk": 0.6609340310096741,
+      "patch_mean_abs_delta": 0.009205702692270279,
+      "patch_max_abs_delta": 0.2882298529148102
+    },
+    {
+      "image": "images/good/cable_000041_1dace0135d0a.png",
+      "image_sha256": "126a8ec013b6d6d159549e62efecff8ac169e8086229b5fc8879c309a532ffad",
+      "label": 0,
+      "float_topk": 0.5579369068145752,
+      "quant_topk": 0.6506114602088928,
+      "patch_mean_abs_delta": 0.009183231741189957,
+      "patch_max_abs_delta": 0.2754586935043335
+    },
+    {
+      "image": "images/good/cable_000042_767b1725ee3e.png",
+      "image_sha256": "6a96b17bc414d0b5da01a6b1df598e700c68dc519ec510c2374b0099d0d51d87",
+      "label": 0,
+      "float_topk": 0.5301626324653625,
+      "quant_topk": 0.6303953528404236,
+      "patch_mean_abs_delta": 0.009173565544188023,
+      "patch_max_abs_delta": 0.28335464000701904
+    },
+    {
+      "image": "images/good/cable_000043_8f90b3e6b32e.png",
+      "image_sha256": "e9426b42b47bab0a98c91a4ddc9ea23562546d1d387c2b8592b35d0c9ae7d98a",
+      "label": 0,
+      "float_topk": 0.5396443605422974,
+      "quant_topk": 0.6395760774612427,
+      "patch_mean_abs_delta": 0.009066874161362648,
+      "patch_max_abs_delta": 0.27359670400619507
+    },
+    {
+      "image": "images/good/cable_000044_436dff883dac.png",
+      "image_sha256": "ddb8ef096903a3508040b47a7e576eeabd2674c1147144184babe37f626fec46",
+      "label": 0,
+      "float_topk": 0.5438700914382935,
+      "quant_topk": 0.6380937695503235,
+      "patch_mean_abs_delta": 0.008882715366780758,
+      "patch_max_abs_delta": 0.27736684679985046
+    },
+    {
+      "image": "images/good/cable_000045_6448dd7d93b0.png",
+      "image_sha256": "20f58c981475e7480553b49b9660cad5c15bd845e59ac16c8c4096f8caa76fe5",
+      "label": 0,
+      "float_topk": 0.5649489164352417,
+      "quant_topk": 0.6501568555831909,
+      "patch_mean_abs_delta": 0.009150181896984577,
+      "patch_max_abs_delta": 0.2853337824344635
+    },
+    {
+      "image": "images/good/cable_000046_e412be1ac222.png",
+      "image_sha256": "827642c505d16c50639ccba9224baaf4bc64eaf3f9e96c8a1509700ec2967518",
+      "label": 0,
+      "float_topk": 0.5379122495651245,
+      "quant_topk": 0.6392028331756592,
+      "patch_mean_abs_delta": 0.009389214217662811,
+      "patch_max_abs_delta": 0.28794920444488525
+    },
+    {
+      "image": "images/good/cable_000047_74a310354a95.png",
+      "image_sha256": "0abe884afaa63aefb4037c4a21d2278574cdb5936471854c5797b48ef8ad428d",
+      "label": 0,
+      "float_topk": 0.5325021743774414,
+      "quant_topk": 0.6497964859008789,
+      "patch_mean_abs_delta": 0.00928382109850645,
+      "patch_max_abs_delta": 0.28827303647994995
+    },
+    {
+      "image": "images/good/cable_000048_bf6695ce72f0.png",
+      "image_sha256": "8ea5206ba9237748f94855d6323af2d769352bb29fe4c5affda4afd5e76cb053",
+      "label": 0,
+      "float_topk": 0.5650478601455688,
+      "quant_topk": 0.6715911030769348,
+      "patch_mean_abs_delta": 0.009362547658383846,
+      "patch_max_abs_delta": 0.28096500039100647
+    },
+    {
+      "image": "images/good/cable_000049_e1e292adeb95.png",
+      "image_sha256": "1a9a6df09bf268ed3e6fc2acc350eaa1061213ff2e07a830f97e1a463be04a27",
+      "label": 0,
+      "float_topk": 0.5500402450561523,
+      "quant_topk": 0.651692271232605,
+      "patch_mean_abs_delta": 0.009162715636193752,
+      "patch_max_abs_delta": 0.2900012135505676
+    },
+    {
+      "image": "images/good/cable_000050_97092f07051a.png",
+      "image_sha256": "d08e6481ed69a6daff170c946792fa2833aff67823dec48687dbe00193c4f6fe",
+      "label": 0,
+      "float_topk": 0.5493866205215454,
+      "quant_topk": 0.6383952498435974,
+      "patch_mean_abs_delta": 0.009169700555503368,
+      "patch_max_abs_delta": 0.29683631658554077
+    },
+    {
+      "image": "images/good/cable_000051_7720290551e6.png",
+      "image_sha256": "bbe9de963abdaa16b5c39440ddd16f2f54ace33174c243503ac00e3ef334e050",
+      "label": 0,
+      "float_topk": 0.5284589529037476,
+      "quant_topk": 0.6324601173400879,
+      "patch_mean_abs_delta": 0.009285381995141506,
+      "patch_max_abs_delta": 0.2794453203678131
+    },
+    {
+      "image": "images/good/cable_000052_1542c34a48f6.png",
+      "image_sha256": "84b250df2959d0597a215ee6a5ac26ca3fd8b6ad76a19d310afedee1554c5a1f",
+      "label": 0,
+      "float_topk": 0.5551984310150146,
+      "quant_topk": 0.6457346677780151,
+      "patch_mean_abs_delta": 0.009259521961212158,
+      "patch_max_abs_delta": 0.2873705327510834
+    },
+    {
+      "image": "images/good/cable_000053_68df19a14cd1.png",
+      "image_sha256": "df8da37a3f37068b19cf2aca4990a467ed38ab00e97f8ddd0729c870176161bc",
+      "label": 0,
+      "float_topk": 0.5229478478431702,
+      "quant_topk": 0.6266402006149292,
+      "patch_mean_abs_delta": 0.009078452363610268,
+      "patch_max_abs_delta": 0.28019917011260986
+    },
+    {
+      "image": "images/good/cable_000054_7e3923049635.png",
+      "image_sha256": "8e8b8cf6386bfda2f95301ab1cfe1b53ec33707539fc74ad7a75983967fe2ef1",
+      "label": 0,
+      "float_topk": 0.5467489361763,
+      "quant_topk": 0.6399654150009155,
+      "patch_mean_abs_delta": 0.008952251635491848,
+      "patch_max_abs_delta": 0.2690369784832001
+    },
+    {
+      "image": "images/good/cable_000055_ddd98fd6f19b.png",
+      "image_sha256": "712fa753fdf3957b361a8dac51d991642162a1e82169cf33a255634d3816b9a2",
+      "label": 0,
+      "float_topk": 0.5387991666793823,
+      "quant_topk": 0.6378445029258728,
+      "patch_mean_abs_delta": 0.009469249285757542,
+      "patch_max_abs_delta": 0.29775920510292053
+    },
+    {
+      "image": "images/good/cable_000056_820a1d1ccee0.png",
+      "image_sha256": "fd8947b3ed91a7f68a86c05666dff0a7d0bba3f3b9a66cd7cacef6a11d281a0e",
+      "label": 0,
+      "float_topk": 0.5440007448196411,
+      "quant_topk": 0.6384202241897583,
+      "patch_mean_abs_delta": 0.009367763996124268,
+      "patch_max_abs_delta": 0.2959008812904358
+    },
+    {
+      "image": "images/good/cable_000057_a0aa799822b4.png",
+      "image_sha256": "8d7e910a9db8d9e5a7bfdf88b2ccce161902fa9af8083681db547daa495d1e6e",
+      "label": 0,
+      "float_topk": 0.5596243143081665,
+      "quant_topk": 0.6529659628868103,
+      "patch_mean_abs_delta": 0.009048625826835632,
+      "patch_max_abs_delta": 0.28090569376945496
+    },
+    {
+      "image": "images/good/cable_000058_ecc163b5c2cc.png",
+      "image_sha256": "cad295ca03f8147620f85e9f09f679e6f05bffcb2dbcc0195e3acb61ebe2b51d",
+      "label": 0,
+      "float_topk": 0.5450962781906128,
+      "quant_topk": 0.6356403231620789,
+      "patch_mean_abs_delta": 0.009264670312404633,
+      "patch_max_abs_delta": 0.2815522253513336
+    },
+    {
+      "image": "images/good/cable_000059_a6e4ee3f12fc.png",
+      "image_sha256": "ae830d71c6f33cf8dddee40c156e96d2d21b2746c5b20374938749d2eecc5a9c",
+      "label": 0,
+      "float_topk": 0.5452050566673279,
+      "quant_topk": 0.6351653337478638,
+      "patch_mean_abs_delta": 0.008868101984262466,
+      "patch_max_abs_delta": 0.28373390436172485
+    },
+    {
+      "image": "images/good/cable_000060_351709b2e261.png",
+      "image_sha256": "495b57be753d40dbe875ad71ad715a20fb660682d675d5930f8a928910fcfe2e",
+      "label": 0,
+      "float_topk": 0.5373659729957581,
+      "quant_topk": 0.6237753629684448,
+      "patch_mean_abs_delta": 0.008882972411811352,
+      "patch_max_abs_delta": 0.28755974769592285
+    },
+    {
+      "image": "images/good/cable_000061_c68ec4acf546.png",
+      "image_sha256": "171abc9b2793b1951f13f0f5686041857993ae631db0ae66cb0e3bc18525eb0d",
+      "label": 0,
+      "float_topk": 0.5577404499053955,
+      "quant_topk": 0.6382912397384644,
+      "patch_mean_abs_delta": 0.009359697811305523,
+      "patch_max_abs_delta": 0.29619675874710083
+    },
+    {
+      "image": "images/good/cable_000062_06df74b9b4e5.png",
+      "image_sha256": "c70417761244a39a1c85c000e3e799a22b8c3f9c37cfa7580db170c4b7ca55b2",
+      "label": 0,
+      "float_topk": 0.5414766073226929,
+      "quant_topk": 0.6540440917015076,
+      "patch_mean_abs_delta": 0.009661810472607613,
+      "patch_max_abs_delta": 0.2837238013744354
+    },
+    {
+      "image": "images/good/cable_000063_4967fa4e7664.png",
+      "image_sha256": "88806294bf23d7f091589089ec8fe566a3739f75c660046b05ea083358b8a8e3",
+      "label": 0,
+      "float_topk": 0.5239044427871704,
+      "quant_topk": 0.6411671042442322,
+      "patch_mean_abs_delta": 0.009275972843170166,
+      "patch_max_abs_delta": 0.28803154826164246
+    },
+    {
+      "image": "images/good/cable_000064_9c5705b2c820.png",
+      "image_sha256": "ac01709cad24a7ebc4a963929d6036482f30143aa68d4bf3e828fdc743514fb6",
+      "label": 0,
+      "float_topk": 0.532206654548645,
+      "quant_topk": 0.6370807886123657,
+      "patch_mean_abs_delta": 0.009495751932263374,
+      "patch_max_abs_delta": 0.28813061118125916
+    },
+    {
+      "image": "images/good/cable_000065_5063c0e02d01.png",
+      "image_sha256": "dd18f83dcb771db0da919e62a174b74de6e9994b7deeff73cc12bd82c82144c5",
+      "label": 0,
+      "float_topk": 0.5357522964477539,
+      "quant_topk": 0.6321487426757812,
+      "patch_mean_abs_delta": 0.009367105551064014,
+      "patch_max_abs_delta": 0.3013223707675934
+    },
+    {
+      "image": "images/good/cable_000066_873955f06549.png",
+      "image_sha256": "6df3aac174a409d6626d1506ab108cf0fe0561a9875f08c0fe332e9cc003e5da",
+      "label": 0,
+      "float_topk": 0.5342494249343872,
+      "quant_topk": 0.6563680171966553,
+      "patch_mean_abs_delta": 0.009333450347185135,
+      "patch_max_abs_delta": 0.295371413230896
+    },
+    {
+      "image": "images/good/cable_000067_fbce083d6908.png",
+      "image_sha256": "b91c3eb5c7bcd5a8d480705c93d480d5c2c27b73c67aa8b4db39b898b5ec2b01",
+      "label": 0,
+      "float_topk": 0.5726398229598999,
+      "quant_topk": 0.6573077440261841,
+      "patch_mean_abs_delta": 0.009223575703799725,
+      "patch_max_abs_delta": 0.287876695394516
+    },
+    {
+      "image": "images/good/cable_000068_ba5b9018cd07.png",
+      "image_sha256": "39de1f6a6e876bd4454680e54e63565571bdb5a22b7eb513d2117c668ec34bdc",
+      "label": 0,
+      "float_topk": 0.5337206721305847,
+      "quant_topk": 0.6300544738769531,
+      "patch_mean_abs_delta": 0.008994771167635918,
+      "patch_max_abs_delta": 0.2923987805843353
+    },
+    {
+      "image": "images/good/cable_000069_16f8a5aa5c38.png",
+      "image_sha256": "608dd3b509c5d01a3ad41e4c2d334ec17cf53c43f7aaf08c7292011f63044132",
+      "label": 0,
+      "float_topk": 0.534479022026062,
+      "quant_topk": 0.6406394243240356,
+      "patch_mean_abs_delta": 0.009384787641465664,
+      "patch_max_abs_delta": 0.2796838581562042
+    },
+    {
+      "image": "images/good/cable_000070_92c70c97b9be.png",
+      "image_sha256": "763a59fd00bccd52488d4567f3d5ac37d56ade6cebae527aefb8321f2021470b",
+      "label": 0,
+      "float_topk": 0.5236020684242249,
+      "quant_topk": 0.6342776417732239,
+      "patch_mean_abs_delta": 0.009091022424399853,
+      "patch_max_abs_delta": 0.28358110785484314
+    },
+    {
+      "image": "images/good/cable_000071_c75825010794.png",
+      "image_sha256": "8e5f26131f4c53e1c2d15ed980f9be4afdb2051a60b05b5d4192e1f842c98497",
+      "label": 0,
+      "float_topk": 0.5517644882202148,
+      "quant_topk": 0.6456962823867798,
+      "patch_mean_abs_delta": 0.009125659242272377,
+      "patch_max_abs_delta": 0.2891805171966553
+    },
+    {
+      "image": "images/good/cable_000072_5d32c6c5760f.png",
+      "image_sha256": "2f9527a76eb11b25dd20aaa0f28685f5d38cefd5edf8837510db41805e0d43ff",
+      "label": 0,
+      "float_topk": 0.5549907088279724,
+      "quant_topk": 0.6450281143188477,
+      "patch_mean_abs_delta": 0.009001052007079124,
+      "patch_max_abs_delta": 0.28104060888290405
+    },
+    {
+      "image": "images/good/cable_000073_ab0b3d2c119e.png",
+      "image_sha256": "970c802d5447103accbe1930939bc710d91a29ff003f04b86d3de54ec0063615",
+      "label": 0,
+      "float_topk": 0.5401152968406677,
+      "quant_topk": 0.632041335105896,
+      "patch_mean_abs_delta": 0.009145548567175865,
+      "patch_max_abs_delta": 0.26680776476860046
+    },
+    {
+      "image": "images/good/cable_000074_941f031c42aa.png",
+      "image_sha256": "40deb723f861f897ecf559f8c6cd12308980892a1696ace5effdbbf1bc7629bc",
+      "label": 0,
+      "float_topk": 0.5375731587409973,
+      "quant_topk": 0.64788419008255,
+      "patch_mean_abs_delta": 0.009238786064088345,
+      "patch_max_abs_delta": 0.2965695261955261
+    },
+    {
+      "image": "images/good/cable_000075_913ad2624f46.png",
+      "image_sha256": "5ca11442db2b1e3b7d833af0a2f324472cb2845591de4d8c6144ffbc4ce59da7",
+      "label": 0,
+      "float_topk": 0.543277382850647,
+      "quant_topk": 0.6283960342407227,
+      "patch_mean_abs_delta": 0.008985244669020176,
+      "patch_max_abs_delta": 0.27560052275657654
+    },
+    {
+      "image": "images/good/cable_000076_023b259305c8.png",
+      "image_sha256": "f5b22602ea60f586a5c803b8e7d79880b989d335a8733af4f5a836039dbb2724",
+      "label": 0,
+      "float_topk": 0.5401197671890259,
+      "quant_topk": 0.6378225684165955,
+      "patch_mean_abs_delta": 0.00927818100899458,
+      "patch_max_abs_delta": 0.2780766785144806
+    },
+    {
+      "image": "images/good/cable_000077_8770080380a9.png",
+      "image_sha256": "2386920b0bd164e631932e7a3dc2edef41c616f5c313bd29cae6ddf499c309c3",
+      "label": 0,
+      "float_topk": 0.5401132702827454,
+      "quant_topk": 0.6422522068023682,
+      "patch_mean_abs_delta": 0.00921728927642107,
+      "patch_max_abs_delta": 0.28291475772857666
+    },
+    {
+      "image": "images/good/cable_000078_7b15b814d58c.png",
+      "image_sha256": "1a251f4f284a1b5444c1411822514629a4957057230a4d418dfff5d631caff61",
+      "label": 0,
+      "float_topk": 0.5519639253616333,
+      "quant_topk": 0.6454516649246216,
+      "patch_mean_abs_delta": 0.008944731205701828,
+      "patch_max_abs_delta": 0.26855170726776123
+    },
+    {
+      "image": "images/good/cable_000079_8f56ec3a9f29.png",
+      "image_sha256": "fbc77a8ee72a1001c366b7b63eee7b259ed1fc11d06812da34379171b32eb3e2",
+      "label": 0,
+      "float_topk": 0.5417658090591431,
+      "quant_topk": 0.6393290162086487,
+      "patch_mean_abs_delta": 0.009202810004353523,
+      "patch_max_abs_delta": 0.2755119800567627
+    },
+    {
+      "image": "images/good/cable_000080_dbc382d7b851.png",
+      "image_sha256": "5e4887bf0f45071c0d623758e32f790c7c9b018d9e46a940334e39cb46af3f54",
+      "label": 0,
+      "float_topk": 0.548039436340332,
+      "quant_topk": 0.6339948177337646,
+      "patch_mean_abs_delta": 0.009134634397923946,
+      "patch_max_abs_delta": 0.2853803336620331
+    },
+    {
+      "image": "images/good/cable_000081_c3c2ba29a5be.png",
+      "image_sha256": "8d949696ef67f0e5b43fe1808a499386d8331dda36c087ab87ed92a4aa31ac00",
+      "label": 0,
+      "float_topk": 0.5295501947402954,
+      "quant_topk": 0.6332905292510986,
+      "patch_mean_abs_delta": 0.009246346540749073,
+      "patch_max_abs_delta": 0.2807581126689911
+    },
+    {
+      "image": "images/good/cable_000082_8a0d85374e1d.png",
+      "image_sha256": "dc5fe93a610d7048a9bb59c8f74e224f799137bb6508a2b7eaf63b137ec31d6e",
+      "label": 0,
+      "float_topk": 0.5664544105529785,
+      "quant_topk": 0.6535631418228149,
+      "patch_mean_abs_delta": 0.009353645145893097,
+      "patch_max_abs_delta": 0.2914186120033264
+    },
+    {
+      "image": "images/good/cable_000083_7a907c6bbdf3.png",
+      "image_sha256": "42f955e4fada5547e93bcfef0e3955b669567905234ef54ff1b8eff29e109482",
+      "label": 0,
+      "float_topk": 0.5380395650863647,
+      "quant_topk": 0.6327496767044067,
+      "patch_mean_abs_delta": 0.009198101237416267,
+      "patch_max_abs_delta": 0.2800329625606537
+    },
+    {
+      "image": "images/good/cable_000084_2a2d33b76772.png",
+      "image_sha256": "b0d279ecd6588b48d27269bbe509c9d4b45ff7e1dbed14891c6b4277b1e11df0",
+      "label": 0,
+      "float_topk": 0.5258201360702515,
+      "quant_topk": 0.6325562596321106,
+      "patch_mean_abs_delta": 0.008987761102616787,
+      "patch_max_abs_delta": 0.2798222303390503
+    },
+    {
+      "image": "images/good/cable_000085_487ce806533c.png",
+      "image_sha256": "246d6518accc2ee10180d97fb9594ce9c47ad5d4fefb4d83f2317cca98800c42",
+      "label": 0,
+      "float_topk": 0.552749752998352,
+      "quant_topk": 0.6319019794464111,
+      "patch_mean_abs_delta": 0.009016535244882107,
+      "patch_max_abs_delta": 0.2862408757209778
+    },
+    {
+      "image": "images/good/cable_000086_3b3b2aec0d90.png",
+      "image_sha256": "ca170cc848714dbb36ed48d2de7bd042d2159f2f3edbaf283c0001a3beea72e3",
+      "label": 0,
+      "float_topk": 0.5324891805648804,
+      "quant_topk": 0.6357690691947937,
+      "patch_mean_abs_delta": 0.00923911016434431,
+      "patch_max_abs_delta": 0.2654739022254944
+    },
+    {
+      "image": "images/good/cable_000087_51c036a7d699.png",
+      "image_sha256": "f6d58dcb9911940b67a08f5e88ecaa0d6f4a90582706b8c4fbbdabb5db10875a",
+      "label": 0,
+      "float_topk": 0.5506498217582703,
+      "quant_topk": 0.6374010443687439,
+      "patch_mean_abs_delta": 0.009231038391590118,
+      "patch_max_abs_delta": 0.27510538697242737
+    },
+    {
+      "image": "images/good/cable_000088_615d36668ed4.png",
+      "image_sha256": "5c1a9e432fb04b06e0db5d65e4feeded274ffd566413ef35425265b7df864c9e",
+      "label": 0,
+      "float_topk": 0.5390092730522156,
+      "quant_topk": 0.6408860087394714,
+      "patch_mean_abs_delta": 0.009168803691864014,
+      "patch_max_abs_delta": 0.27320384979248047
+    },
+    {
+      "image": "images/good/cable_000089_6c474428b401.png",
+      "image_sha256": "834866ff73e819e275a59d7d6cb04459923ef4f49b89db0a70ef0d5ced538e45",
+      "label": 0,
+      "float_topk": 0.5535821914672852,
+      "quant_topk": 0.6312046647071838,
+      "patch_mean_abs_delta": 0.009016074240207672,
+      "patch_max_abs_delta": 0.2858319878578186
+    },
+    {
+      "image": "images/missing_cable/cable_000090_6a25051bb9bd.png",
+      "image_sha256": "77527478cf41ce20fd67f6ba963bd978f3ffdb2ecfe1686414ab9961570bce29",
+      "label": 1,
+      "float_topk": 0.7013362050056458,
+      "quant_topk": 0.8049766421318054,
+      "patch_mean_abs_delta": 0.009472682140767574,
+      "patch_max_abs_delta": 0.28198760747909546
+    },
+    {
+      "image": "images/missing_cable/cable_000091_018adcbf172b.png",
+      "image_sha256": "e4ded4bd0617bcbadcdced9bf0d5190b38f3e27982899562ad495223632ad03d",
+      "label": 1,
+      "float_topk": 0.7176762819290161,
+      "quant_topk": 0.8270264863967896,
+      "patch_mean_abs_delta": 0.009516534395515919,
+      "patch_max_abs_delta": 0.2922021448612213
+    },
+    {
+      "image": "images/missing_cable/cable_000092_d0f3a55bb40e.png",
+      "image_sha256": "5b1985147a776642e2b49fd49018d76f478418fd242c54c847407cad65d1ebd1",
+      "label": 1,
+      "float_topk": 0.6922218203544617,
+      "quant_topk": 0.8002287745475769,
+      "patch_mean_abs_delta": 0.009385078214108944,
+      "patch_max_abs_delta": 0.29148611426353455
+    },
+    {
+      "image": "images/missing_cable/cable_000093_8e41c301ddf4.png",
+      "image_sha256": "082df4e9aa6e9999723450e0bbe8bc840db23e58aad88ec04e2f5c05ef18ab44",
+      "label": 1,
+      "float_topk": 0.7166154980659485,
+      "quant_topk": 0.8233124017715454,
+      "patch_mean_abs_delta": 0.009189527481794357,
+      "patch_max_abs_delta": 0.28606483340263367
+    },
+    {
+      "image": "images/missing_cable/cable_000094_fcf3719aa1c9.png",
+      "image_sha256": "9bd843bfbc805d2f695fa08b4032bf09e2ff98d5b3220c657e7beedcd4c40c8a",
+      "label": 1,
+      "float_topk": 0.7289620041847229,
+      "quant_topk": 0.8217897415161133,
+      "patch_mean_abs_delta": 0.009246552363038063,
+      "patch_max_abs_delta": 0.2872084975242615
+    },
+    {
+      "image": "images/missing_cable/cable_000095_c19fd466a1d1.png",
+      "image_sha256": "3d357d94e3027c3ccee8166e158b82513c96eed548627e760cb903f58cd0623a",
+      "label": 1,
+      "float_topk": 0.7013795971870422,
+      "quant_topk": 0.8172091245651245,
+      "patch_mean_abs_delta": 0.009148560464382172,
+      "patch_max_abs_delta": 0.29493042826652527
+    },
+    {
+      "image": "images/missing_cable/cable_000096_43f854fca0ef.png",
+      "image_sha256": "b6065cb92165e3ec899127b4c591eb446f5eeb3b2522e68c5eaa4d3fe9e484da",
+      "label": 1,
+      "float_topk": 0.7069416642189026,
+      "quant_topk": 0.8120073080062866,
+      "patch_mean_abs_delta": 0.009288606233894825,
+      "patch_max_abs_delta": 0.29380667209625244
+    },
+    {
+      "image": "images/missing_cable/cable_000097_f1ef86a71327.png",
+      "image_sha256": "ee260e12b3374df30ad44050df03fa5c7707048b76a7046951989399ddca70ec",
+      "label": 1,
+      "float_topk": 0.7190969586372375,
+      "quant_topk": 0.8105546236038208,
+      "patch_mean_abs_delta": 0.009077411144971848,
+      "patch_max_abs_delta": 0.278861939907074
+    },
+    {
+      "image": "images/missing_cable/cable_000098_a78d21460f95.png",
+      "image_sha256": "06614858d528140074339f3cbae701aa46abfe49c00db53fd4541e3f6dcb35f7",
+      "label": 1,
+      "float_topk": 0.7596678137779236,
+      "quant_topk": 0.8643183708190918,
+      "patch_mean_abs_delta": 0.009805618785321712,
+      "patch_max_abs_delta": 0.29368799924850464
+    },
+    {
+      "image": "images/missing_cable/cable_000099_d604afc4646c.png",
+      "image_sha256": "3dbbfdfdccb898db0c6aad8ef8950706bf7f1f1850dbd6945130a0b30fa8e129",
+      "label": 1,
+      "float_topk": 0.7739154100418091,
+      "quant_topk": 0.8894158601760864,
+      "patch_mean_abs_delta": 0.010324747301638126,
+      "patch_max_abs_delta": 0.3046213388442993
+    },
+    {
+      "image": "images/missing_cable/cable_000100_dfbca1215e43.png",
+      "image_sha256": "2085dea02b34187bd1d2683400fdfed6895675e7843e96475cfbf64d540ceadd",
+      "label": 1,
+      "float_topk": 0.7200335264205933,
+      "quant_topk": 0.8470364809036255,
+      "patch_mean_abs_delta": 0.009635393507778645,
+      "patch_max_abs_delta": 0.28946036100387573
+    },
+    {
+      "image": "images/missing_cable/cable_000101_0f3430f37499.png",
+      "image_sha256": "30d2daef0d0902c29694c359394acd28fee165c03bd1cb8a586c7cdb94c4d23f",
+      "label": 1,
+      "float_topk": 0.7535096406936646,
+      "quant_topk": 0.8654195070266724,
+      "patch_mean_abs_delta": 0.009829983115196228,
+      "patch_max_abs_delta": 0.28858429193496704
+    },
+    {
+      "image": "images/missing_wire/cable_000000_b98cea9ce46b.png",
+      "image_sha256": "047448c733fa0f66e52167193f88bfbf20ad7f45f2a54c647210de7aba244bc6",
+      "label": 1,
+      "float_topk": 0.5717968940734863,
+      "quant_topk": 0.647005558013916,
+      "patch_mean_abs_delta": 0.00923035480082035,
+      "patch_max_abs_delta": 0.2874383330345154
+    },
+    {
+      "image": "images/missing_wire/cable_000001_9111a6fc638d.png",
+      "image_sha256": "16cd67615401d17ebb3e804b075d86dd7d2b6bb2ad028b3d73df7c6ffcbd0bf2",
+      "label": 1,
+      "float_topk": 0.6393774151802063,
+      "quant_topk": 0.7109179496765137,
+      "patch_mean_abs_delta": 0.009656221605837345,
+      "patch_max_abs_delta": 0.28900784254074097
+    },
+    {
+      "image": "images/missing_wire/cable_000002_9cf55ea80213.png",
+      "image_sha256": "9f39f6cef78b39b965e0320198123f33dd5035bea577424b127cd8d8936ac6ab",
+      "label": 1,
+      "float_topk": 0.5704487562179565,
+      "quant_topk": 0.6488147974014282,
+      "patch_mean_abs_delta": 0.00892617180943489,
+      "patch_max_abs_delta": 0.2999347150325775
+    },
+    {
+      "image": "images/missing_wire/cable_000003_b0e5e9ad5911.png",
+      "image_sha256": "2efe77becb73da60fc4dbb3b3d39f84c13c52f81cd5d3cacb76fa245989fc586",
+      "label": 1,
+      "float_topk": 0.5486378073692322,
+      "quant_topk": 0.6340018510818481,
+      "patch_mean_abs_delta": 0.008936316706240177,
+      "patch_max_abs_delta": 0.2720608413219452
+    },
+    {
+      "image": "images/missing_wire/cable_000004_168f6dd7c679.png",
+      "image_sha256": "ed804fef8a705d8b12aee2e6fbe077417308bf13baecbbf6d736a70a4144ef21",
+      "label": 1,
+      "float_topk": 0.6143201589584351,
+      "quant_topk": 0.6813539862632751,
+      "patch_mean_abs_delta": 0.00943936686962843,
+      "patch_max_abs_delta": 0.2896656394004822
+    },
+    {
+      "image": "images/missing_wire/cable_000005_30fb5b22e9a6.png",
+      "image_sha256": "24bfbe7257a9e62a0d1221980379e941b89a7b48aa8a945cb5a43eedbb45ea1e",
+      "label": 1,
+      "float_topk": 0.593475341796875,
+      "quant_topk": 0.6875831484794617,
+      "patch_mean_abs_delta": 0.009304331615567207,
+      "patch_max_abs_delta": 0.31636205315589905
+    },
+    {
+      "image": "images/missing_wire/cable_000006_abc8db5c22ad.png",
+      "image_sha256": "b3dbb3764c0e2ad8126f41dc5599bf13c77916918321e01666b41e50fdff1a97",
+      "label": 1,
+      "float_topk": 0.5551344156265259,
+      "quant_topk": 0.6531223058700562,
+      "patch_mean_abs_delta": 0.009502865374088287,
+      "patch_max_abs_delta": 0.2848089635372162
+    },
+    {
+      "image": "images/missing_wire/cable_000007_fc41f89787ce.png",
+      "image_sha256": "1a757754e12eb09e83c172c520dd7ac7fb14486d22aba2269c3853b8fb24b116",
+      "label": 1,
+      "float_topk": 0.5895615816116333,
+      "quant_topk": 0.6684256792068481,
+      "patch_mean_abs_delta": 0.009279297664761543,
+      "patch_max_abs_delta": 0.28121939301490784
+    },
+    {
+      "image": "images/missing_wire/cable_000008_eef96dd6d9fe.png",
+      "image_sha256": "bda87e4ff4bdc059596d696b69e5ff0af96239e52226d175eee30ee0e6474fe1",
+      "label": 1,
+      "float_topk": 0.5988696813583374,
+      "quant_topk": 0.6921111345291138,
+      "patch_mean_abs_delta": 0.009133639745414257,
+      "patch_max_abs_delta": 0.2919313907623291
+    },
+    {
+      "image": "images/missing_wire/cable_000009_25b76856f16d.png",
+      "image_sha256": "8e8e7ca05e7e9e51d871f425696349fc08bc88ee0f29e7d4e5a93cdacc8e834b",
+      "label": 1,
+      "float_topk": 0.5748529434204102,
+      "quant_topk": 0.6565016508102417,
+      "patch_mean_abs_delta": 0.00933171808719635,
+      "patch_max_abs_delta": 0.26921749114990234
+    },
+    {
+      "image": "images/poke_insulation/cable_000102_e3339a0c5e55.png",
+      "image_sha256": "7263989f9029be3a712e6d23024f699ca9fd69082ba1c8e704668ddf2a25db00",
+      "label": 1,
+      "float_topk": 0.552176833152771,
+      "quant_topk": 0.6461907029151917,
+      "patch_mean_abs_delta": 0.009273750707507133,
+      "patch_max_abs_delta": 0.2865833342075348
+    },
+    {
+      "image": "images/poke_insulation/cable_000103_2d69d85798e4.png",
+      "image_sha256": "ae7f8f5bc20c5bb8e63225224439e2ce0cc731f0b910bd493dec717bfb0dd800",
+      "label": 1,
+      "float_topk": 0.5899948477745056,
+      "quant_topk": 0.6640300750732422,
+      "patch_mean_abs_delta": 0.009529510512948036,
+      "patch_max_abs_delta": 0.28043609857559204
+    },
+    {
+      "image": "images/poke_insulation/cable_000104_1f23ba6540b7.png",
+      "image_sha256": "0517c23fb2db704c3375c6bf483e7602803be0782d8c604e5398d2d4092e7a99",
+      "label": 1,
+      "float_topk": 0.611465334892273,
+      "quant_topk": 0.6687318086624146,
+      "patch_mean_abs_delta": 0.009601269848644733,
+      "patch_max_abs_delta": 0.3023247718811035
+    },
+    {
+      "image": "images/poke_insulation/cable_000105_eabb128034ad.png",
+      "image_sha256": "6f9cf395bacc0734379a971c401479639ad95d07062df74e2dedcee36b9b2b3d",
+      "label": 1,
+      "float_topk": 0.5597730875015259,
+      "quant_topk": 0.6470198631286621,
+      "patch_mean_abs_delta": 0.009217394515872002,
+      "patch_max_abs_delta": 0.2774442136287689
+    },
+    {
+      "image": "images/poke_insulation/cable_000106_1cc9ed2a883d.png",
+      "image_sha256": "58006a5040b837ae973adbba2ac62c3b60fd0f2836fd35367b98307e7d37f0a7",
+      "label": 1,
+      "float_topk": 0.5812647938728333,
+      "quant_topk": 0.6621291041374207,
+      "patch_mean_abs_delta": 0.009341193363070488,
+      "patch_max_abs_delta": 0.28204694390296936
+    },
+    {
+      "image": "images/poke_insulation/cable_000107_5f8c5a5f0c1d.png",
+      "image_sha256": "41da2f0c5cc0b194257b597c1d39508344ec3dad5ea32d60222d3f2ccbd78c8d",
+      "label": 1,
+      "float_topk": 0.6057494878768921,
+      "quant_topk": 0.6749008893966675,
+      "patch_mean_abs_delta": 0.009326586499810219,
+      "patch_max_abs_delta": 0.2795947790145874
+    },
+    {
+      "image": "images/poke_insulation/cable_000108_d516feacfe46.png",
+      "image_sha256": "0ba85a51da42cfe0944f1ed3d1af36e3d1abf836b20c6516d78dc24f98ab3b2f",
+      "label": 1,
+      "float_topk": 0.6228311061859131,
+      "quant_topk": 0.6804257035255432,
+      "patch_mean_abs_delta": 0.009699213318526745,
+      "patch_max_abs_delta": 0.28053051233291626
+    },
+    {
+      "image": "images/poke_insulation/cable_000109_56c0c63938c0.png",
+      "image_sha256": "9cb9a8184632f1d17cdea28d701a56601c40d7785e7ac2db681cbcd10ed1c95d",
+      "label": 1,
+      "float_topk": 0.5894252061843872,
+      "quant_topk": 0.6625334024429321,
+      "patch_mean_abs_delta": 0.00939650647342205,
+      "patch_max_abs_delta": 0.2838744521141052
+    },
+    {
+      "image": "images/poke_insulation/cable_000110_81dec3c61e8f.png",
+      "image_sha256": "df97b48cc637a6b9fa1c227762cc9c6bdf818b9b9cce346add94b3ac881edb0e",
+      "label": 1,
+      "float_topk": 0.6166254281997681,
+      "quant_topk": 0.6801546812057495,
+      "patch_mean_abs_delta": 0.009386985562741756,
+      "patch_max_abs_delta": 0.2945237159729004
+    },
+    {
+      "image": "images/poke_insulation/cable_000111_3284c172c7dd.png",
+      "image_sha256": "ac6168276c1a343485cee162747126c9b2d91aaa4dbcd39c83641c62ada0c3ec",
+      "label": 1,
+      "float_topk": 0.5966235995292664,
+      "quant_topk": 0.673112690448761,
+      "patch_mean_abs_delta": 0.009491757489740849,
+      "patch_max_abs_delta": 0.2724045217037201
+    }
+  ]
+}

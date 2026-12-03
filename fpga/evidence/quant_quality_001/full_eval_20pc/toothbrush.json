@@ -1,0 +1,401 @@
+{
+  "category": "toothbrush",
+  "scope": "all materialized test images, selected K=3000 float bank, 20pc-quantized CNN, unchanged frozen threshold",
+  "bank_raw_sha256": "b0b88baedae0aa4bc3cd046a32190161b58ea58ca40feeb9d3bd6066dcf5be87",
+  "threshold": 0.386632,
+  "image_count": 42,
+  "good_count": 12,
+  "defect_count": 30,
+  "float_quality": {
+    "image_auroc": 0.9916666666666667,
+    "good_pass_rate": 0.9166666666666666,
+    "false_pass_rate_defect": 0.0
+  },
+  "quant_quality": {
+    "image_auroc": 0.8833333333333333,
+    "good_pass_rate": 0.0,
+    "false_pass_rate_defect": 0.0
+  },
+  "score_mean_abs_delta": 0.19610789063430967,
+  "decision_disagreements": 11,
+  "rows": [
+    {
+      "image": "images/defective/toothbrush_000000_de2278322791.png",
+      "image_sha256": "302e006317f07eec99266bd18d1a8947d869d956be4a96a7f972b315c2e6d434",
+      "label": 1,
+      "float_topk": 0.48696184158325195,
+      "quant_topk": 0.6473565101623535,
+      "patch_mean_abs_delta": 0.01071727555245161,
+      "patch_max_abs_delta": 0.2509745657444
+    },
+    {
+      "image": "images/defective/toothbrush_000001_f39153d9a041.png",
+      "image_sha256": "2cd872623f345736cbb563e3f97af9aabfef8952c50eea4d4731e7a007f6eaf8",
+      "label": 1,
+      "float_topk": 0.5537847280502319,
+      "quant_topk": 0.6756204962730408,
+      "patch_mean_abs_delta": 0.010738336481153965,
+      "patch_max_abs_delta": 0.2571954131126404
+    },
+    {
+      "image": "images/defective/toothbrush_000002_fb2ef587814d.png",
+      "image_sha256": "81ce1f6676268ed6531a9f4c1bf625e356ccd8d358538ada86c865764a6c568e",
+      "label": 1,
+      "float_topk": 0.6067322492599487,
+      "quant_topk": 0.6992726922035217,
+      "patch_mean_abs_delta": 0.010459072887897491,
+      "patch_max_abs_delta": 0.2540910542011261
+    },
+    {
+      "image": "images/defective/toothbrush_000003_8394b56cef29.png",
+      "image_sha256": "3fe5288c66642da3882cbcc54f160eb8aba696cae1bde67a3b1cdc9423dfaf3e",
+      "label": 1,
+      "float_topk": 0.4299224317073822,
+      "quant_topk": 0.6492687463760376,
+      "patch_mean_abs_delta": 0.010748605243861675,
+      "patch_max_abs_delta": 0.2535240054130554
+    },
+    {
+      "image": "images/defective/toothbrush_000004_320eaefe8e25.png",
+      "image_sha256": "5c7709c3f44bcba6d970618879f43004fa1032be9c447a7f8a4a485fa514223c",
+      "label": 1,
+      "float_topk": 0.6042658090591431,
+      "quant_topk": 0.6911470293998718,
+      "patch_mean_abs_delta": 0.01074199192225933,
+      "patch_max_abs_delta": 0.25450044870376587
+    },
+    {
+      "image": "images/defective/toothbrush_000005_cc146e9e2e05.png",
+      "image_sha256": "dc44422eceab971491839521dcc8b92b4ae30886101c278d82f702ff2f312209",
+      "label": 1,
+      "float_topk": 0.5360444784164429,
+      "quant_topk": 0.6624472737312317,
+      "patch_mean_abs_delta": 0.010587774217128754,
+      "patch_max_abs_delta": 0.25682494044303894
+    },
+    {
+      "image": "images/defective/toothbrush_000006_736feed9bcb0.png",
+      "image_sha256": "d40570e8f6c8c3b0e4b31d4a0fcfa549d0f2892a91cc72ffbddf46bcf5d4c62b",
+      "label": 1,
+      "float_topk": 0.3995707929134369,
+      "quant_topk": 0.6462047100067139,
+      "patch_mean_abs_delta": 0.010833422653377056,
+      "patch_max_abs_delta": 0.2548850178718567
+    },
+    {
+      "image": "images/defective/toothbrush_000007_ef7a59fb7b4c.png",
+      "image_sha256": "329caab961ce7f12dff79ff60f40909dc99c707efe1efa97dc820c7cbb27e910",
+      "label": 1,
+      "float_topk": 0.5406444668769836,
+      "quant_topk": 0.6721817255020142,
+      "patch_mean_abs_delta": 0.01062333956360817,
+      "patch_max_abs_delta": 0.25147274136543274
+    },
+    {
+      "image": "images/defective/toothbrush_000008_2ee153cc9e28.png",
+      "image_sha256": "22fbfcc47f16eb1d9ff171d97348fbaffca2e9a0445bf4da2d1f20c0e99ae637",
+      "label": 1,
+      "float_topk": 0.584773600101471,
+      "quant_topk": 0.676510214805603,
+      "patch_mean_abs_delta": 0.010623353533446789,
+      "patch_max_abs_delta": 0.2547549605369568
+    },
+    {
+      "image": "images/defective/toothbrush_000009_ef488d03b033.png",
+      "image_sha256": "d99a5f19e5896ed0930c602cad7d3af2f2de799921e5d8b818ee42a1fce796be",
+      "label": 1,
+      "float_topk": 0.43224334716796875,
+      "quant_topk": 0.6506326198577881,
+      "patch_mean_abs_delta": 0.010769433341920376,
+      "patch_max_abs_delta": 0.254345178604126
+    },
+    {
+      "image": "images/defective/toothbrush_000010_3eb5fa87b381.png",
+      "image_sha256": "430f40e1bf98de0a16ae0a08d7fcd07b1c255ee183d22cde9e8e1b18952589c6",
+      "label": 1,
+      "float_topk": 0.6794474124908447,
+      "quant_topk": 0.737728476524353,
+      "patch_mean_abs_delta": 0.010685336776077747,
+      "patch_max_abs_delta": 0.2552894353866577
+    },
+    {
+      "image": "images/defective/toothbrush_000011_8d544ec8c710.png",
+      "image_sha256": "062c032437f3077c32cae0da7562bfa9f9dd5b04d14ab977230b295023ba603e",
+      "label": 1,
+      "float_topk": 0.3888987898826599,
+      "quant_topk": 0.6476902961730957,
+      "patch_mean_abs_delta": 0.010680451057851315,
+      "patch_max_abs_delta": 0.2551752030849457
+    },
+    {
+      "image": "images/defective/toothbrush_000012_3dfff03e6ca6.png",
+      "image_sha256": "f775b516e2c580f001a815862832dc0c7489d4eb6b13e4b55ce6c7a9be08afed",
+      "label": 1,
+      "float_topk": 0.5926313996315002,
+      "quant_topk": 0.6936438083648682,
+      "patch_mean_abs_delta": 0.010753979906439781,
+      "patch_max_abs_delta": 0.2513103485107422
+    },
+    {
+      "image": "images/defective/toothbrush_000013_be20a8d0dac4.png",
+      "image_sha256": "969a6ca5f464e3e1967f1c288f04085ff48a0bb1ad916348ae56d4821d097e1a",
+      "label": 1,
+      "float_topk": 0.42512044310569763,
+      "quant_topk": 0.6475615501403809,
+      "patch_mean_abs_delta": 0.010772041976451874,
+      "patch_max_abs_delta": 0.25136545300483704
+    },
+    {
+      "image": "images/defective/toothbrush_000014_f5bfbd1d0dad.png",
+      "image_sha256": "202f1bb5db0b774d076b27c8ba29da45ff39edbb57d31930d59a5df41d443f56",
+      "label": 1,
+      "float_topk": 0.41110658645629883,
+      "quant_topk": 0.6461033821105957,
+      "patch_mean_abs_delta": 0.010785581544041634,
+      "patch_max_abs_delta": 0.2539510130882263
+    },
+    {
+      "image": "images/defective/toothbrush_000015_1d0fb5d41054.png",
+      "image_sha256": "e181af8c8ed034333e1d4ce01a4ab3dedc07618eba4442eca6550f5dbf07b16b",
+      "label": 1,
+      "float_topk": 0.3953595757484436,
+      "quant_topk": 0.6481948494911194,
+      "patch_mean_abs_delta": 0.010848763398826122,
+      "patch_max_abs_delta": 0.25356969237327576
+    },
+    {
+      "image": "images/defective/toothbrush_000016_5cfd366c55a4.png",
+      "image_sha256": "b4e242b572ce7c87771e8435665307c9398e80b77280a9640162b7b731dbc565",
+      "label": 1,
+      "float_topk": 0.5970074534416199,
+      "quant_topk": 0.691468358039856,
+      "patch_mean_abs_delta": 0.010698683559894562,
+      "patch_max_abs_delta": 0.25789356231689453
+    },
+    {
+      "image": "images/defective/toothbrush_000017_05c7df891fb7.png",
+      "image_sha256": "cb140ff21d750ae364c0b31d4f95a830f60022e72c5b40a9fe66894e8a825166",
+      "label": 1,
+      "float_topk": 0.44576239585876465,
+      "quant_topk": 0.6537057757377625,
+      "patch_mean_abs_delta": 0.01080274023115635,
+      "patch_max_abs_delta": 0.250594824552536
+    },
+    {
+      "image": "images/defective/toothbrush_000018_ef984b6f5e26.png",
+      "image_sha256": "0e8a0d716d2740e98387e09c341a600883be9a729994a2a8faabefe3c5379c46",
+      "label": 1,
+      "float_topk": 0.5970485806465149,
+      "quant_topk": 0.6902170777320862,
+      "patch_mean_abs_delta": 0.010647703893482685,
+      "patch_max_abs_delta": 0.2537803649902344
+    },
+    {
+      "image": "images/defective/toothbrush_000019_4dd486a85889.png",
+      "image_sha256": "a9544a6efdb5bac90b9df147f8134a5a70dbe4921d6b5c1d70c57aeafe102c35",
+      "label": 1,
+      "float_topk": 0.6218668222427368,
+      "quant_topk": 0.6992270946502686,
+      "patch_mean_abs_delta": 0.010610879398882389,
+      "patch_max_abs_delta": 0.2566465437412262
+    },
+    {
+      "image": "images/defective/toothbrush_000020_b31876623cdd.png",
+      "image_sha256": "de2b4db4abad66dddda519b393f7a352a67b35dd94df45d53666425da076e150",
+      "label": 1,
+      "float_topk": 0.6044776439666748,
+      "quant_topk": 0.6988683938980103,
+      "patch_mean_abs_delta": 0.010636120103299618,
+      "patch_max_abs_delta": 0.2522035539150238
+    },
+    {
+      "image": "images/defective/toothbrush_000021_b127a9848b24.png",
+      "image_sha256": "9e3a4eebfdb8845c52eb85206e7ecf0367d3bdf5d50b1d17b35d540130d76533",
+      "label": 1,
+      "float_topk": 0.4646102488040924,
+      "quant_topk": 0.6509581208229065,
+      "patch_mean_abs_delta": 0.01074283104389906,
+      "patch_max_abs_delta": 0.2542893588542938
+    },
+    {
+      "image": "images/defective/toothbrush_000022_af55f6c5deb3.png",
+      "image_sha256": "35a8f40c7b42789d932bee373af1fbe8e1a4bad08db1284673080f9965b2e808",
+      "label": 1,
+      "float_topk": 0.40368443727493286,
+      "quant_topk": 0.6506952047348022,
+      "patch_mean_abs_delta": 0.010854109190404415,
+      "patch_max_abs_delta": 0.2535121738910675
+    },
+    {
+      "image": "images/defective/toothbrush_000023_8f5d009d8430.png",
+      "image_sha256": "d1709ca2445bebc058eef17bbdd3989d7988538d9d66d974ce03ed0f42360cd2",
+      "label": 1,
+      "float_topk": 0.4598275125026703,
+      "quant_topk": 0.654538094997406,
+      "patch_mean_abs_delta": 0.010613881051540375,
+      "patch_max_abs_delta": 0.2560271918773651
+    },
+    {
+      "image": "images/defective/toothbrush_000024_11804c6bb07b.png",
+      "image_sha256": "0a99a432cf9d3eebbba21e71951ccc90deed16a926bcc61c16063823ed3051ac",
+      "label": 1,
+      "float_topk": 0.6122332811355591,
+      "quant_topk": 0.7069496512413025,
+      "patch_mean_abs_delta": 0.010738029144704342,
+      "patch_max_abs_delta": 0.2532707452774048
+    },
+    {
+      "image": "images/defective/toothbrush_000025_9afdebde33e7.png",
+      "image_sha256": "ac2ccbfe9a389c5b7ba862e3de40dbe10b34b7631b6806a8b0d5375c195a1384",
+      "label": 1,
+      "float_topk": 0.517250657081604,
+      "quant_topk": 0.6660420298576355,
+      "patch_mean_abs_delta": 0.010745360516011715,
+      "patch_max_abs_delta": 0.2490863800048828
+    },
+    {
+      "image": "images/defective/toothbrush_000026_fd94ebcc59ad.png",
+      "image_sha256": "dc9f72cc8b3147201eb205e3971f975c7a942cbe9ad398d7d10c73e4662def20",
+      "label": 1,
+      "float_topk": 0.38951370120048523,
+      "quant_topk": 0.6445678472518921,
+      "patch_mean_abs_delta": 0.01080110389739275,
+      "patch_max_abs_delta": 0.2561793327331543
+    },
+    {
+      "image": "images/defective/toothbrush_000027_2ba03091780d.png",
+      "image_sha256": "b43371e775500c2474615e5686a90ca1b07e5eacfac6516ff6bed7efcb14972c",
+      "label": 1,
+      "float_topk": 0.442702054977417,
+      "quant_topk": 0.6475139856338501,
+      "patch_mean_abs_delta": 0.010716046206653118,
+      "patch_max_abs_delta": 0.25390923023223877
+    },
+    {
+      "image": "images/defective/toothbrush_000028_5b0188cd9ea9.png",
+      "image_sha256": "b8f80ca8f98b72d68e5f7059faf97c8e04c9d67e960bc30f8592a2a4ee0b7eec",
+      "label": 1,
+      "float_topk": 0.5075767636299133,
+      "quant_topk": 0.6602052450180054,
+      "patch_mean_abs_delta": 0.010795275680720806,
+      "patch_max_abs_delta": 0.25397512316703796
+    },
+    {
+      "image": "images/defective/toothbrush_000029_7885e3ab13ac.png",
+      "image_sha256": "b240dd7452e7b8a714eb8ac49e18c437d600e5ca14c4da8f59ac14b5333dea5e",
+      "label": 1,
+      "float_topk": 0.41973671317100525,
+      "quant_topk": 0.6513118147850037,
+      "patch_mean_abs_delta": 0.010841301642358303,
+      "patch_max_abs_delta": 0.25737839937210083
+    },
+    {
+      "image": "images/good/toothbrush_000030_7f4190207812.png",
+      "image_sha256": "89f04b5258ee3602dffeed4322fdd4064e7c0e07b749ce75557c428a1ae6527f",
+      "label": 0,
+      "float_topk": 0.355823814868927,
+      "quant_topk": 0.6414963006973267,
+      "patch_mean_abs_delta": 0.010585612617433071,
+      "patch_max_abs_delta": 0.25329461693763733
+    },
+    {
+      "image": "images/good/toothbrush_000031_71325f8b4616.png",
+      "image_sha256": "b8546f92e99a21793b304c1ec3e8e270b2de5c48027a5e6e7b79d79cabd18215",
+      "label": 0,
+      "float_topk": 0.3649165630340576,
+      "quant_topk": 0.629469633102417,
+      "patch_mean_abs_delta": 0.01056895311921835,
+      "patch_max_abs_delta": 0.25560370087623596
+    },
+    {
+      "image": "images/good/toothbrush_000032_b9f64021f591.png",
+      "image_sha256": "adbd3a00723655f8438e1455f1724af2e0f09965391709619aa50f3e4d52a21f",
+      "label": 0,
+      "float_topk": 0.3665309250354767,
+      "quant_topk": 0.6446915864944458,
+      "patch_mean_abs_delta": 0.010615094564855099,
+      "patch_max_abs_delta": 0.25739994645118713
+    },
+    {
+      "image": "images/good/toothbrush_000033_468b23eca186.png",
+      "image_sha256": "361b85d6a18032911034addea0e9428a2e849936a4437e10c6f0be0518fba8a9",
+      "label": 0,
+      "float_topk": 0.35386428236961365,
+      "quant_topk": 0.6325487494468689,
+      "patch_mean_abs_delta": 0.010365715250372887,
+      "patch_max_abs_delta": 0.25603950023651123
+    },
+    {
+      "image": "images/good/toothbrush_000034_1127b753d77c.png",
+      "image_sha256": "57c7641c3d0f40665297cab9ee5a00784081df3561e68417f5dc6aa0f4134c37",
+      "label": 0,
+      "float_topk": 0.36400672793388367,
+      "quant_topk": 0.6509140729904175,
+      "patch_mean_abs_delta": 0.010747309774160385,
+      "patch_max_abs_delta": 0.25575900077819824
+    },
+    {
+      "image": "images/good/toothbrush_000035_d82cce224609.png",
+      "image_sha256": "f9a5cafd221ba348bb710b5ee312023100ff1a69c8dc70df8cb2692450c246c4",
+      "label": 0,
+      "float_topk": 0.353956401348114,
+      "quant_topk": 0.639811635017395,
+      "patch_mean_abs_delta": 0.010440198704600334,
+      "patch_max_abs_delta": 0.2562100291252136
+    },
+    {
+      "image": "images/good/toothbrush_000036_f7ac48591dc3.png",
+      "image_sha256": "36d544049f904562027fd0ddc3b20893170980972637a908918e2be9f3e54f2c",
+      "label": 0,
+      "float_topk": 0.3608349859714508,
+      "quant_topk": 0.6416734457015991,
+      "patch_mean_abs_delta": 0.010443083941936493,
+      "patch_max_abs_delta": 0.2577085793018341
+    },
+    {
+      "image": "images/good/toothbrush_000037_e34115e9dda9.png",
+      "image_sha256": "93c0f04982d915c6fd1108f72401e1ea04cee67e3c6e609eddb0284840c91414",
+      "label": 0,
+      "float_topk": 0.39718687534332275,
+      "quant_topk": 0.6498353481292725,
+      "patch_mean_abs_delta": 0.010834825225174427,
+      "patch_max_abs_delta": 0.25182604789733887
+    },
+    {
+      "image": "images/good/toothbrush_000038_4d3d47081f5c.png",
+      "image_sha256": "6154e71f9a5ecf17355547f51e520b3bcbe95cce81776707859c1b996d526eb6",
+      "label": 0,
+      "float_topk": 0.3855981230735779,
+      "quant_topk": 0.6411812901496887,
+      "patch_mean_abs_delta": 0.010397977195680141,
+      "patch_max_abs_delta": 0.2553241550922394
+    },
+    {
+      "image": "images/good/toothbrush_000039_81c41e501b4d.png",
+      "image_sha256": "0ab0c448954254b2ac3e98f1246c04ce916c0e243e5d5296d9fcaf1f7079baa5",
+      "label": 0,
+      "float_topk": 0.38110700249671936,
+      "quant_topk": 0.6400318741798401,
+      "patch_mean_abs_delta": 0.010441392660140991,
+      "patch_max_abs_delta": 0.25529682636260986
+    },
+    {
+      "image": "images/good/toothbrush_000040_98dcac3282da.png",
+      "image_sha256": "cad5a70ef98e69396bd8c0dafdecdb5641210b959e7ee6bee46e34fcb83dbe0f",
+      "label": 0,
+      "float_topk": 0.34749048948287964,
+      "quant_topk": 0.6484261751174927,
+      "patch_mean_abs_delta": 0.010787931270897388,
+      "patch_max_abs_delta": 0.25402703881263733
+    },
+    {
+      "image": "images/good/toothbrush_000041_4bfc391bc16c.png",
+      "image_sha256": "f518a0782b414d33308d8525f789d8e3d1abfd8afe3eaf3ed1ca6cebd8041334",
+      "label": 0,
+      "float_topk": 0.3506030738353729,
+      "quant_topk": 0.6513437032699585,
+      "patch_mean_abs_delta": 0.010812166146934032,
+      "patch_max_abs_delta": 0.2512410283088684
+    }
+  ]
+}

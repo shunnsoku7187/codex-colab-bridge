@@ -1,0 +1,1382 @@
+{
+  "category": "zipper",
+  "scope": "all materialized test images, selected K=3000 float bank, 20pc-quantized CNN, unchanged frozen threshold",
+  "bank_raw_sha256": "81410b62f84f6d1a33802fe654874933262aa0baa9764b8e7ffde6f647775573",
+  "threshold": 0.434369,
+  "image_count": 151,
+  "good_count": 32,
+  "defect_count": 119,
+  "float_quality": {
+    "image_auroc": 0.975577731092437,
+    "good_pass_rate": 0.8125,
+    "false_pass_rate_defect": 0.01680672268907563
+  },
+  "quant_quality": {
+    "image_auroc": 0.7232142857142857,
+    "good_pass_rate": 0.0,
+    "false_pass_rate_defect": 0.0
+  },
+  "score_mean_abs_delta": 0.16582670965731539,
+  "decision_disagreements": 28,
+  "rows": [
+    {
+      "image": "images/broken_teeth/zipper_000000_2c48c026e597.png",
+      "image_sha256": "96db9d380f685d0dfaa11ce66733bf40fec8fa76e2dd4fbf564ff9da76b01ba7",
+      "label": 1,
+      "float_topk": 0.4561479985713959,
+      "quant_topk": 0.6786489486694336,
+      "patch_mean_abs_delta": 0.012622353620827198,
+      "patch_max_abs_delta": 0.3501339554786682
+    },
+    {
+      "image": "images/broken_teeth/zipper_000001_b84f1394f377.png",
+      "image_sha256": "48ebff7059225d882523260d42f5cd55aae3b06bf045e7a8effaf4146e655c04",
+      "label": 1,
+      "float_topk": 0.49652236700057983,
+      "quant_topk": 0.6692940592765808,
+      "patch_mean_abs_delta": 0.012685182504355907,
+      "patch_max_abs_delta": 0.36204320192337036
+    },
+    {
+      "image": "images/broken_teeth/zipper_000002_81c3639fbfea.png",
+      "image_sha256": "3b90524d9ed33eca245addea5d1aac3c36c241e5c976e367ab8804e26b46239d",
+      "label": 1,
+      "float_topk": 0.749424159526825,
+      "quant_topk": 0.8179249167442322,
+      "patch_mean_abs_delta": 0.012221740558743477,
+      "patch_max_abs_delta": 0.358051061630249
+    },
+    {
+      "image": "images/broken_teeth/zipper_000003_b70a5a215904.png",
+      "image_sha256": "e283c6a3b5535eb2e338c0acc6cb5a09865f994759accdd9fe9365ca19890904",
+      "label": 1,
+      "float_topk": 0.6281179785728455,
+      "quant_topk": 0.7542545795440674,
+      "patch_mean_abs_delta": 0.012499455362558365,
+      "patch_max_abs_delta": 0.3631443977355957
+    },
+    {
+      "image": "images/broken_teeth/zipper_000004_c21539702cdc.png",
+      "image_sha256": "cc42c2ea9353030a2a4c5fc06d226834cdcbbab238887dc374c4417105a70be4",
+      "label": 1,
+      "float_topk": 0.4716382324695587,
+      "quant_topk": 0.6875696182250977,
+      "patch_mean_abs_delta": 0.012343248352408409,
+      "patch_max_abs_delta": 0.37385642528533936
+    },
+    {
+      "image": "images/broken_teeth/zipper_000005_994c7e020c67.png",
+      "image_sha256": "5a74e99bbcf89a8ab5afeea8943800ae3faf9163a823923ad5639c6b286f3e34",
+      "label": 1,
+      "float_topk": 0.6047587394714355,
+      "quant_topk": 0.7001888155937195,
+      "patch_mean_abs_delta": 0.01225866936147213,
+      "patch_max_abs_delta": 0.37060800194740295
+    },
+    {
+      "image": "images/broken_teeth/zipper_000006_ad434705a701.png",
+      "image_sha256": "8e19b83e6c5a9813d6c7633ebbbaad506562c11efd7acea36c7a59ab922f5d3b",
+      "label": 1,
+      "float_topk": 0.461762011051178,
+      "quant_topk": 0.6891586780548096,
+      "patch_mean_abs_delta": 0.012435821816325188,
+      "patch_max_abs_delta": 0.36453762650489807
+    },
+    {
+      "image": "images/broken_teeth/zipper_000007_30f71aa9ad0c.png",
+      "image_sha256": "4860983d55657554f921788dcb22663281dfcae2374c71d66c22772867aec635",
+      "label": 1,
+      "float_topk": 0.5221115946769714,
+      "quant_topk": 0.6809865832328796,
+      "patch_mean_abs_delta": 0.012245786376297474,
+      "patch_max_abs_delta": 0.3544498085975647
+    },
+    {
+      "image": "images/broken_teeth/zipper_000008_164b90a7c2d3.png",
+      "image_sha256": "69b6cbae44b7c3f93fc9f3852067184b8c071e33d1aebc301e586c7088bdcb4c",
+      "label": 1,
+      "float_topk": 0.5501499772071838,
+      "quant_topk": 0.6917871236801147,
+      "patch_mean_abs_delta": 0.012224379926919937,
+      "patch_max_abs_delta": 0.36439189314842224
+    },
+    {
+      "image": "images/broken_teeth/zipper_000009_cf56ee61cc61.png",
+      "image_sha256": "3f4e499d395eb4f01b919396edb1ec226312ab3fe5b212c54763e2a0ccccaa59",
+      "label": 1,
+      "float_topk": 0.5420531034469604,
+      "quant_topk": 0.7195601463317871,
+      "patch_mean_abs_delta": 0.012924994342029095,
+      "patch_max_abs_delta": 0.3743027448654175
+    },
+    {
+      "image": "images/broken_teeth/zipper_000010_9d8da82b030d.png",
+      "image_sha256": "0f7799072bbbe618f11ad594a8690921e2f4fdd194b773a1e35c41a7b664a462",
+      "label": 1,
+      "float_topk": 0.5450990796089172,
+      "quant_topk": 0.7033624649047852,
+      "patch_mean_abs_delta": 0.012456884607672691,
+      "patch_max_abs_delta": 0.35541704297065735
+    },
+    {
+      "image": "images/broken_teeth/zipper_000011_af6add1292b7.png",
+      "image_sha256": "ba62eed85472c0e57ed5a62baa536d5dc2ae17c865d6bba99fe3c5b78972755d",
+      "label": 1,
+      "float_topk": 0.608772337436676,
+      "quant_topk": 0.6777121424674988,
+      "patch_mean_abs_delta": 0.012240998446941376,
+      "patch_max_abs_delta": 0.36580872535705566
+    },
+    {
+      "image": "images/broken_teeth/zipper_000012_13dcbef322d3.png",
+      "image_sha256": "d137a3f39fc4e6fd31f03dae9557b85ef0b214fd8b5dfed4c8a5ea0562a394ae",
+      "label": 1,
+      "float_topk": 0.703876256942749,
+      "quant_topk": 0.7985122799873352,
+      "patch_mean_abs_delta": 0.012384964153170586,
+      "patch_max_abs_delta": 0.35827815532684326
+    },
+    {
+      "image": "images/broken_teeth/zipper_000013_d9a2d61ff47e.png",
+      "image_sha256": "ff59bcf716577aaa78d78249a8700f1f4e6204e06a3ddbba89f4dbfff840d302",
+      "label": 1,
+      "float_topk": 0.6786215901374817,
+      "quant_topk": 0.7784566879272461,
+      "patch_mean_abs_delta": 0.012319367378950119,
+      "patch_max_abs_delta": 0.35972827672958374
+    },
+    {
+      "image": "images/broken_teeth/zipper_000014_6ac8420d3baa.png",
+      "image_sha256": "9ba83399cf54441364b643e5ac85b3cec7a791719649bf245047a3608a590f4d",
+      "label": 1,
+      "float_topk": 0.5013285875320435,
+      "quant_topk": 0.6774361729621887,
+      "patch_mean_abs_delta": 0.01243429072201252,
+      "patch_max_abs_delta": 0.3652604818344116
+    },
+    {
+      "image": "images/broken_teeth/zipper_000015_c0769a9a5d56.png",
+      "image_sha256": "cb157d333b55abd5cd4d5a93b8f75670d023841d6e431f4a613608eb14c45d28",
+      "label": 1,
+      "float_topk": 0.6193109154701233,
+      "quant_topk": 0.7077840566635132,
+      "patch_mean_abs_delta": 0.012585869058966637,
+      "patch_max_abs_delta": 0.36361098289489746
+    },
+    {
+      "image": "images/broken_teeth/zipper_000016_c4a0434f20f1.png",
+      "image_sha256": "c1fe6fc25fd5cc0f1d2042524cb2f24ae6510442837b5ff44906e07e9a7176e1",
+      "label": 1,
+      "float_topk": 0.46695056557655334,
+      "quant_topk": 0.6739889979362488,
+      "patch_mean_abs_delta": 0.01259967964142561,
+      "patch_max_abs_delta": 0.3686334490776062
+    },
+    {
+      "image": "images/broken_teeth/zipper_000017_f9b6c8b50f7a.png",
+      "image_sha256": "2a2d36c2736530248cec3f8b2e6839362f7edf1ddf881dd19dcbc649298efbac",
+      "label": 1,
+      "float_topk": 0.4442828297615051,
+      "quant_topk": 0.6827253699302673,
+      "patch_mean_abs_delta": 0.01251635979861021,
+      "patch_max_abs_delta": 0.3607751131057739
+    },
+    {
+      "image": "images/broken_teeth/zipper_000018_2bb360b397ea.png",
+      "image_sha256": "97d6f6aadd825fe9238c57b5132ef805ae0cc0c6670bb4e28a7425963e224483",
+      "label": 1,
+      "float_topk": 0.663840651512146,
+      "quant_topk": 0.756055474281311,
+      "patch_mean_abs_delta": 0.012121022678911686,
+      "patch_max_abs_delta": 0.3617541491985321
+    },
+    {
+      "image": "images/combined/zipper_000118_c58bb5bd6a47.png",
+      "image_sha256": "d49aabd43c235af38e66b56746b80631cd3d49979b57077eeddf3fc0574deeb0",
+      "label": 1,
+      "float_topk": 0.55169278383255,
+      "quant_topk": 0.6724686026573181,
+      "patch_mean_abs_delta": 0.01238402258604765,
+      "patch_max_abs_delta": 0.36343076825141907
+    },
+    {
+      "image": "images/combined/zipper_000119_394af9858ec8.png",
+      "image_sha256": "08bbbd45c791b3ca2c1cb85bdb998ea0ccfea6a853d7742480519c59b6b8be9c",
+      "label": 1,
+      "float_topk": 0.6522813439369202,
+      "quant_topk": 0.7402395606040955,
+      "patch_mean_abs_delta": 0.012284350581467152,
+      "patch_max_abs_delta": 0.3644160330295563
+    },
+    {
+      "image": "images/combined/zipper_000120_768e56ba6f53.png",
+      "image_sha256": "9ee7b659d7a4cefd11da56040f0b4004052f7c44fd398941c31344b1d3272326",
+      "label": 1,
+      "float_topk": 0.7348845601081848,
+      "quant_topk": 0.8084469437599182,
+      "patch_mean_abs_delta": 0.012246765196323395,
+      "patch_max_abs_delta": 0.35590672492980957
+    },
+    {
+      "image": "images/combined/zipper_000121_57d627aa4fc8.png",
+      "image_sha256": "502a3ff4b78ef02803dcbfa52b67c02b65b15ae47d3f8267733ccba7d9257cdf",
+      "label": 1,
+      "float_topk": 0.4883696138858795,
+      "quant_topk": 0.6608952879905701,
+      "patch_mean_abs_delta": 0.01217570248991251,
+      "patch_max_abs_delta": 0.35683751106262207
+    },
+    {
+      "image": "images/combined/zipper_000122_d4df3b58f457.png",
+      "image_sha256": "178e0cd5e99a505672683f56060ecd77d08b9763e4189173c14bf6ff1334f1a7",
+      "label": 1,
+      "float_topk": 0.5985419750213623,
+      "quant_topk": 0.6845256686210632,
+      "patch_mean_abs_delta": 0.012239567935466766,
+      "patch_max_abs_delta": 0.36579835414886475
+    },
+    {
+      "image": "images/combined/zipper_000123_30a79bef75fe.png",
+      "image_sha256": "9e67558e468c5d29b9441eb28474bb038abcbb316cc2ff8cf2f482b2facc83a4",
+      "label": 1,
+      "float_topk": 0.5000673532485962,
+      "quant_topk": 0.6900492906570435,
+      "patch_mean_abs_delta": 0.012402668595314026,
+      "patch_max_abs_delta": 0.3616212010383606
+    },
+    {
+      "image": "images/combined/zipper_000124_c5eabc413e41.png",
+      "image_sha256": "10ccd7c4ac220669ed3845d5911136471ff261006f81a99f28c7e7ebddcfeb33",
+      "label": 1,
+      "float_topk": 0.7207580208778381,
+      "quant_topk": 0.7530324459075928,
+      "patch_mean_abs_delta": 0.01272496860474348,
+      "patch_max_abs_delta": 0.35970789194107056
+    },
+    {
+      "image": "images/combined/zipper_000125_b1b11d91c0d7.png",
+      "image_sha256": "facdccaf52395954fd1653adeaa3e90da3c679fd5a8a9c3132c19d17d0a24068",
+      "label": 1,
+      "float_topk": 0.5764883756637573,
+      "quant_topk": 0.7349441051483154,
+      "patch_mean_abs_delta": 0.012236890383064747,
+      "patch_max_abs_delta": 0.35383662581443787
+    },
+    {
+      "image": "images/combined/zipper_000126_27ab4cc99577.png",
+      "image_sha256": "0cb0ff348686fb9b15ee259b6ed0639e8fddb0e747f53b04e605f07afa6edc65",
+      "label": 1,
+      "float_topk": 0.647074282169342,
+      "quant_topk": 0.7071213126182556,
+      "patch_mean_abs_delta": 0.012127542868256569,
+      "patch_max_abs_delta": 0.3618718683719635
+    },
+    {
+      "image": "images/combined/zipper_000127_096e034569df.png",
+      "image_sha256": "8c6f6b3f4bb19c214ea1976bf2b83e6a9e0f5a4edcd93209ce56f462744234f4",
+      "label": 1,
+      "float_topk": 0.7643254399299622,
+      "quant_topk": 0.8376365900039673,
+      "patch_mean_abs_delta": 0.01258762925863266,
+      "patch_max_abs_delta": 0.3697223365306854
+    },
+    {
+      "image": "images/combined/zipper_000128_e30a0a8c02c1.png",
+      "image_sha256": "e4bda9c0eb98f79f5bef6cb45d74419ae888fa5f74cd4e398a85c59590334bd7",
+      "label": 1,
+      "float_topk": 0.5673540234565735,
+      "quant_topk": 0.6915735602378845,
+      "patch_mean_abs_delta": 0.012561491690576077,
+      "patch_max_abs_delta": 0.3663763701915741
+    },
+    {
+      "image": "images/combined/zipper_000129_dd4731da6fe1.png",
+      "image_sha256": "c5e63cc85ad2734558e2e351b97dfb2bf8281366a9133d7eb7f888ead6ff1da3",
+      "label": 1,
+      "float_topk": 0.7199482321739197,
+      "quant_topk": 0.7624682784080505,
+      "patch_mean_abs_delta": 0.012291288003325462,
+      "patch_max_abs_delta": 0.359742671251297
+    },
+    {
+      "image": "images/combined/zipper_000130_095ada8946cc.png",
+      "image_sha256": "5bee0dbe9dc7dae095a22d0fd9a5ab04a88f1e2f0b8e9e80ede86118a8c53570",
+      "label": 1,
+      "float_topk": 0.6197731494903564,
+      "quant_topk": 0.7257155179977417,
+      "patch_mean_abs_delta": 0.012323626317083836,
+      "patch_max_abs_delta": 0.3577325940132141
+    },
+    {
+      "image": "images/combined/zipper_000131_0e8a884d89ca.png",
+      "image_sha256": "61f5c6b0821073dfc870ec3025a5f1a4885ca9e3849a280a699a6b09c9ff0e80",
+      "label": 1,
+      "float_topk": 0.7988255023956299,
+      "quant_topk": 0.833957850933075,
+      "patch_mean_abs_delta": 0.012042239308357239,
+      "patch_max_abs_delta": 0.3577355146408081
+    },
+    {
+      "image": "images/combined/zipper_000132_0ce773491af2.png",
+      "image_sha256": "4068526a5c5cf906b81744df6e7e5c423b018d6627b4d4371fdf0678e16d344e",
+      "label": 1,
+      "float_topk": 0.5295085310935974,
+      "quant_topk": 0.6970722079277039,
+      "patch_mean_abs_delta": 0.012120538391172886,
+      "patch_max_abs_delta": 0.3647524416446686
+    },
+    {
+      "image": "images/combined/zipper_000133_6355da9634da.png",
+      "image_sha256": "0d3887cd3610fc9cf051a5bbc7c61119d4f2c020cedfb621fa823e666bd43cff",
+      "label": 1,
+      "float_topk": 0.6222760081291199,
+      "quant_topk": 0.7114564776420593,
+      "patch_mean_abs_delta": 0.012500651180744171,
+      "patch_max_abs_delta": 0.3706347644329071
+    },
+    {
+      "image": "images/fabric_border/zipper_000134_1a6b1196b3a3.png",
+      "image_sha256": "e47731847e3a4f9e00043c50e96c3966474fca2d26faf367ca248a78d63b91d8",
+      "label": 1,
+      "float_topk": 0.5274520516395569,
+      "quant_topk": 0.681496262550354,
+      "patch_mean_abs_delta": 0.012275667861104012,
+      "patch_max_abs_delta": 0.3549341857433319
+    },
+    {
+      "image": "images/fabric_border/zipper_000135_773e806019f1.png",
+      "image_sha256": "42d96c2b4cf118c09ed9249b626378a725713e2490a685c19ecedfa5a9a36249",
+      "label": 1,
+      "float_topk": 0.7307069897651672,
+      "quant_topk": 0.7408619523048401,
+      "patch_mean_abs_delta": 0.012286897748708725,
+      "patch_max_abs_delta": 0.3609601855278015
+    },
+    {
+      "image": "images/fabric_border/zipper_000136_d4d54c1f60c1.png",
+      "image_sha256": "1d8c230307a493cab6a4de38bd8b1320f83c44aae1a5d956107ee7f88b6a1e00",
+      "label": 1,
+      "float_topk": 0.7468395233154297,
+      "quant_topk": 0.7656688094139099,
+      "patch_mean_abs_delta": 0.01210108119994402,
+      "patch_max_abs_delta": 0.3625411093235016
+    },
+    {
+      "image": "images/fabric_border/zipper_000137_13a4b98f9a43.png",
+      "image_sha256": "2acd29ef3a19ca824a7e9b52fa6bdd1ef59820a3e593db7e1ce4edeba53a11a5",
+      "label": 1,
+      "float_topk": 0.725501298904419,
+      "quant_topk": 0.7596905827522278,
+      "patch_mean_abs_delta": 0.012320408597588539,
+      "patch_max_abs_delta": 0.3610292673110962
+    },
+    {
+      "image": "images/fabric_border/zipper_000138_dd1ef9dbf601.png",
+      "image_sha256": "0501c4f06ddf56e733d7352751f6a52408c9f706888bb3bc5c8303d236eb6d45",
+      "label": 1,
+      "float_topk": 0.8156009316444397,
+      "quant_topk": 0.8364583849906921,
+      "patch_mean_abs_delta": 0.012119293212890625,
+      "patch_max_abs_delta": 0.36491259932518005
+    },
+    {
+      "image": "images/fabric_border/zipper_000139_98b50c198d85.png",
+      "image_sha256": "e11b773da9c049c0406c5c6250f8a9cf5df8e41c8a0f940bf9a76fcf1537a798",
+      "label": 1,
+      "float_topk": 0.7824226021766663,
+      "quant_topk": 0.7942875027656555,
+      "patch_mean_abs_delta": 0.011998799629509449,
+      "patch_max_abs_delta": 0.3581583499908447
+    },
+    {
+      "image": "images/fabric_border/zipper_000140_7cbf192f803b.png",
+      "image_sha256": "2173af6bf5cac18df0b1a3305e1b5ddd74d0e66c866cf2a987fc1d7284d3186b",
+      "label": 1,
+      "float_topk": 0.593829870223999,
+      "quant_topk": 0.6886137127876282,
+      "patch_mean_abs_delta": 0.01216388214379549,
+      "patch_max_abs_delta": 0.37127485871315
+    },
+    {
+      "image": "images/fabric_border/zipper_000141_05cb310213ad.png",
+      "image_sha256": "63821d8aae58c807e0939137aa51b94598ba7ba8d9f7c1f19d408ed2cc55a3ab",
+      "label": 1,
+      "float_topk": 0.7871081233024597,
+      "quant_topk": 0.7754040956497192,
+      "patch_mean_abs_delta": 0.012471778318285942,
+      "patch_max_abs_delta": 0.3613298833370209
+    },
+    {
+      "image": "images/fabric_border/zipper_000142_09404b492821.png",
+      "image_sha256": "b03d94671cf39af02351159b9b35e516672aa4869926c029ca3c3d7b1806d568",
+      "label": 1,
+      "float_topk": 0.7705615162849426,
+      "quant_topk": 0.8038581609725952,
+      "patch_mean_abs_delta": 0.01262095756828785,
+      "patch_max_abs_delta": 0.3591866195201874
+    },
+    {
+      "image": "images/fabric_border/zipper_000143_edc352845e84.png",
+      "image_sha256": "b1cda8303c77828be4180675c0c4509b7d6354154ff01b71e1794073a24e0322",
+      "label": 1,
+      "float_topk": 0.7733474373817444,
+      "quant_topk": 0.8432084918022156,
+      "patch_mean_abs_delta": 0.012398905120790005,
+      "patch_max_abs_delta": 0.36058875918388367
+    },
+    {
+      "image": "images/fabric_border/zipper_000144_2b43bff0334b.png",
+      "image_sha256": "cdf76af562e269e6518af32bf50109a947edfc32e064d01ed92ed7badf5872cf",
+      "label": 1,
+      "float_topk": 0.6955103874206543,
+      "quant_topk": 0.77921062707901,
+      "patch_mean_abs_delta": 0.012144671753048897,
+      "patch_max_abs_delta": 0.35742369294166565
+    },
+    {
+      "image": "images/fabric_border/zipper_000145_3ba160af65ba.png",
+      "image_sha256": "81de93219755f521be4a2a3009e7a991a45687ab0f7c2fe11f29dcf309ca20a8",
+      "label": 1,
+      "float_topk": 0.6901639699935913,
+      "quant_topk": 0.7188824415206909,
+      "patch_mean_abs_delta": 0.012466578744351864,
+      "patch_max_abs_delta": 0.35305118560791016
+    },
+    {
+      "image": "images/fabric_border/zipper_000146_5f3ecf0d6b09.png",
+      "image_sha256": "94a69b8641ad8b8eb278194de23f5bf9a13e8d90f12b654c003c04408e219377",
+      "label": 1,
+      "float_topk": 0.7210126519203186,
+      "quant_topk": 0.7511969208717346,
+      "patch_mean_abs_delta": 0.01217662449926138,
+      "patch_max_abs_delta": 0.3666938841342926
+    },
+    {
+      "image": "images/fabric_border/zipper_000147_ae384a2cdcd9.png",
+      "image_sha256": "8dd4ffebda7d3983c6317b901826f5d88d03189eadac5eb1eadb08b54ec4ede4",
+      "label": 1,
+      "float_topk": 0.6996074318885803,
+      "quant_topk": 0.6855400204658508,
+      "patch_mean_abs_delta": 0.012095439247786999,
+      "patch_max_abs_delta": 0.35956889390945435
+    },
+    {
+      "image": "images/fabric_border/zipper_000148_f0b340d0f4c8.png",
+      "image_sha256": "44a6da343b031090e257d24bc889a6908910fea8e633d9518b6a5290b8748f42",
+      "label": 1,
+      "float_topk": 0.6689984202384949,
+      "quant_topk": 0.716825544834137,
+      "patch_mean_abs_delta": 0.012151258066296577,
+      "patch_max_abs_delta": 0.37016433477401733
+    },
+    {
+      "image": "images/fabric_border/zipper_000149_df8889731ccf.png",
+      "image_sha256": "f0e06913dfdbf9f5732db9222ed10304062e6a25345cce8b727df19e24d63b03",
+      "label": 1,
+      "float_topk": 0.6510517597198486,
+      "quant_topk": 0.7404136061668396,
+      "patch_mean_abs_delta": 0.01265574712306261,
+      "patch_max_abs_delta": 0.3596755862236023
+    },
+    {
+      "image": "images/fabric_border/zipper_000150_6b5e687a66c2.png",
+      "image_sha256": "1c12268f18a9ecf81f40e7885edfd07cebecb690b86c62ab717746089031f744",
+      "label": 1,
+      "float_topk": 0.7419408559799194,
+      "quant_topk": 0.750078022480011,
+      "patch_mean_abs_delta": 0.011986462399363518,
+      "patch_max_abs_delta": 0.3542487919330597
+    },
+    {
+      "image": "images/fabric_interior/zipper_000054_de7d999638d9.png",
+      "image_sha256": "7230fbb288318c71af286ef9b3db42b3ab6e84785cf219f08262e382da781140",
+      "label": 1,
+      "float_topk": 0.5048235654830933,
+      "quant_topk": 0.7036851048469543,
+      "patch_mean_abs_delta": 0.012340874411165714,
+      "patch_max_abs_delta": 0.35735392570495605
+    },
+    {
+      "image": "images/fabric_interior/zipper_000055_52c58b1cf917.png",
+      "image_sha256": "39690623a3a2270ea290215ef112766419191e4ba04e34d2f5e0721d023a8136",
+      "label": 1,
+      "float_topk": 0.5486651062965393,
+      "quant_topk": 0.7068291306495667,
+      "patch_mean_abs_delta": 0.01238724123686552,
+      "patch_max_abs_delta": 0.3593384325504303
+    },
+    {
+      "image": "images/fabric_interior/zipper_000056_a0fe8624a0ff.png",
+      "image_sha256": "6543b6787016e1c5a0a95c60335e71494bb1b7f46db0f928dbaccd063688b4c8",
+      "label": 1,
+      "float_topk": 0.5987303853034973,
+      "quant_topk": 0.7185976505279541,
+      "patch_mean_abs_delta": 0.01224718987941742,
+      "patch_max_abs_delta": 0.3584831953048706
+    },
+    {
+      "image": "images/fabric_interior/zipper_000057_80f810cbdd4e.png",
+      "image_sha256": "3a6cc4e5486750e05bd4b80e0f4e82f8e06cfb208e761fd264ec2dff262bbe28",
+      "label": 1,
+      "float_topk": 0.5617352724075317,
+      "quant_topk": 0.7028085589408875,
+      "patch_mean_abs_delta": 0.012615577317774296,
+      "patch_max_abs_delta": 0.3693586587905884
+    },
+    {
+      "image": "images/fabric_interior/zipper_000058_67c968455d68.png",
+      "image_sha256": "3907fdade3f8ea5b62f8b5d7c6d3c1cbe9b4c15f87eaa9625c9bfc130f9add60",
+      "label": 1,
+      "float_topk": 0.5871863961219788,
+      "quant_topk": 0.6975226998329163,
+      "patch_mean_abs_delta": 0.012196787633001804,
+      "patch_max_abs_delta": 0.3561803102493286
+    },
+    {
+      "image": "images/fabric_interior/zipper_000059_152997ca406c.png",
+      "image_sha256": "18d700cbf692b417a5d6b2e221fb4783855bb717e0aa5084f31b12a78e71189d",
+      "label": 1,
+      "float_topk": 0.6426175236701965,
+      "quant_topk": 0.7097651362419128,
+      "patch_mean_abs_delta": 0.012116264551877975,
+      "patch_max_abs_delta": 0.3676895201206207
+    },
+    {
+      "image": "images/fabric_interior/zipper_000060_cb9f648763c0.png",
+      "image_sha256": "e4fd46e4d99e45b6818a9e55e25893dc1c0bac77c9b21ec2991fd865411a1a07",
+      "label": 1,
+      "float_topk": 0.5331836938858032,
+      "quant_topk": 0.7023431658744812,
+      "patch_mean_abs_delta": 0.012327602133154869,
+      "patch_max_abs_delta": 0.35980457067489624
+    },
+    {
+      "image": "images/fabric_interior/zipper_000061_79eac6243514.png",
+      "image_sha256": "3dd7333df2d90ca9306b12c656077199dc8c9ba1ee166ccfc051ccb0400abeae",
+      "label": 1,
+      "float_topk": 0.641666054725647,
+      "quant_topk": 0.7162994742393494,
+      "patch_mean_abs_delta": 0.012452351860702038,
+      "patch_max_abs_delta": 0.3628845512866974
+    },
+    {
+      "image": "images/fabric_interior/zipper_000062_4a595faae45c.png",
+      "image_sha256": "1d9f1ec1cc534b99233f1a0af33d1734ac8a8d9c030991c562ceb00979c6f044",
+      "label": 1,
+      "float_topk": 0.48980912566185,
+      "quant_topk": 0.6743820905685425,
+      "patch_mean_abs_delta": 0.012102015316486359,
+      "patch_max_abs_delta": 0.3757765591144562
+    },
+    {
+      "image": "images/fabric_interior/zipper_000063_8ef55537d9ca.png",
+      "image_sha256": "c5d80a1e2141265f4d667e52723b0f3eb055bc20de493954f86b526ee7b318f5",
+      "label": 1,
+      "float_topk": 0.5439891219139099,
+      "quant_topk": 0.7003428936004639,
+      "patch_mean_abs_delta": 0.012046069838106632,
+      "patch_max_abs_delta": 0.3723541796207428
+    },
+    {
+      "image": "images/fabric_interior/zipper_000064_76c8b996ea83.png",
+      "image_sha256": "c5ae48a0ff66a63e7dddb97263b316f753efd0c76dd957febe9959c6bcf46f90",
+      "label": 1,
+      "float_topk": 0.3723471760749817,
+      "quant_topk": 0.723236620426178,
+      "patch_mean_abs_delta": 0.012190446257591248,
+      "patch_max_abs_delta": 0.36488404870033264
+    },
+    {
+      "image": "images/fabric_interior/zipper_000065_b17f69933fd8.png",
+      "image_sha256": "b68e4d747031b687b3839c11c8e5e7313184ee6276da4d784c9cea9f61b44fda",
+      "label": 1,
+      "float_topk": 0.5615718364715576,
+      "quant_topk": 0.6927831768989563,
+      "patch_mean_abs_delta": 0.012011992745101452,
+      "patch_max_abs_delta": 0.3615550398826599
+    },
+    {
+      "image": "images/fabric_interior/zipper_000066_c67ddee7f699.png",
+      "image_sha256": "5aad552e95398e83eda42e6506bc32b4f55c0eec03495c3c8721ab22f8eb87cb",
+      "label": 1,
+      "float_topk": 0.516703188419342,
+      "quant_topk": 0.6783084869384766,
+      "patch_mean_abs_delta": 0.011997342109680176,
+      "patch_max_abs_delta": 0.3603440821170807
+    },
+    {
+      "image": "images/fabric_interior/zipper_000067_114a3a7a6554.png",
+      "image_sha256": "ab75730f6aed6b130fa502d1fc4782b7a213eff3569a750ff402508f60f7fc18",
+      "label": 1,
+      "float_topk": 0.6245002746582031,
+      "quant_topk": 0.728920578956604,
+      "patch_mean_abs_delta": 0.012375179678201675,
+      "patch_max_abs_delta": 0.3649195730686188
+    },
+    {
+      "image": "images/fabric_interior/zipper_000068_6e7bf6bf5278.png",
+      "image_sha256": "221086ed4819a5098e02210185c65571500c2ed5c6c4a10e71d6930588caa449",
+      "label": 1,
+      "float_topk": 0.6299759149551392,
+      "quant_topk": 0.7263493537902832,
+      "patch_mean_abs_delta": 0.012231017462909222,
+      "patch_max_abs_delta": 0.36515724658966064
+    },
+    {
+      "image": "images/fabric_interior/zipper_000069_10b141453e70.png",
+      "image_sha256": "47eab9d522e450484817b78086fc434f2460d8f8c88b93b36a356ab2b862e13d",
+      "label": 1,
+      "float_topk": 0.547191858291626,
+      "quant_topk": 0.7224933505058289,
+      "patch_mean_abs_delta": 0.012226920574903488,
+      "patch_max_abs_delta": 0.3622756600379944
+    },
+    {
+      "image": "images/good/zipper_000086_e5ea118e69d8.png",
+      "image_sha256": "abb156dc908fe850719f17489101c9e033046bf2273bd866501310ef1e706e17",
+      "label": 0,
+      "float_topk": 0.46280357241630554,
+      "quant_topk": 0.6868513822555542,
+      "patch_mean_abs_delta": 0.01183286216109991,
+      "patch_max_abs_delta": 0.36079737544059753
+    },
+    {
+      "image": "images/good/zipper_000087_79d255e99544.png",
+      "image_sha256": "52e5c01b5d3d3b20349f71ac81d98606fc5ac269a48016df76417c512b6949b3",
+      "label": 0,
+      "float_topk": 0.3645077645778656,
+      "quant_topk": 0.6820998191833496,
+      "patch_mean_abs_delta": 0.012272533029317856,
+      "patch_max_abs_delta": 0.3657204806804657
+    },
+    {
+      "image": "images/good/zipper_000088_e6bb68fad2cf.png",
+      "image_sha256": "40b2ac0bd25c7c2bafadd97b39cea30f972820b47f4ef201fe4f2e0646d22841",
+      "label": 0,
+      "float_topk": 0.4155825674533844,
+      "quant_topk": 0.6667694449424744,
+      "patch_mean_abs_delta": 0.012278744019567966,
+      "patch_max_abs_delta": 0.3728070557117462
+    },
+    {
+      "image": "images/good/zipper_000089_1f2d296b745d.png",
+      "image_sha256": "85e1908d122fa3130a35449c3fff83cc5fcb3bf171a400adaf1bf3458d9bde37",
+      "label": 0,
+      "float_topk": 0.42853739857673645,
+      "quant_topk": 0.7078070044517517,
+      "patch_mean_abs_delta": 0.012317776679992676,
+      "patch_max_abs_delta": 0.3628796339035034
+    },
+    {
+      "image": "images/good/zipper_000090_da4f5f816171.png",
+      "image_sha256": "a91a4d92893f9f14385e63e062f95844e49a34d6add9117ac47610e0c9b1f186",
+      "label": 0,
+      "float_topk": 0.3530336022377014,
+      "quant_topk": 0.6815932989120483,
+      "patch_mean_abs_delta": 0.012295380234718323,
+      "patch_max_abs_delta": 0.3579886257648468
+    },
+    {
+      "image": "images/good/zipper_000091_35a4f349bf7e.png",
+      "image_sha256": "f3cd85aa0de099a775f505d1634e0e3c3fdf1cd7cc58397276e60e942620555a",
+      "label": 0,
+      "float_topk": 0.344918429851532,
+      "quant_topk": 0.6937495470046997,
+      "patch_mean_abs_delta": 0.012184333056211472,
+      "patch_max_abs_delta": 0.36634278297424316
+    },
+    {
+      "image": "images/good/zipper_000092_f6c1dd7e5fbd.png",
+      "image_sha256": "c267b33777740151c5482367d692d503122cc9bd408775ff4cf9b5992e65b8bf",
+      "label": 0,
+      "float_topk": 0.3812329173088074,
+      "quant_topk": 0.663555920124054,
+      "patch_mean_abs_delta": 0.012072872370481491,
+      "patch_max_abs_delta": 0.3617774248123169
+    },
+    {
+      "image": "images/good/zipper_000093_882c10841b9d.png",
+      "image_sha256": "7dccfc0ec77fb3e629360271e2aae391f590f2790473eeaa43305cd7207acd4f",
+      "label": 0,
+      "float_topk": 0.3617565929889679,
+      "quant_topk": 0.6886506676673889,
+      "patch_mean_abs_delta": 0.012124077416956425,
+      "patch_max_abs_delta": 0.3654661476612091
+    },
+    {
+      "image": "images/good/zipper_000094_6e5bf1fe1b92.png",
+      "image_sha256": "6abc6b89935b10bf00d08775ba87cbb5bc809ee08ac3b2ad34c36bd4a5b4cd70",
+      "label": 0,
+      "float_topk": 0.38098767399787903,
+      "quant_topk": 0.7017816305160522,
+      "patch_mean_abs_delta": 0.0122838094830513,
+      "patch_max_abs_delta": 0.36179089546203613
+    },
+    {
+      "image": "images/good/zipper_000095_4012e71b094a.png",
+      "image_sha256": "e6c544e3b215e19f9c4bd25975971f5405d3838975618402136ee1067f2d6f51",
+      "label": 0,
+      "float_topk": 0.35037267208099365,
+      "quant_topk": 0.6761935353279114,
+      "patch_mean_abs_delta": 0.012459664605557919,
+      "patch_max_abs_delta": 0.3623127043247223
+    },
+    {
+      "image": "images/good/zipper_000096_48d9d851faca.png",
+      "image_sha256": "91c08f1e4f3b2a406e48db02d0d798518d7ea331f724254361c57523fe100ff6",
+      "label": 0,
+      "float_topk": 0.34110474586486816,
+      "quant_topk": 0.6827087998390198,
+      "patch_mean_abs_delta": 0.012232634238898754,
+      "patch_max_abs_delta": 0.35483890771865845
+    },
+    {
+      "image": "images/good/zipper_000097_15be7321d8ec.png",
+      "image_sha256": "6b261708a532485ae3c6bbaa0add81c4a5f1498e7c1defb0ebacefdea1612bec",
+      "label": 0,
+      "float_topk": 0.4069841206073761,
+      "quant_topk": 0.685254693031311,
+      "patch_mean_abs_delta": 0.011969733983278275,
+      "patch_max_abs_delta": 0.36100587248802185
+    },
+    {
+      "image": "images/good/zipper_000098_5b48523623d1.png",
+      "image_sha256": "3f2eb7e7c6a46a64dd3802e2d6ff820854807a761eb72c1b679361f86ce8dd43",
+      "label": 0,
+      "float_topk": 0.37334874272346497,
+      "quant_topk": 0.672488808631897,
+      "patch_mean_abs_delta": 0.012428912334144115,
+      "patch_max_abs_delta": 0.3677671551704407
+    },
+    {
+      "image": "images/good/zipper_000099_d79875fb5d30.png",
+      "image_sha256": "9e98329e64a7df743b08c07f97b7dccff70f062c7ea555f2eddd353b9a97d91f",
+      "label": 0,
+      "float_topk": 0.37527915835380554,
+      "quant_topk": 0.6784316897392273,
+      "patch_mean_abs_delta": 0.012038592249155045,
+      "patch_max_abs_delta": 0.3641479015350342
+    },
+    {
+      "image": "images/good/zipper_000100_8de91b3c027f.png",
+      "image_sha256": "4702b2836edb2f5391168ea95e64cef2d2ca7560ccbdea5e40ed2fe724dc0bdd",
+      "label": 0,
+      "float_topk": 0.4454440474510193,
+      "quant_topk": 0.6945328116416931,
+      "patch_mean_abs_delta": 0.012430835515260696,
+      "patch_max_abs_delta": 0.3662082254886627
+    },
+    {
+      "image": "images/good/zipper_000101_d0835dc567e1.png",
+      "image_sha256": "5e5106fccf47e0c376e705ef50d95db582f6e1ab9b54025806312542639a2a2d",
+      "label": 0,
+      "float_topk": 0.4050804376602173,
+      "quant_topk": 0.68736332654953,
+      "patch_mean_abs_delta": 0.011842090636491776,
+      "patch_max_abs_delta": 0.3770584166049957
+    },
+    {
+      "image": "images/good/zipper_000102_bfd75ba91c06.png",
+      "image_sha256": "03e08bd867d4c5b89d2a38a7f0dc071eee75e5d3ed6b8173619242067be8fcf9",
+      "label": 0,
+      "float_topk": 0.3767734467983246,
+      "quant_topk": 0.6835306286811829,
+      "patch_mean_abs_delta": 0.011991849169135094,
+      "patch_max_abs_delta": 0.3673613369464874
+    },
+    {
+      "image": "images/good/zipper_000103_c21b0e917a69.png",
+      "image_sha256": "5c3e8a508bad240cd4341f20d142803b465f456b917e714010e7ef8443ee41f3",
+      "label": 0,
+      "float_topk": 0.37215152382850647,
+      "quant_topk": 0.6912977695465088,
+      "patch_mean_abs_delta": 0.012471375055611134,
+      "patch_max_abs_delta": 0.36717960238456726
+    },
+    {
+      "image": "images/good/zipper_000104_488ab35429af.png",
+      "image_sha256": "2dc55ba9757fe97c25ec391539fff56ce2c44e2b7c2318dd771fb40a81d9207b",
+      "label": 0,
+      "float_topk": 0.37350213527679443,
+      "quant_topk": 0.6776328086853027,
+      "patch_mean_abs_delta": 0.01232117135077715,
+      "patch_max_abs_delta": 0.35241129994392395
+    },
+    {
+      "image": "images/good/zipper_000105_82250a534205.png",
+      "image_sha256": "66ab525f183340c6a7f16b1e8b9077bf3ec0a13d363b6b188f453aa92e4f701e",
+      "label": 0,
+      "float_topk": 0.5037461519241333,
+      "quant_topk": 0.6972895860671997,
+      "patch_mean_abs_delta": 0.012183845974504948,
+      "patch_max_abs_delta": 0.36698415875434875
+    },
+    {
+      "image": "images/good/zipper_000106_e95dfbdec803.png",
+      "image_sha256": "796044c03a4fd545075ddee516c744ce698226730c80aaf6fa569662968215a4",
+      "label": 0,
+      "float_topk": 0.36435630917549133,
+      "quant_topk": 0.6644142270088196,
+      "patch_mean_abs_delta": 0.012328164651989937,
+      "patch_max_abs_delta": 0.36235204339027405
+    },
+    {
+      "image": "images/good/zipper_000107_10b8502c9eca.png",
+      "image_sha256": "1dece8ce2a4bef199e2f9f776e0cc1863a928368cb2de7810207ce68f227e8ee",
+      "label": 0,
+      "float_topk": 0.3538803160190582,
+      "quant_topk": 0.6991772055625916,
+      "patch_mean_abs_delta": 0.01230687741190195,
+      "patch_max_abs_delta": 0.3668290376663208
+    },
+    {
+      "image": "images/good/zipper_000108_d9fdba2efc58.png",
+      "image_sha256": "86b62b5f5e18d7dc932224355582e5225a962727af7794ab47014d4eb637220e",
+      "label": 0,
+      "float_topk": 0.517673671245575,
+      "quant_topk": 0.6864827275276184,
+      "patch_mean_abs_delta": 0.012140166945755482,
+      "patch_max_abs_delta": 0.36642661690711975
+    },
+    {
+      "image": "images/good/zipper_000109_99257e874915.png",
+      "image_sha256": "ed5eef0db31e321eee715461e2c864df602404a2f6798fee37e83b069dee4123",
+      "label": 0,
+      "float_topk": 0.4166346788406372,
+      "quant_topk": 0.694265604019165,
+      "patch_mean_abs_delta": 0.012181718833744526,
+      "patch_max_abs_delta": 0.3617190718650818
+    },
+    {
+      "image": "images/good/zipper_000110_fd0d1b1feaf3.png",
+      "image_sha256": "61246857bbdd600da0d6247d2204fbee29f69d282125a83bbe3cb4fbd81c5c6c",
+      "label": 0,
+      "float_topk": 0.3343659043312073,
+      "quant_topk": 0.7021349668502808,
+      "patch_mean_abs_delta": 0.012282106094062328,
+      "patch_max_abs_delta": 0.3627593517303467
+    },
+    {
+      "image": "images/good/zipper_000111_f96498cf2fe5.png",
+      "image_sha256": "fdfd2a8e92dcd5cdd3f19f77198a7a50007d9d57ee3eb1cc9ae5fada1fca7f10",
+      "label": 0,
+      "float_topk": 0.3577558994293213,
+      "quant_topk": 0.6699594855308533,
+      "patch_mean_abs_delta": 0.012246186845004559,
+      "patch_max_abs_delta": 0.36366280913352966
+    },
+    {
+      "image": "images/good/zipper_000112_480c7d4a35dc.png",
+      "image_sha256": "b826319071036d258c58826d6c2dc6fddf67f14eaf77be5dc88ec380b9961f4e",
+      "label": 0,
+      "float_topk": 0.40870773792266846,
+      "quant_topk": 0.7125992774963379,
+      "patch_mean_abs_delta": 0.012399670667946339,
+      "patch_max_abs_delta": 0.35662880539894104
+    },
+    {
+      "image": "images/good/zipper_000113_83c251ded461.png",
+      "image_sha256": "7c5f0b0c207d59bd822d649e10930a272d1be5de885933a99d81dac0415415f4",
+      "label": 0,
+      "float_topk": 0.4566774070262909,
+      "quant_topk": 0.6790080666542053,
+      "patch_mean_abs_delta": 0.012174581177532673,
+      "patch_max_abs_delta": 0.36613228917121887
+    },
+    {
+      "image": "images/good/zipper_000114_fa1272387832.png",
+      "image_sha256": "2e0d28aa87c1ed453a093c250a732eec24093797690bec49c706dfad5d032c42",
+      "label": 0,
+      "float_topk": 0.37388890981674194,
+      "quant_topk": 0.682723343372345,
+      "patch_mean_abs_delta": 0.012230184860527515,
+      "patch_max_abs_delta": 0.36998796463012695
+    },
+    {
+      "image": "images/good/zipper_000115_fd4f187063db.png",
+      "image_sha256": "65098cfdeafb86e29cf74126ca4903f88f84e21697cef377c67d6089ee7f509d",
+      "label": 0,
+      "float_topk": 0.3616040050983429,
+      "quant_topk": 0.6795220971107483,
+      "patch_mean_abs_delta": 0.012240510433912277,
+      "patch_max_abs_delta": 0.3612784147262573
+    },
+    {
+      "image": "images/good/zipper_000116_6eb043f7c3a4.png",
+      "image_sha256": "8cc1a77cbb40fad5c51af4ab9c82b24e5cc9f924cc52b7343478655a38966e13",
+      "label": 0,
+      "float_topk": 0.3678618371486664,
+      "quant_topk": 0.6941824555397034,
+      "patch_mean_abs_delta": 0.012207149527966976,
+      "patch_max_abs_delta": 0.3616771399974823
+    },
+    {
+      "image": "images/good/zipper_000117_fcbc69995041.png",
+      "image_sha256": "57e15d8d599b8551e72111dcb6049aa8a7a378e5885fab53fb5ce4901261084c",
+      "label": 0,
+      "float_topk": 0.44096705317497253,
+      "quant_topk": 0.7109543681144714,
+      "patch_mean_abs_delta": 0.012277564033865929,
+      "patch_max_abs_delta": 0.3659968376159668
+    },
+    {
+      "image": "images/rough/zipper_000037_8ea151586117.png",
+      "image_sha256": "35a0ba9d2fcd54bff2a55db5cb423ef474beebcbad451d3de3f8519a086100bd",
+      "label": 1,
+      "float_topk": 0.5402756333351135,
+      "quant_topk": 0.7036253809928894,
+      "patch_mean_abs_delta": 0.012435181066393852,
+      "patch_max_abs_delta": 0.3608556389808655
+    },
+    {
+      "image": "images/rough/zipper_000038_274ed9a231c4.png",
+      "image_sha256": "c8dc72957faf61490968e11ef4dc9db6603b47e53d169aa3d7f4fcb787808e48",
+      "label": 1,
+      "float_topk": 0.5479310750961304,
+      "quant_topk": 0.6898382306098938,
+      "patch_mean_abs_delta": 0.01248422171920538,
+      "patch_max_abs_delta": 0.36192837357521057
+    },
+    {
+      "image": "images/rough/zipper_000039_e24c8fe5adce.png",
+      "image_sha256": "ae8baa9d3baada4ed59cfeddd758e93d366049941dbddd051a0442355acd68cb",
+      "label": 1,
+      "float_topk": 0.7063947319984436,
+      "quant_topk": 0.7816267609596252,
+      "patch_mean_abs_delta": 0.012687843292951584,
+      "patch_max_abs_delta": 0.36638393998146057
+    },
+    {
+      "image": "images/rough/zipper_000040_2f31a757a709.png",
+      "image_sha256": "e084f85cdf210740cada4996910bcfbf8812dbae90b397230a7d6e212ca5540b",
+      "label": 1,
+      "float_topk": 0.6600615978240967,
+      "quant_topk": 0.7316200137138367,
+      "patch_mean_abs_delta": 0.012345460243523121,
+      "patch_max_abs_delta": 0.36791902780532837
+    },
+    {
+      "image": "images/rough/zipper_000041_d9e214757436.png",
+      "image_sha256": "e1d826c30263bf525b58e7465313a048d9feb25da84ac29b89431a6fe7a1a9fe",
+      "label": 1,
+      "float_topk": 0.6538993120193481,
+      "quant_topk": 0.731426477432251,
+      "patch_mean_abs_delta": 0.01207064464688301,
+      "patch_max_abs_delta": 0.3663806617259979
+    },
+    {
+      "image": "images/rough/zipper_000042_7e6a7e11eba1.png",
+      "image_sha256": "712d64d09d1c0019fbb2e6e58452050af42541db407e71a4cfc2ed0e3b64ad13",
+      "label": 1,
+      "float_topk": 0.550089418888092,
+      "quant_topk": 0.6776072978973389,
+      "patch_mean_abs_delta": 0.012872675433754921,
+      "patch_max_abs_delta": 0.363159716129303
+    },
+    {
+      "image": "images/rough/zipper_000043_e8ec30a99d87.png",
+      "image_sha256": "f749d5a55da6ad0c4a61cb11f0aba4db91ce38e72e8318b8cb3e3942dbc22d11",
+      "label": 1,
+      "float_topk": 0.5076514482498169,
+      "quant_topk": 0.6931000351905823,
+      "patch_mean_abs_delta": 0.012353960424661636,
+      "patch_max_abs_delta": 0.36880820989608765
+    },
+    {
+      "image": "images/rough/zipper_000044_b7be89816ace.png",
+      "image_sha256": "12a6e493499fbb6e6ab7204475279133945c3f0760d2eeea6e8247346a16c6cb",
+      "label": 1,
+      "float_topk": 0.6150950193405151,
+      "quant_topk": 0.6977227330207825,
+      "patch_mean_abs_delta": 0.012080580927431583,
+      "patch_max_abs_delta": 0.35980257391929626
+    },
+    {
+      "image": "images/rough/zipper_000045_d3aa2d22d9f1.png",
+      "image_sha256": "49b85036683f4ed5a3482b9c96383efccfe4a5cfaf4a88b3871ce2c62803ad6d",
+      "label": 1,
+      "float_topk": 0.5498864054679871,
+      "quant_topk": 0.6952438950538635,
+      "patch_mean_abs_delta": 0.012684476561844349,
+      "patch_max_abs_delta": 0.3624829947948456
+    },
+    {
+      "image": "images/rough/zipper_000046_2e205faa790e.png",
+      "image_sha256": "5b603ee850d0471b7d1e134f3f8164f4d843daaf9e12bd72a5f686a1aa6350e1",
+      "label": 1,
+      "float_topk": 0.5465909838676453,
+      "quant_topk": 0.7063685059547424,
+      "patch_mean_abs_delta": 0.012412370182573795,
+      "patch_max_abs_delta": 0.3582327961921692
+    },
+    {
+      "image": "images/rough/zipper_000047_d4ff6e61dc77.png",
+      "image_sha256": "d8e38d55b4e74804e3b87820e7790b3e91e7c2657327b6ab834c403a172c2822",
+      "label": 1,
+      "float_topk": 0.5136308073997498,
+      "quant_topk": 0.7019253969192505,
+      "patch_mean_abs_delta": 0.012280547060072422,
+      "patch_max_abs_delta": 0.36013364791870117
+    },
+    {
+      "image": "images/rough/zipper_000048_faea0b7df7f4.png",
+      "image_sha256": "2da4044dead71761678db0af5e16e02d4b85fa05bf69107f16e2cc4225f2f0a6",
+      "label": 1,
+      "float_topk": 0.49313685297966003,
+      "quant_topk": 0.696847140789032,
+      "patch_mean_abs_delta": 0.012286176905035973,
+      "patch_max_abs_delta": 0.36936062574386597
+    },
+    {
+      "image": "images/rough/zipper_000049_83e5de4a1298.png",
+      "image_sha256": "370b8445a49856a8b1ef77f95be38df92d0892db769dd41bbf073b3773d4c2e2",
+      "label": 1,
+      "float_topk": 0.5625377297401428,
+      "quant_topk": 0.6882522702217102,
+      "patch_mean_abs_delta": 0.01217580121010542,
+      "patch_max_abs_delta": 0.3616108298301697
+    },
+    {
+      "image": "images/rough/zipper_000050_e539bcac9e25.png",
+      "image_sha256": "c63d82a95bb0075e1beb722e24492325b2b60031b494f46932bfd88cf5203b1f",
+      "label": 1,
+      "float_topk": 0.5388194918632507,
+      "quant_topk": 0.6893507838249207,
+      "patch_mean_abs_delta": 0.012356115505099297,
+      "patch_max_abs_delta": 0.37233078479766846
+    },
+    {
+      "image": "images/rough/zipper_000051_123d6a455f9b.png",
+      "image_sha256": "f6ad0335810e5d045c7ade0b4b39dd5e82507e9169cb6413d25fbeb8f29908bc",
+      "label": 1,
+      "float_topk": 0.5700132250785828,
+      "quant_topk": 0.6929431557655334,
+      "patch_mean_abs_delta": 0.012249661609530449,
+      "patch_max_abs_delta": 0.3635394275188446
+    },
+    {
+      "image": "images/rough/zipper_000052_1153bf7227ad.png",
+      "image_sha256": "838ecb8fb4e37126754e39ec676d3e7fa8c3a9f0226d5d0fe9dfca988f29ad50",
+      "label": 1,
+      "float_topk": 0.43668943643569946,
+      "quant_topk": 0.6505541205406189,
+      "patch_mean_abs_delta": 0.012360824272036552,
+      "patch_max_abs_delta": 0.35746657848358154
+    },
+    {
+      "image": "images/rough/zipper_000053_092d44d37258.png",
+      "image_sha256": "cef01bd562b165d841aeae5da4b9019b822aa75406ad38db994bccbe25900534",
+      "label": 1,
+      "float_topk": 0.52387934923172,
+      "quant_topk": 0.68145751953125,
+      "patch_mean_abs_delta": 0.01221187599003315,
+      "patch_max_abs_delta": 0.36511966586112976
+    },
+    {
+      "image": "images/split_teeth/zipper_000019_3a64266f4144.png",
+      "image_sha256": "0cbdf5bd302e79a263e00573c1047b190a4da5651d02ec0582855eec8ae9c61d",
+      "label": 1,
+      "float_topk": 0.523786187171936,
+      "quant_topk": 0.7050818204879761,
+      "patch_mean_abs_delta": 0.012330092489719391,
+      "patch_max_abs_delta": 0.36359703540802
+    },
+    {
+      "image": "images/split_teeth/zipper_000020_c485e763f62b.png",
+      "image_sha256": "74346431b741bae1b678c3bf2b390e928a0951938ebd8d77ac17f17786958762",
+      "label": 1,
+      "float_topk": 0.6233036518096924,
+      "quant_topk": 0.7476747035980225,
+      "patch_mean_abs_delta": 0.012487656436860561,
+      "patch_max_abs_delta": 0.36923715472221375
+    },
+    {
+      "image": "images/split_teeth/zipper_000021_ee9bcfb70552.png",
+      "image_sha256": "8e93a11aff6f6104364185c00ae6ba69cf46b024f6b49958d18e8b64cef1432e",
+      "label": 1,
+      "float_topk": 0.5581034421920776,
+      "quant_topk": 0.6952811479568481,
+      "patch_mean_abs_delta": 0.012527121230959892,
+      "patch_max_abs_delta": 0.3670995533466339
+    },
+    {
+      "image": "images/split_teeth/zipper_000022_ddd21f3d1833.png",
+      "image_sha256": "e9419eddaff549ef78f47fcd9fb9bc856f5cd758f8a491e8430170e182b34df9",
+      "label": 1,
+      "float_topk": 0.5327340960502625,
+      "quant_topk": 0.6836134791374207,
+      "patch_mean_abs_delta": 0.012402775697410107,
+      "patch_max_abs_delta": 0.36152273416519165
+    },
+    {
+      "image": "images/split_teeth/zipper_000023_c3dc37200a5c.png",
+      "image_sha256": "2b919c770cc61b8e58bf42373cf2976767efa663775d068976ecc972a6d926f8",
+      "label": 1,
+      "float_topk": 0.5368929505348206,
+      "quant_topk": 0.6978610157966614,
+      "patch_mean_abs_delta": 0.012340854853391647,
+      "patch_max_abs_delta": 0.36659756302833557
+    },
+    {
+      "image": "images/split_teeth/zipper_000024_4cb78cfda4f5.png",
+      "image_sha256": "6e8e7a2fe69d3b39145c062fdf1e968b8a41435a084d4dc9834a834f51087a03",
+      "label": 1,
+      "float_topk": 0.49945586919784546,
+      "quant_topk": 0.6762656569480896,
+      "patch_mean_abs_delta": 0.012319138273596764,
+      "patch_max_abs_delta": 0.36174821853637695
+    },
+    {
+      "image": "images/split_teeth/zipper_000025_b690134a164c.png",
+      "image_sha256": "3f5366efabd6d3f94dfd2b67249f176888dfbd60f3f80f62877da061940e9b93",
+      "label": 1,
+      "float_topk": 0.4251878559589386,
+      "quant_topk": 0.7101781964302063,
+      "patch_mean_abs_delta": 0.012253332883119583,
+      "patch_max_abs_delta": 0.36038169264793396
+    },
+    {
+      "image": "images/split_teeth/zipper_000026_f1a8ae9f5930.png",
+      "image_sha256": "390a5d0a6efe7c9d4287de923750b86a76c9c217d669df980e22c3a6ca5157b0",
+      "label": 1,
+      "float_topk": 0.5638132691383362,
+      "quant_topk": 0.6957687735557556,
+      "patch_mean_abs_delta": 0.012386981397867203,
+      "patch_max_abs_delta": 0.3757362365722656
+    },
+    {
+      "image": "images/split_teeth/zipper_000027_949bc9ca06f2.png",
+      "image_sha256": "d2298ab0b394728058b54fa03da5dc7b6374310b862287d724cecb6ae30553c6",
+      "label": 1,
+      "float_topk": 0.49980291724205017,
+      "quant_topk": 0.6834971308708191,
+      "patch_mean_abs_delta": 0.012368766590952873,
+      "patch_max_abs_delta": 0.36366981267929077
+    },
+    {
+      "image": "images/split_teeth/zipper_000028_0a871feaea74.png",
+      "image_sha256": "82ded5c48dbe2081cc04563079bd2331aed7a77f208025da6ea21681e0e96532",
+      "label": 1,
+      "float_topk": 0.6469054818153381,
+      "quant_topk": 0.7416807413101196,
+      "patch_mean_abs_delta": 0.01216355711221695,
+      "patch_max_abs_delta": 0.35405227541923523
+    },
+    {
+      "image": "images/split_teeth/zipper_000029_7846d1afdc6e.png",
+      "image_sha256": "7bde1a70948bb0fedd397676a93b14f973d0472523447cf3a88257f2d132f176",
+      "label": 1,
+      "float_topk": 0.4516798257827759,
+      "quant_topk": 0.6559778451919556,
+      "patch_mean_abs_delta": 0.012370056472718716,
+      "patch_max_abs_delta": 0.36267176270484924
+    },
+    {
+      "image": "images/split_teeth/zipper_000030_74ab15e8c968.png",
+      "image_sha256": "3d01552b2a5de38b687579753846d55a57fe4455d519a1d27dbfd50c395583ad",
+      "label": 1,
+      "float_topk": 0.481909841299057,
+      "quant_topk": 0.7237064838409424,
+      "patch_mean_abs_delta": 0.01270987093448639,
+      "patch_max_abs_delta": 0.3645961582660675
+    },
+    {
+      "image": "images/split_teeth/zipper_000031_f6f99b62004d.png",
+      "image_sha256": "23ee3741c9f88acfef84a724a87680a1a63d31c86546eedc6ffdb844f546edb7",
+      "label": 1,
+      "float_topk": 0.5370365977287292,
+      "quant_topk": 0.7029939293861389,
+      "patch_mean_abs_delta": 0.012660657986998558,
+      "patch_max_abs_delta": 0.36175790429115295
+    },
+    {
+      "image": "images/split_teeth/zipper_000032_faf0a28e0b20.png",
+      "image_sha256": "5d43a320dcdad33c797423816b81dfe5ff037d221057d8788c018cb449f27ed2",
+      "label": 1,
+      "float_topk": 0.5270184874534607,
+      "quant_topk": 0.6795650720596313,
+      "patch_mean_abs_delta": 0.012186635285615921,
+      "patch_max_abs_delta": 0.364277184009552
+    },
+    {
+      "image": "images/split_teeth/zipper_000033_92ac9b73b85e.png",
+      "image_sha256": "4733bcfe11bc886d68dc9b3516c3b8352f914353f3468d7f8296db81f908a516",
+      "label": 1,
+      "float_topk": 0.5162153244018555,
+      "quant_topk": 0.687611997127533,
+      "patch_mean_abs_delta": 0.012176933698356152,
+      "patch_max_abs_delta": 0.35927560925483704
+    },
+    {
+      "image": "images/split_teeth/zipper_000034_4bf43f22ac1a.png",
+      "image_sha256": "7f9efe8546986d105b4a19add3c826be05e69281d2e32493101c8d2cc5091116",
+      "label": 1,
+      "float_topk": 0.46875306963920593,
+      "quant_topk": 0.6760705709457397,
+      "patch_mean_abs_delta": 0.012432151474058628,
+      "patch_max_abs_delta": 0.3610588610172272
+    },
+    {
+      "image": "images/split_teeth/zipper_000035_1f2a6d3f3d73.png",
+      "image_sha256": "b2d52a9c32ddb4a8ae658cb8a196f13e885b7564b0fbeb26f454a8a7d250258e",
+      "label": 1,
+      "float_topk": 0.4648165702819824,
+      "quant_topk": 0.6621665358543396,
+      "patch_mean_abs_delta": 0.012435956858098507,
+      "patch_max_abs_delta": 0.362303227186203
+    },
+    {
+      "image": "images/split_teeth/zipper_000036_144ae1355448.png",
+      "image_sha256": "6f680a37649c484e39b79b2842bb51e9c7647c301bab855fd0ee05acdfd2129b",
+      "label": 1,
+      "float_topk": 0.5429993867874146,
+      "quant_topk": 0.6862926483154297,
+      "patch_mean_abs_delta": 0.012201773934066296,
+      "patch_max_abs_delta": 0.359671950340271
+    },
+    {
+      "image": "images/squeezed_teeth/zipper_000070_bbc2de313718.png",
+      "image_sha256": "2061c511df822dafd75a2efa448f4fa8bc9d9b4a8bce75ac16614b37c56d1004",
+      "label": 1,
+      "float_topk": 0.5983997583389282,
+      "quant_topk": 0.6889240741729736,
+      "patch_mean_abs_delta": 0.012448900379240513,
+      "patch_max_abs_delta": 0.3631542921066284
+    },
+    {
+      "image": "images/squeezed_teeth/zipper_000071_65effb7b6299.png",
+      "image_sha256": "50ce507a8135cd9305474b88d12be5554e7f43349d10df765dfc3ea377e216b9",
+      "label": 1,
+      "float_topk": 0.5887469053268433,
+      "quant_topk": 0.6964995861053467,
+      "patch_mean_abs_delta": 0.01235918328166008,
+      "patch_max_abs_delta": 0.35411617159843445
+    },
+    {
+      "image": "images/squeezed_teeth/zipper_000072_afa9b21b12e8.png",
+      "image_sha256": "72d082e55591f91e30d26ad550f1e83fd4fedff9c7ee95f222060f945f9a6859",
+      "label": 1,
+      "float_topk": 0.652513325214386,
+      "quant_topk": 0.732596218585968,
+      "patch_mean_abs_delta": 0.012547490186989307,
+      "patch_max_abs_delta": 0.36560189723968506
+    },
+    {
+      "image": "images/squeezed_teeth/zipper_000073_e81886235dab.png",
+      "image_sha256": "980927e864ac1971740a9361e52c4a47febedba16473d6941140ee880152eecb",
+      "label": 1,
+      "float_topk": 0.5768259167671204,
+      "quant_topk": 0.6799656748771667,
+      "patch_mean_abs_delta": 0.012568609789013863,
+      "patch_max_abs_delta": 0.36862048506736755
+    },
+    {
+      "image": "images/squeezed_teeth/zipper_000074_60a0d1fbaa78.png",
+      "image_sha256": "d2dcfee50db0cbda2a47c9f6dfcfd3dd71e06f7fb8ab215dd6ccd18714b51587",
+      "label": 1,
+      "float_topk": 0.5063315033912659,
+      "quant_topk": 0.7257423996925354,
+      "patch_mean_abs_delta": 0.012205036357045174,
+      "patch_max_abs_delta": 0.35864007472991943
+    },
+    {
+      "image": "images/squeezed_teeth/zipper_000075_ded50d2ba14b.png",
+      "image_sha256": "bfcc30271ca0db64bcbaa9a3d05314c2c4d47ce4cd5e3523c4b19a0d52a40c46",
+      "label": 1,
+      "float_topk": 0.6573577523231506,
+      "quant_topk": 0.7423557639122009,
+      "patch_mean_abs_delta": 0.012527262791991234,
+      "patch_max_abs_delta": 0.3635711967945099
+    },
+    {
+      "image": "images/squeezed_teeth/zipper_000076_6c838424933d.png",
+      "image_sha256": "e4c6f9893068a1c5824d5f99cb875d211943e2d3e390b9adfdc6f4672eb070be",
+      "label": 1,
+      "float_topk": 0.6031754016876221,
+      "quant_topk": 0.7148443460464478,
+      "patch_mean_abs_delta": 0.012631610967218876,
+      "patch_max_abs_delta": 0.3722091019153595
+    },
+    {
+      "image": "images/squeezed_teeth/zipper_000077_97fde92dca58.png",
+      "image_sha256": "7f8cbe249ee604351173153f5879e196d0a3a6c8622c8e4221210a7f8dd0040c",
+      "label": 1,
+      "float_topk": 0.5090727210044861,
+      "quant_topk": 0.6715855598449707,
+      "patch_mean_abs_delta": 0.012193331494927406,
+      "patch_max_abs_delta": 0.36074623465538025
+    },
+    {
+      "image": "images/squeezed_teeth/zipper_000078_0bb1e25eb92e.png",
+      "image_sha256": "57405338e691ab5e27bb825112a83aed2b99779c1b73503036cfc864035102f8",
+      "label": 1,
+      "float_topk": 0.4891345202922821,
+      "quant_topk": 0.6611908674240112,
+      "patch_mean_abs_delta": 0.012171176262199879,
+      "patch_max_abs_delta": 0.36076563596725464
+    },
+    {
+      "image": "images/squeezed_teeth/zipper_000079_35becaac9a7e.png",
+      "image_sha256": "9ed636975c00e44226c247c3481d988077a7e79911f57c89ed5e115d06f49eb4",
+      "label": 1,
+      "float_topk": 0.5241180062294006,
+      "quant_topk": 0.7105480432510376,
+      "patch_mean_abs_delta": 0.012410981580615044,
+      "patch_max_abs_delta": 0.36902737617492676
+    },
+    {
+      "image": "images/squeezed_teeth/zipper_000080_0f77421870e3.png",
+      "image_sha256": "af50fa7b45b3f716cd89c8a1e4c12319729749af4b294cf055b1c17037d15d09",
+      "label": 1,
+      "float_topk": 0.44607797265052795,
+      "quant_topk": 0.6725580096244812,
+      "patch_mean_abs_delta": 0.012334284372627735,
+      "patch_max_abs_delta": 0.3618198335170746
+    },
+    {
+      "image": "images/squeezed_teeth/zipper_000081_4157bb8fd5df.png",
+      "image_sha256": "a21863108aa4fa026d40b714cc0ba869091105ce5b9b55af2b9e044fd924d57d",
+      "label": 1,
+      "float_topk": 0.48442187905311584,
+      "quant_topk": 0.6831475496292114,
+      "patch_mean_abs_delta": 0.012356042861938477,
+      "patch_max_abs_delta": 0.36709511280059814
+    },
+    {
+      "image": "images/squeezed_teeth/zipper_000082_04af3cb24a50.png",
+      "image_sha256": "46c7a30fe479de2beedd4d0775506fd6b23733d303d0a527f8c0b6da90f56a08",
+      "label": 1,
+      "float_topk": 0.5197370648384094,
+      "quant_topk": 0.7093477845191956,
+      "patch_mean_abs_delta": 0.012399578467011452,
+      "patch_max_abs_delta": 0.36280882358551025
+    },
+    {
+      "image": "images/squeezed_teeth/zipper_000083_6b63df22a8ea.png",
+      "image_sha256": "0ce139f8e90c53c5ff112dbef09ef03be7fa06a9a97f24ac9d6b6bee6c107e21",
+      "label": 1,
+      "float_topk": 0.5362921953201294,
+      "quant_topk": 0.6853071451187134,
+      "patch_mean_abs_delta": 0.012238475494086742,
+      "patch_max_abs_delta": 0.3563830256462097
+    },
+    {
+      "image": "images/squeezed_teeth/zipper_000084_1a504d2461be.png",
+      "image_sha256": "d551ca026ee346cb00d03cbd7f2da8714e910961c2741f63e34895a5ebf4c164",
+      "label": 1,
+      "float_topk": 0.4710034132003784,
+      "quant_topk": 0.7049057483673096,
+      "patch_mean_abs_delta": 0.012482898309826851,
+      "patch_max_abs_delta": 0.36373957991600037
+    },
+    {
+      "image": "images/squeezed_teeth/zipper_000085_a6c01d0d9cef.png",
+      "image_sha256": "692ad440ba216ab72f74d430e4b95c8d94cebaf64953454f81c0e9714db8cffe",
+      "label": 1,
+      "float_topk": 0.48055222630500793,
+      "quant_topk": 0.6851634383201599,
+      "patch_mean_abs_delta": 0.01209576241672039,
+      "patch_max_abs_delta": 0.36402955651283264
+    }
+  ]
+}

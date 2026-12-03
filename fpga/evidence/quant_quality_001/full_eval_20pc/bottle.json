@@ -1,0 +1,770 @@
+{
+  "category": "bottle",
+  "scope": "all materialized test images, selected K=3000 float bank, 20pc-quantized CNN, unchanged frozen threshold",
+  "bank_raw_sha256": "056370697f95d0b1f84c5bb7c2acc4fe18763e47762ec69edd55e2ac6c519b16",
+  "threshold": 0.505228,
+  "image_count": 83,
+  "good_count": 20,
+  "defect_count": 63,
+  "float_quality": {
+    "image_auroc": 1.0,
+    "good_pass_rate": 1.0,
+    "false_pass_rate_defect": 0.0
+  },
+  "quant_quality": {
+    "image_auroc": 0.95,
+    "good_pass_rate": 0.0,
+    "false_pass_rate_defect": 0.0
+  },
+  "score_mean_abs_delta": 0.12850033051996346,
+  "decision_disagreements": 20,
+  "rows": [
+    {
+      "image": "images/broken_large/bottle_000022_daa334934d7e.png",
+      "image_sha256": "8be8fc2bc662f56698d016479dc36e0b7345d2d0c62a07769f3d424419dfa0b6",
+      "label": 1,
+      "float_topk": 0.7578907608985901,
+      "quant_topk": 0.8120911717414856,
+      "patch_mean_abs_delta": 0.012048991397023201,
+      "patch_max_abs_delta": 0.305131196975708
+    },
+    {
+      "image": "images/broken_large/bottle_000023_8f215681effb.png",
+      "image_sha256": "fad106b9f5b576123f23c9072a43c49a6b473fcb658acd025d4af9dfaa25cf51",
+      "label": 1,
+      "float_topk": 0.7616670727729797,
+      "quant_topk": 0.8275831341743469,
+      "patch_mean_abs_delta": 0.012018155306577682,
+      "patch_max_abs_delta": 0.31503862142562866
+    },
+    {
+      "image": "images/broken_large/bottle_000024_739565094257.png",
+      "image_sha256": "bf9d8957a56146b1a381716275a92dfc885f0f9aa337bdd24671cc0ffd4a2782",
+      "label": 1,
+      "float_topk": 0.7936480641365051,
+      "quant_topk": 0.830173671245575,
+      "patch_mean_abs_delta": 0.01184098795056343,
+      "patch_max_abs_delta": 0.3034609854221344
+    },
+    {
+      "image": "images/broken_large/bottle_000025_073fbe23794e.png",
+      "image_sha256": "813c622706a17109a59b4e19b070325340bb9d3c5a1492fa179c17800a728811",
+      "label": 1,
+      "float_topk": 0.794755220413208,
+      "quant_topk": 0.8403992652893066,
+      "patch_mean_abs_delta": 0.012800350785255432,
+      "patch_max_abs_delta": 0.3273925483226776
+    },
+    {
+      "image": "images/broken_large/bottle_000026_b60752d0c33e.png",
+      "image_sha256": "bb914c4ae361175c55a1f6744b6577e96b8d0fb66d39cc4984a5952e79e71c3e",
+      "label": 1,
+      "float_topk": 0.7663788795471191,
+      "quant_topk": 0.8254749774932861,
+      "patch_mean_abs_delta": 0.011786815710365772,
+      "patch_max_abs_delta": 0.30667030811309814
+    },
+    {
+      "image": "images/broken_large/bottle_000027_436c4314d9b4.png",
+      "image_sha256": "e58ea2a99dbdaadc47b60eebef81066dac1ce1187ee39788ecd082c56325cc24",
+      "label": 1,
+      "float_topk": 0.8328902125358582,
+      "quant_topk": 0.8579413890838623,
+      "patch_mean_abs_delta": 0.011763699352741241,
+      "patch_max_abs_delta": 0.30810287594795227
+    },
+    {
+      "image": "images/broken_large/bottle_000028_a15cbf749ef9.png",
+      "image_sha256": "34a36f7e5c5f92cafa73b0008f69d3b17f632b7f1bf8455343ff36e82bd10b42",
+      "label": 1,
+      "float_topk": 0.772688627243042,
+      "quant_topk": 0.8303819298744202,
+      "patch_mean_abs_delta": 0.011986966244876385,
+      "patch_max_abs_delta": 0.34618476033210754
+    },
+    {
+      "image": "images/broken_large/bottle_000029_f7d96dd4642a.png",
+      "image_sha256": "31f823bc6a9eed6f081cb2998da8e95ec392f92d4509e5f5a727e07d57f11f3f",
+      "label": 1,
+      "float_topk": 0.7998579144477844,
+      "quant_topk": 0.8344134092330933,
+      "patch_mean_abs_delta": 0.011565708555281162,
+      "patch_max_abs_delta": 0.31698909401893616
+    },
+    {
+      "image": "images/broken_large/bottle_000030_06e4df089c40.png",
+      "image_sha256": "a058cc8a8a4a198424662d70ee21ff338f3631b2a608afa2d1a061c7b208d836",
+      "label": 1,
+      "float_topk": 0.7836721539497375,
+      "quant_topk": 0.835155189037323,
+      "patch_mean_abs_delta": 0.012106049805879593,
+      "patch_max_abs_delta": 0.3179522156715393
+    },
+    {
+      "image": "images/broken_large/bottle_000031_dea287314beb.png",
+      "image_sha256": "18ee0e55e4282f9db87dd023ade0ef6a6091cad2f79cb3e5e2c70eef5973822d",
+      "label": 1,
+      "float_topk": 0.8308857679367065,
+      "quant_topk": 0.8324178457260132,
+      "patch_mean_abs_delta": 0.011459975503385067,
+      "patch_max_abs_delta": 0.3205517828464508
+    },
+    {
+      "image": "images/broken_large/bottle_000032_00a84975ab40.png",
+      "image_sha256": "4b3b74274d704dd66614f9334d5021d374ddd938d627b0ee46f1d1ed88bf7122",
+      "label": 1,
+      "float_topk": 0.7333342432975769,
+      "quant_topk": 0.8047839403152466,
+      "patch_mean_abs_delta": 0.01166374608874321,
+      "patch_max_abs_delta": 0.31487828493118286
+    },
+    {
+      "image": "images/broken_large/bottle_000033_0f76d4762b86.png",
+      "image_sha256": "9f6ad775c84dca69d47c9de5e43683fcb4521d5ac195a9b049f23fc6bc19566b",
+      "label": 1,
+      "float_topk": 0.7410221695899963,
+      "quant_topk": 0.8189211487770081,
+      "patch_mean_abs_delta": 0.01169496402144432,
+      "patch_max_abs_delta": 0.32091283798217773
+    },
+    {
+      "image": "images/broken_large/bottle_000034_c64d6066ef3e.png",
+      "image_sha256": "02163995248f04565d3a4e0d12c23d3e42b45b8060a4ed41cf993e136e1fbb80",
+      "label": 1,
+      "float_topk": 0.780369758605957,
+      "quant_topk": 0.828766405582428,
+      "patch_mean_abs_delta": 0.012270664796233177,
+      "patch_max_abs_delta": 0.3296567499637604
+    },
+    {
+      "image": "images/broken_large/bottle_000035_ac445db7df13.png",
+      "image_sha256": "ad89e4f42735155841c9d570068fe3484ca28dc03da137b40b3066b10d98f7d9",
+      "label": 1,
+      "float_topk": 0.7788251638412476,
+      "quant_topk": 0.8288107514381409,
+      "patch_mean_abs_delta": 0.011923781596124172,
+      "patch_max_abs_delta": 0.3251550495624542
+    },
+    {
+      "image": "images/broken_large/bottle_000036_1c2ba59325b3.png",
+      "image_sha256": "258b1f8af801ed3deb32ee9ac75b707ac7c1302c3df1eaddb57b42ba8a634735",
+      "label": 1,
+      "float_topk": 0.8016076683998108,
+      "quant_topk": 0.8124525547027588,
+      "patch_mean_abs_delta": 0.011868130415678024,
+      "patch_max_abs_delta": 0.32425636053085327
+    },
+    {
+      "image": "images/broken_large/bottle_000037_f3ebc2f5baca.png",
+      "image_sha256": "c02e7f29cf3c78887580a35c95c1420e70019c9eaeb60c9acda046d2f8c52358",
+      "label": 1,
+      "float_topk": 0.7931535840034485,
+      "quant_topk": 0.8309499621391296,
+      "patch_mean_abs_delta": 0.012230153195559978,
+      "patch_max_abs_delta": 0.315755158662796
+    },
+    {
+      "image": "images/broken_large/bottle_000038_af14009aa8a7.png",
+      "image_sha256": "34f29a9ececcf051082d80fe33b9396065e16431ce829d4adb6709c14c566a5c",
+      "label": 1,
+      "float_topk": 0.7885760068893433,
+      "quant_topk": 0.8278831243515015,
+      "patch_mean_abs_delta": 0.011986104771494865,
+      "patch_max_abs_delta": 0.32044562697410583
+    },
+    {
+      "image": "images/broken_large/bottle_000039_3232f01106d8.png",
+      "image_sha256": "e1d2db9a05b6b7c03f43c43ddc80b2b513b9426b410f39ffb0ac26bb34c782ae",
+      "label": 1,
+      "float_topk": 0.7714802026748657,
+      "quant_topk": 0.781988799571991,
+      "patch_mean_abs_delta": 0.011864439584314823,
+      "patch_max_abs_delta": 0.33997052907943726
+    },
+    {
+      "image": "images/broken_large/bottle_000040_4405b3d3d7d3.png",
+      "image_sha256": "8192e22bd360b528780c250bca0f45e2b5fbe035c717303a0c62571067102fdd",
+      "label": 1,
+      "float_topk": 0.7723490595817566,
+      "quant_topk": 0.8186750411987305,
+      "patch_mean_abs_delta": 0.011853089556097984,
+      "patch_max_abs_delta": 0.3073144853115082
+    },
+    {
+      "image": "images/broken_large/bottle_000041_b8385d8ed5e3.png",
+      "image_sha256": "a3d4f1a4e8a62c0bff3c3049fd7f146500d2eb06d5454594ae331e694270d397",
+      "label": 1,
+      "float_topk": 0.7721216678619385,
+      "quant_topk": 0.8414138555526733,
+      "patch_mean_abs_delta": 0.012049341574311256,
+      "patch_max_abs_delta": 0.32526716589927673
+    },
+    {
+      "image": "images/broken_small/bottle_000000_f296c5ccbb60.png",
+      "image_sha256": "be9e130651301eeec91cca05092336f614c6e883bfa883d6a932115ecc7d4a8a",
+      "label": 1,
+      "float_topk": 0.7855047583580017,
+      "quant_topk": 0.812525749206543,
+      "patch_mean_abs_delta": 0.011487225070595741,
+      "patch_max_abs_delta": 0.3285369873046875
+    },
+    {
+      "image": "images/broken_small/bottle_000001_4cb13f8cb3e8.png",
+      "image_sha256": "dacd2f1ca964407eaed198772aa8727191a6c552d1795edc68ee93e697148f60",
+      "label": 1,
+      "float_topk": 0.7875235080718994,
+      "quant_topk": 0.8242654204368591,
+      "patch_mean_abs_delta": 0.011592643335461617,
+      "patch_max_abs_delta": 0.31751930713653564
+    },
+    {
+      "image": "images/broken_small/bottle_000002_112a59e642a5.png",
+      "image_sha256": "f19baa8b4a6a48d54007b137ed7706248f9be022dd227716a801a356ec26c3de",
+      "label": 1,
+      "float_topk": 0.8627751469612122,
+      "quant_topk": 0.8589995503425598,
+      "patch_mean_abs_delta": 0.011512462981045246,
+      "patch_max_abs_delta": 0.3229321837425232
+    },
+    {
+      "image": "images/broken_small/bottle_000003_c1eddb4a8c4a.png",
+      "image_sha256": "708d5453199d807c83d4a6458300e9ef2346079d2f3172af0ed51f5084f28e05",
+      "label": 1,
+      "float_topk": 0.7713270783424377,
+      "quant_topk": 0.8207981586456299,
+      "patch_mean_abs_delta": 0.011570735834538937,
+      "patch_max_abs_delta": 0.3197880983352661
+    },
+    {
+      "image": "images/broken_small/bottle_000004_f4f6cf177725.png",
+      "image_sha256": "9f5c25f8e2ba9566e1e7322cef29073cadac45df1a0219d46568d9ccecb3deb3",
+      "label": 1,
+      "float_topk": 0.7415603399276733,
+      "quant_topk": 0.8041114211082458,
+      "patch_mean_abs_delta": 0.011700166389346123,
+      "patch_max_abs_delta": 0.3181793987751007
+    },
+    {
+      "image": "images/broken_small/bottle_000005_32d28c7cbe16.png",
+      "image_sha256": "cd004315bda4c6e0e8726a8752e5a057c2206c9db3ca04d3917a7e37bdc15f5a",
+      "label": 1,
+      "float_topk": 0.7669395208358765,
+      "quant_topk": 0.7832963466644287,
+      "patch_mean_abs_delta": 0.011502405628561974,
+      "patch_max_abs_delta": 0.33194226026535034
+    },
+    {
+      "image": "images/broken_small/bottle_000006_126549342011.png",
+      "image_sha256": "3ca5f19d50d1443fd3f2cf9ca48f32e4c3d6a6c42a9cc1aee2048380cae26ae9",
+      "label": 1,
+      "float_topk": 0.6875796914100647,
+      "quant_topk": 0.7836995720863342,
+      "patch_mean_abs_delta": 0.01144256629049778,
+      "patch_max_abs_delta": 0.33071643114089966
+    },
+    {
+      "image": "images/broken_small/bottle_000007_cda613a6de5f.png",
+      "image_sha256": "f52ad50d78a419c2edcfc7b6e17b9b1eb5270ca798d189deea677ab95e312cec",
+      "label": 1,
+      "float_topk": 0.7185303568840027,
+      "quant_topk": 0.7871084213256836,
+      "patch_mean_abs_delta": 0.011580387130379677,
+      "patch_max_abs_delta": 0.3362932801246643
+    },
+    {
+      "image": "images/broken_small/bottle_000008_7e57d3d8247d.png",
+      "image_sha256": "ef04893e603f17b39c51f3953d3549c1dc32368ba84f7f48adab6734db071551",
+      "label": 1,
+      "float_topk": 0.7430290579795837,
+      "quant_topk": 0.7962782979011536,
+      "patch_mean_abs_delta": 0.011624887585639954,
+      "patch_max_abs_delta": 0.31776517629623413
+    },
+    {
+      "image": "images/broken_small/bottle_000009_31a34dc13cdd.png",
+      "image_sha256": "d3c9958714c8a8a919bc2fa05da7cf390770c537662e4626373d019827432d2c",
+      "label": 1,
+      "float_topk": 0.8283571600914001,
+      "quant_topk": 0.8305357694625854,
+      "patch_mean_abs_delta": 0.011564493179321289,
+      "patch_max_abs_delta": 0.31289806962013245
+    },
+    {
+      "image": "images/broken_small/bottle_000010_ff57c6bb54ea.png",
+      "image_sha256": "787fc8aaa6db4b1c2fdf041d71b569f2894387a06a52a6220087bd84aa6c593a",
+      "label": 1,
+      "float_topk": 0.7673519849777222,
+      "quant_topk": 0.8236924409866333,
+      "patch_mean_abs_delta": 0.011477415449917316,
+      "patch_max_abs_delta": 0.30428963899612427
+    },
+    {
+      "image": "images/broken_small/bottle_000011_f3476e578adc.png",
+      "image_sha256": "799248ac62478d9adb2cbd97f7cd954cc426ac096889478e282b758827340b3e",
+      "label": 1,
+      "float_topk": 0.7281074523925781,
+      "quant_topk": 0.7973871827125549,
+      "patch_mean_abs_delta": 0.011578010395169258,
+      "patch_max_abs_delta": 0.31720224022865295
+    },
+    {
+      "image": "images/broken_small/bottle_000012_24bbb6c5c147.png",
+      "image_sha256": "e1a7ccb858728d52b6c8544db7ad33c3c9acb52dd0a51cd57dd8b9bc3efef4a4",
+      "label": 1,
+      "float_topk": 0.7339956164360046,
+      "quant_topk": 0.7662940621376038,
+      "patch_mean_abs_delta": 0.01149278786033392,
+      "patch_max_abs_delta": 0.32233965396881104
+    },
+    {
+      "image": "images/broken_small/bottle_000013_740e4cb5f6df.png",
+      "image_sha256": "09b84a4cd2cea100038d1064e60c2fc9a43fb01d0e71f838e69955d841c9cd9d",
+      "label": 1,
+      "float_topk": 0.7506632208824158,
+      "quant_topk": 0.7852005958557129,
+      "patch_mean_abs_delta": 0.011621161364018917,
+      "patch_max_abs_delta": 0.32535520195961
+    },
+    {
+      "image": "images/broken_small/bottle_000014_055d976cc976.png",
+      "image_sha256": "7bc963fedb7a896287523a8b5f7443aeb788153ee06d0c3903654cbe224c784a",
+      "label": 1,
+      "float_topk": 0.7839390635490417,
+      "quant_topk": 0.8265388011932373,
+      "patch_mean_abs_delta": 0.011683285236358643,
+      "patch_max_abs_delta": 0.31519031524658203
+    },
+    {
+      "image": "images/broken_small/bottle_000015_2c7873b7c95b.png",
+      "image_sha256": "2ef75528cfe6c4b1c3b6a3fe4e63ba381be636e9c0efa2acb7f924349f87887a",
+      "label": 1,
+      "float_topk": 0.7887296080589294,
+      "quant_topk": 0.8303593397140503,
+      "patch_mean_abs_delta": 0.011619270779192448,
+      "patch_max_abs_delta": 0.33864009380340576
+    },
+    {
+      "image": "images/broken_small/bottle_000016_a12da32ca30e.png",
+      "image_sha256": "11e8e1b37899dae7e72294240516dec463066a958206f6081fc81c49297e0c97",
+      "label": 1,
+      "float_topk": 0.7136040329933167,
+      "quant_topk": 0.8067365288734436,
+      "patch_mean_abs_delta": 0.011720719747245312,
+      "patch_max_abs_delta": 0.3221879005432129
+    },
+    {
+      "image": "images/broken_small/bottle_000017_9212f0a9f475.png",
+      "image_sha256": "a25524ef21044f3fa4a84e9e3f1b1767f557067da720caa4b6f32c0b117610b6",
+      "label": 1,
+      "float_topk": 0.7909218668937683,
+      "quant_topk": 0.8123676180839539,
+      "patch_mean_abs_delta": 0.011620779521763325,
+      "patch_max_abs_delta": 0.3284319043159485
+    },
+    {
+      "image": "images/broken_small/bottle_000018_d54749bb3c19.png",
+      "image_sha256": "abb8f4c49649316d84451f39a21fda14095c6156797cb4c8bf854cb2144ed4e1",
+      "label": 1,
+      "float_topk": 0.7626482248306274,
+      "quant_topk": 0.8117060661315918,
+      "patch_mean_abs_delta": 0.011514028534293175,
+      "patch_max_abs_delta": 0.31473273038864136
+    },
+    {
+      "image": "images/broken_small/bottle_000019_d3bfaa970303.png",
+      "image_sha256": "30fa79af40be5d2198d25ca8c6d0e8074ecf8b27cc071db5c5b5859280126cf9",
+      "label": 1,
+      "float_topk": 0.7651586532592773,
+      "quant_topk": 0.811146080493927,
+      "patch_mean_abs_delta": 0.011500557884573936,
+      "patch_max_abs_delta": 0.32099589705467224
+    },
+    {
+      "image": "images/broken_small/bottle_000020_baa8298f85dc.png",
+      "image_sha256": "da5a41d0ac9ab5e8dfbb8b997e24fa24642210a126a56af2e6e5eceae9c4cb7c",
+      "label": 1,
+      "float_topk": 0.8090392351150513,
+      "quant_topk": 0.8305407166481018,
+      "patch_mean_abs_delta": 0.011712959967553616,
+      "patch_max_abs_delta": 0.3393072187900543
+    },
+    {
+      "image": "images/broken_small/bottle_000021_a80979254637.png",
+      "image_sha256": "7a69b50c06a9d9d984318c87363e648a76b543e3c50b0bebeaf31bb14da623ba",
+      "label": 1,
+      "float_topk": 0.8115451335906982,
+      "quant_topk": 0.8386844396591187,
+      "patch_mean_abs_delta": 0.011659907177090645,
+      "patch_max_abs_delta": 0.3257880210876465
+    },
+    {
+      "image": "images/contamination/bottle_000062_1b958ce04b86.png",
+      "image_sha256": "58a1b338232dcaf3b8d6925a3e19f28a0a10056a0357b535c6fe5d565b9cc06b",
+      "label": 1,
+      "float_topk": 0.6577391028404236,
+      "quant_topk": 0.773027241230011,
+      "patch_mean_abs_delta": 0.011463518254458904,
+      "patch_max_abs_delta": 0.3350309729576111
+    },
+    {
+      "image": "images/contamination/bottle_000063_9c7d914c7dfe.png",
+      "image_sha256": "06e25176b766f20a9af67fa2ff394ba94bb1f01878d9625ffc273b31f9d96ddd",
+      "label": 1,
+      "float_topk": 0.6266159415245056,
+      "quant_topk": 0.7590389251708984,
+      "patch_mean_abs_delta": 0.011314098723232746,
+      "patch_max_abs_delta": 0.3001822531223297
+    },
+    {
+      "image": "images/contamination/bottle_000064_64b0468918a7.png",
+      "image_sha256": "6c641a205c082e2c1f85ea37efd133aebffb1e8c725546e8e3fec3101e2c6771",
+      "label": 1,
+      "float_topk": 0.795231282711029,
+      "quant_topk": 0.8366522789001465,
+      "patch_mean_abs_delta": 0.0114683136343956,
+      "patch_max_abs_delta": 0.3147529065608978
+    },
+    {
+      "image": "images/contamination/bottle_000065_b32da2384047.png",
+      "image_sha256": "aa150f6e879e62a380c427f51cd0d131387e7c2a023fa7a978cb719034566437",
+      "label": 1,
+      "float_topk": 0.5598487854003906,
+      "quant_topk": 0.7577155232429504,
+      "patch_mean_abs_delta": 0.011627420783042908,
+      "patch_max_abs_delta": 0.3251895606517792
+    },
+    {
+      "image": "images/contamination/bottle_000066_55b31af08448.png",
+      "image_sha256": "835e21e8186310ecd9f6eff7c6db3968994026b0a8df456d10ad1c62dca19326",
+      "label": 1,
+      "float_topk": 0.7505297660827637,
+      "quant_topk": 0.802632749080658,
+      "patch_mean_abs_delta": 0.01164781954139471,
+      "patch_max_abs_delta": 0.336419939994812
+    },
+    {
+      "image": "images/contamination/bottle_000067_b25803b6df5d.png",
+      "image_sha256": "f226f1b451542f71756f3160488a709a73c7153913016e4d27e775a797668bec",
+      "label": 1,
+      "float_topk": 0.621182382106781,
+      "quant_topk": 0.7714812755584717,
+      "patch_mean_abs_delta": 0.011569816619157791,
+      "patch_max_abs_delta": 0.3193064332008362
+    },
+    {
+      "image": "images/contamination/bottle_000068_e7ebf159b555.png",
+      "image_sha256": "3bafad6445fcbc0a1aa7bbd7d556da6572ffe0e546d6b1dc0395ef9d2854fc6a",
+      "label": 1,
+      "float_topk": 0.7367199063301086,
+      "quant_topk": 0.7985541820526123,
+      "patch_mean_abs_delta": 0.011541429907083511,
+      "patch_max_abs_delta": 0.3300648629665375
+    },
+    {
+      "image": "images/contamination/bottle_000069_2b0bb37e658f.png",
+      "image_sha256": "26f3026a0785b9654900f97684acd9c92ae7ac0a90eee7cf08b980f917eae787",
+      "label": 1,
+      "float_topk": 0.8343614935874939,
+      "quant_topk": 0.8339756727218628,
+      "patch_mean_abs_delta": 0.011717314831912518,
+      "patch_max_abs_delta": 0.31569263339042664
+    },
+    {
+      "image": "images/contamination/bottle_000070_8963fb9590e5.png",
+      "image_sha256": "a961f7773cbe32d19f0859ffce6d8cd8e2b9c5b2663563b0db66afeaa739d271",
+      "label": 1,
+      "float_topk": 0.7750554084777832,
+      "quant_topk": 0.7979454398155212,
+      "patch_mean_abs_delta": 0.011345596984028816,
+      "patch_max_abs_delta": 0.3220158517360687
+    },
+    {
+      "image": "images/contamination/bottle_000071_82dc59632579.png",
+      "image_sha256": "917ebb01db5d2773ee13cebd931ed43ff1cb9fc0f500bdeb582c3f26067cff66",
+      "label": 1,
+      "float_topk": 0.5964892506599426,
+      "quant_topk": 0.7567521333694458,
+      "patch_mean_abs_delta": 0.01147428434342146,
+      "patch_max_abs_delta": 0.318488746881485
+    },
+    {
+      "image": "images/contamination/bottle_000072_3134e17a1b93.png",
+      "image_sha256": "0c1f6fa0f14bd9e62a60f64d039bd065a9526724a58d9d9eeb45d67b086e84a4",
+      "label": 1,
+      "float_topk": 0.7995444536209106,
+      "quant_topk": 0.8560947775840759,
+      "patch_mean_abs_delta": 0.011259179562330246,
+      "patch_max_abs_delta": 0.29887065291404724
+    },
+    {
+      "image": "images/contamination/bottle_000073_019181162182.png",
+      "image_sha256": "a7d2ffa9141dbd2eba4f165e293bc53be2f9149f97e9db32ee3413523da0d594",
+      "label": 1,
+      "float_topk": 0.6836747527122498,
+      "quant_topk": 0.7808887362480164,
+      "patch_mean_abs_delta": 0.01122952625155449,
+      "patch_max_abs_delta": 0.28996017575263977
+    },
+    {
+      "image": "images/contamination/bottle_000074_7cb4fcc59320.png",
+      "image_sha256": "ef82acea7ecb38589131444256c89d22627068cc0c10d0e2ac3a81483890a675",
+      "label": 1,
+      "float_topk": 0.8193055987358093,
+      "quant_topk": 0.8429325819015503,
+      "patch_mean_abs_delta": 0.011404513381421566,
+      "patch_max_abs_delta": 0.310110479593277
+    },
+    {
+      "image": "images/contamination/bottle_000075_9efe98ab6acb.png",
+      "image_sha256": "ea105b2d4295c36ae043a24c1cbded70984f04d9f267ea07dbf7a96ba113d69a",
+      "label": 1,
+      "float_topk": 0.8313554525375366,
+      "quant_topk": 0.8373609781265259,
+      "patch_mean_abs_delta": 0.0116345239803195,
+      "patch_max_abs_delta": 0.32572922110557556
+    },
+    {
+      "image": "images/contamination/bottle_000076_606e8adcbc60.png",
+      "image_sha256": "66e7312bb199e41b42569bcd9ba272199faaad60a86992dc6476e7d8380cfd36",
+      "label": 1,
+      "float_topk": 0.6463104486465454,
+      "quant_topk": 0.7581366896629333,
+      "patch_mean_abs_delta": 0.011331171728670597,
+      "patch_max_abs_delta": 0.31703877449035645
+    },
+    {
+      "image": "images/contamination/bottle_000077_8c539e39affb.png",
+      "image_sha256": "8336b691f4b59eda8b19c9c9b6c2836edf4857a2f205ca3b97dc7d21d8e22d08",
+      "label": 1,
+      "float_topk": 0.738617479801178,
+      "quant_topk": 0.8005616068840027,
+      "patch_mean_abs_delta": 0.010812691412866116,
+      "patch_max_abs_delta": 0.29729217290878296
+    },
+    {
+      "image": "images/contamination/bottle_000078_1e436a255f3f.png",
+      "image_sha256": "2135d4123e1338acd018416a2c5931bb2f0d835b6f98d363fb75bbc9fc535d1d",
+      "label": 1,
+      "float_topk": 0.7407047748565674,
+      "quant_topk": 0.7638415694236755,
+      "patch_mean_abs_delta": 0.01162060908973217,
+      "patch_max_abs_delta": 0.3191260099411011
+    },
+    {
+      "image": "images/contamination/bottle_000079_92aea0f764ad.png",
+      "image_sha256": "17bd1e37cbabb05d26331254c01bc06e9769d95cb49c8fc1eb64f268ac0fd70e",
+      "label": 1,
+      "float_topk": 0.6597102284431458,
+      "quant_topk": 0.757367730140686,
+      "patch_mean_abs_delta": 0.011395847424864769,
+      "patch_max_abs_delta": 0.30667054653167725
+    },
+    {
+      "image": "images/contamination/bottle_000080_d66363b57548.png",
+      "image_sha256": "d9f6a20a6da798d4ca74f80c036b3f0ac10a86c077dd881ebf858796836e764c",
+      "label": 1,
+      "float_topk": 0.7294846773147583,
+      "quant_topk": 0.7798539400100708,
+      "patch_mean_abs_delta": 0.011573215015232563,
+      "patch_max_abs_delta": 0.32662710547447205
+    },
+    {
+      "image": "images/contamination/bottle_000081_d5a99cebac60.png",
+      "image_sha256": "caa1c909ff2ffc349ee0b4570bc1940184535e56dcc67731544aeb0237072894",
+      "label": 1,
+      "float_topk": 0.6193467974662781,
+      "quant_topk": 0.7584450840950012,
+      "patch_mean_abs_delta": 0.011569495312869549,
+      "patch_max_abs_delta": 0.3215465545654297
+    },
+    {
+      "image": "images/contamination/bottle_000082_e20fcc903d6b.png",
+      "image_sha256": "e1eb5dd977fd0b7df1ad711892e65e873e83860c62b62270aa0607c09c2e95c0",
+      "label": 1,
+      "float_topk": 0.8299738764762878,
+      "quant_topk": 0.8229017853736877,
+      "patch_mean_abs_delta": 0.011453110724687576,
+      "patch_max_abs_delta": 0.3117794394493103
+    },
+    {
+      "image": "images/good/bottle_000042_ab41806460c9.png",
+      "image_sha256": "4931edb84fc75687f953199ec778641b0f71dd18cb2837d04a074cd5c4281dce",
+      "label": 0,
+      "float_topk": 0.4237479567527771,
+      "quant_topk": 0.7642711400985718,
+      "patch_mean_abs_delta": 0.01153193973004818,
+      "patch_max_abs_delta": 0.339396208524704
+    },
+    {
+      "image": "images/good/bottle_000043_1bfa8ea41ef7.png",
+      "image_sha256": "a98a47d52803dbd9e48c585b9639e9be5bca1557f634994c55c3313b110809e1",
+      "label": 0,
+      "float_topk": 0.4141228199005127,
+      "quant_topk": 0.7578890919685364,
+      "patch_mean_abs_delta": 0.01160362083464861,
+      "patch_max_abs_delta": 0.3111245036125183
+    },
+    {
+      "image": "images/good/bottle_000044_608505d42be0.png",
+      "image_sha256": "1a44d906b7bde9c589d49818615d428113beebeae13d57080a97fb5405f0f870",
+      "label": 0,
+      "float_topk": 0.4067489802837372,
+      "quant_topk": 0.7569587230682373,
+      "patch_mean_abs_delta": 0.011508684605360031,
+      "patch_max_abs_delta": 0.3156958818435669
+    },
+    {
+      "image": "images/good/bottle_000045_224f6570940e.png",
+      "image_sha256": "8ca30397d96ff91c0fbe06e23a410bde300eed953044d2075a8ce47fb2265dfb",
+      "label": 0,
+      "float_topk": 0.42629456520080566,
+      "quant_topk": 0.7566602230072021,
+      "patch_mean_abs_delta": 0.01164771243929863,
+      "patch_max_abs_delta": 0.3106728196144104
+    },
+    {
+      "image": "images/good/bottle_000046_9177b66ca433.png",
+      "image_sha256": "2912442286dd9f76e20831ea8316fb24f6e17bdeda164a829cac1504c5d429ad",
+      "label": 0,
+      "float_topk": 0.4138221740722656,
+      "quant_topk": 0.7569746971130371,
+      "patch_mean_abs_delta": 0.011652148328721523,
+      "patch_max_abs_delta": 0.3206948935985565
+    },
+    {
+      "image": "images/good/bottle_000047_7987a3fe0be0.png",
+      "image_sha256": "0dac82093aa78e61231515a8b11200338b681586839516407499a5b350decdd8",
+      "label": 0,
+      "float_topk": 0.4388628602027893,
+      "quant_topk": 0.7555937170982361,
+      "patch_mean_abs_delta": 0.011533665470778942,
+      "patch_max_abs_delta": 0.32586583495140076
+    },
+    {
+      "image": "images/good/bottle_000048_c44fdb5b152d.png",
+      "image_sha256": "4a0bb2f0a423bbb9d19712375a15dcde89f072c6b1d3a3c5981aba582bfd9714",
+      "label": 0,
+      "float_topk": 0.37167152762413025,
+      "quant_topk": 0.7591530680656433,
+      "patch_mean_abs_delta": 0.011621893383562565,
+      "patch_max_abs_delta": 0.32419607043266296
+    },
+    {
+      "image": "images/good/bottle_000049_b581f1521132.png",
+      "image_sha256": "1786a018c4526ed9e42e37f9e305cd6d90c0534fd49e11e3aacc7d9f93bb9e15",
+      "label": 0,
+      "float_topk": 0.35871776938438416,
+      "quant_topk": 0.769102931022644,
+      "patch_mean_abs_delta": 0.011414146050810814,
+      "patch_max_abs_delta": 0.3271321952342987
+    },
+    {
+      "image": "images/good/bottle_000050_53dd59bc65a8.png",
+      "image_sha256": "d7f0b63ec98d8ada0eb5dc658adeb0bc6cd770252533561b92678ab654b90a48",
+      "label": 0,
+      "float_topk": 0.37928345799446106,
+      "quant_topk": 0.7575475573539734,
+      "patch_mean_abs_delta": 0.01159260980784893,
+      "patch_max_abs_delta": 0.3185652792453766
+    },
+    {
+      "image": "images/good/bottle_000051_6a393caefc91.png",
+      "image_sha256": "a5298882e210276ce621bf20c955e5a8b9289f0eced80f2e4afdcdbd42429ce9",
+      "label": 0,
+      "float_topk": 0.40538814663887024,
+      "quant_topk": 0.7558010816574097,
+      "patch_mean_abs_delta": 0.011473648250102997,
+      "patch_max_abs_delta": 0.3273150324821472
+    },
+    {
+      "image": "images/good/bottle_000052_960273a12480.png",
+      "image_sha256": "08a444af3cb9a3134eb08df2ae14390f7c3630963785551fa9c2a43d5249232e",
+      "label": 0,
+      "float_topk": 0.356764554977417,
+      "quant_topk": 0.757209837436676,
+      "patch_mean_abs_delta": 0.011518502607941628,
+      "patch_max_abs_delta": 0.32264333963394165
+    },
+    {
+      "image": "images/good/bottle_000053_beaf6e41b396.png",
+      "image_sha256": "c34200f3d77c3d054e7092302895c744d5989f3528c83ddf911ad641946a5303",
+      "label": 0,
+      "float_topk": 0.3644236922264099,
+      "quant_topk": 0.7599988579750061,
+      "patch_mean_abs_delta": 0.011528706178069115,
+      "patch_max_abs_delta": 0.32529860734939575
+    },
+    {
+      "image": "images/good/bottle_000054_3e2ff9108a7c.png",
+      "image_sha256": "f955bfd95ed2b4a06450497c947c95597ba6a49ce538e06354be0fc2c76899c5",
+      "label": 0,
+      "float_topk": 0.3762134909629822,
+      "quant_topk": 0.7584925889968872,
+      "patch_mean_abs_delta": 0.01144612766802311,
+      "patch_max_abs_delta": 0.3250885605812073
+    },
+    {
+      "image": "images/good/bottle_000055_fd77edfc8898.png",
+      "image_sha256": "12c65cb8a2c997e3a29d945df320f33f396ca6787c4976a302bfa160200f92f2",
+      "label": 0,
+      "float_topk": 0.3286646008491516,
+      "quant_topk": 0.7569382190704346,
+      "patch_mean_abs_delta": 0.011502925306558609,
+      "patch_max_abs_delta": 0.3293876051902771
+    },
+    {
+      "image": "images/good/bottle_000056_bb1efa50d98b.png",
+      "image_sha256": "2927a2abfd19e88d943a62b32e46dbdc2b10b645f1920d09e9eb9d4d6f900c7e",
+      "label": 0,
+      "float_topk": 0.3970361649990082,
+      "quant_topk": 0.7670369744300842,
+      "patch_mean_abs_delta": 0.011426042765378952,
+      "patch_max_abs_delta": 0.3219764232635498
+    },
+    {
+      "image": "images/good/bottle_000057_e7b97ba6c32e.png",
+      "image_sha256": "61d29a5f7b068aac9261b0aacd62bd96db5535a0c500fde328a47392ae7886c6",
+      "label": 0,
+      "float_topk": 0.4730638861656189,
+      "quant_topk": 0.7558698654174805,
+      "patch_mean_abs_delta": 0.011383604258298874,
+      "patch_max_abs_delta": 0.32185235619544983
+    },
+    {
+      "image": "images/good/bottle_000058_da4d1df611e9.png",
+      "image_sha256": "f9ede4198d718917a19441d5dfb652cb9e3abe9e1f7a1ef443ff168ceec4bbbb",
+      "label": 0,
+      "float_topk": 0.3493764102458954,
+      "quant_topk": 0.7695295810699463,
+      "patch_mean_abs_delta": 0.011452638544142246,
+      "patch_max_abs_delta": 0.3423955738544464
+    },
+    {
+      "image": "images/good/bottle_000059_0ab555645496.png",
+      "image_sha256": "757def4a10afe5fccc612f7c778ef3a25569dad33540fd2fabacc6e154fd5ead",
+      "label": 0,
+      "float_topk": 0.3852754235267639,
+      "quant_topk": 0.7587679624557495,
+      "patch_mean_abs_delta": 0.011481503024697304,
+      "patch_max_abs_delta": 0.3163054585456848
+    },
+    {
+      "image": "images/good/bottle_000060_41ebe72db10f.png",
+      "image_sha256": "2295f08a0ccac03bb8ffbc6665c5d5c10f5716769ea3cf71b4b92cfbfc14d1e8",
+      "label": 0,
+      "float_topk": 0.42351216077804565,
+      "quant_topk": 0.7569586038589478,
+      "patch_mean_abs_delta": 0.01157232467085123,
+      "patch_max_abs_delta": 0.32689204812049866
+    },
+    {
+      "image": "images/good/bottle_000061_23f66ca8f503.png",
+      "image_sha256": "5c443cd120294663e6bd896336931c7c495a9fe95f4dfa5dcf3d34da8d63ff86",
+      "label": 0,
+      "float_topk": 0.4820929765701294,
+      "quant_topk": 0.7560850381851196,
+      "patch_mean_abs_delta": 0.011618098244071007,
+      "patch_max_abs_delta": 0.32512199878692627
+    }
+  ]
+}

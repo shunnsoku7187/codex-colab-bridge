@@ -1,0 +1,1076 @@
+{
+  "category": "carpet",
+  "scope": "all materialized test images, selected K=3000 float bank, 20pc-quantized CNN, unchanged frozen threshold",
+  "bank_raw_sha256": "38dbf216ad3861f06015ea84b2998ed4858621b6c04362c0cb4c410e3fca9867",
+  "threshold": 0.457331,
+  "image_count": 117,
+  "good_count": 28,
+  "defect_count": 89,
+  "float_quality": {
+    "image_auroc": 0.9839486356340289,
+    "good_pass_rate": 0.8928571428571429,
+    "false_pass_rate_defect": 0.02247191011235955
+  },
+  "quant_quality": {
+    "image_auroc": 0.9975922953451043,
+    "good_pass_rate": 0.0,
+    "false_pass_rate_defect": 0.0
+  },
+  "score_mean_abs_delta": 0.07300511817646842,
+  "decision_disagreements": 27,
+  "rows": [
+    {
+      "image": "images/color/carpet_000000_e99820e33445.png",
+      "image_sha256": "d660e02994fc219f540b6a02618b6670ce7c4d70d707bd90978ba0b56d04719b",
+      "label": 1,
+      "float_topk": 0.5632258057594299,
+      "quant_topk": 0.6521336436271667,
+      "patch_mean_abs_delta": 0.008981190621852875,
+      "patch_max_abs_delta": 0.2813792824745178
+    },
+    {
+      "image": "images/color/carpet_000001_aaa9f1adcbe7.png",
+      "image_sha256": "294c809a07f0c375dfae31568b6117cbe9bb49173d3b80192ef67598e4c7047b",
+      "label": 1,
+      "float_topk": 0.5450000762939453,
+      "quant_topk": 0.638387143611908,
+      "patch_mean_abs_delta": 0.00898099783807993,
+      "patch_max_abs_delta": 0.29029688239097595
+    },
+    {
+      "image": "images/color/carpet_000002_6a5c68014353.png",
+      "image_sha256": "d949277dafa5396ace1e22ee67ee3b53ed505e90e9db5aaddfed3331a618c578",
+      "label": 1,
+      "float_topk": 0.5758221745491028,
+      "quant_topk": 0.632574737071991,
+      "patch_mean_abs_delta": 0.008981270715594292,
+      "patch_max_abs_delta": 0.26884564757347107
+    },
+    {
+      "image": "images/color/carpet_000003_b67727290e8c.png",
+      "image_sha256": "4471d092ed35a8c2cee033897246deda6ece9fcf3bc40c1e07509f0183177d4b",
+      "label": 1,
+      "float_topk": 0.5824305415153503,
+      "quant_topk": 0.6685137152671814,
+      "patch_mean_abs_delta": 0.008945412933826447,
+      "patch_max_abs_delta": 0.263104647397995
+    },
+    {
+      "image": "images/color/carpet_000004_1f4d5348b7d2.png",
+      "image_sha256": "6e2214524c1476861360b1a4d0297faacddd6f91bd79b44a7f2df422a223f3c1",
+      "label": 1,
+      "float_topk": 0.6430317163467407,
+      "quant_topk": 0.6686123609542847,
+      "patch_mean_abs_delta": 0.00898725725710392,
+      "patch_max_abs_delta": 0.2551848888397217
+    },
+    {
+      "image": "images/color/carpet_000005_0518fd5df472.png",
+      "image_sha256": "f77d311a9d0e01d6278a63c88a73bd15a3628502166b18e92c910872e0c5f217",
+      "label": 1,
+      "float_topk": 0.7288989424705505,
+      "quant_topk": 0.7558767199516296,
+      "patch_mean_abs_delta": 0.00907334964722395,
+      "patch_max_abs_delta": 0.26784971356391907
+    },
+    {
+      "image": "images/color/carpet_000006_b7355b1d371b.png",
+      "image_sha256": "b106a5086eb4c662a80d18e7c8c30202e611468ef9269e98e77f8542225946dc",
+      "label": 1,
+      "float_topk": 0.6634578108787537,
+      "quant_topk": 0.7367879748344421,
+      "patch_mean_abs_delta": 0.009319598786532879,
+      "patch_max_abs_delta": 0.3323652148246765
+    },
+    {
+      "image": "images/color/carpet_000007_3b974d1507bf.png",
+      "image_sha256": "099a9e8fc057bb47691dd5c4bc9411d170085ee31cf7aa2a4eed2d4cf95b6521",
+      "label": 1,
+      "float_topk": 0.5230392813682556,
+      "quant_topk": 0.5981510281562805,
+      "patch_mean_abs_delta": 0.009187932126224041,
+      "patch_max_abs_delta": 0.27030065655708313
+    },
+    {
+      "image": "images/color/carpet_000008_2a9a0429b5b7.png",
+      "image_sha256": "c67e158a7fc493d4db6a377a458e9e675c7dc89d949dda25a4e6dce4a01fd520",
+      "label": 1,
+      "float_topk": 0.6493876576423645,
+      "quant_topk": 0.7039986252784729,
+      "patch_mean_abs_delta": 0.00893828459084034,
+      "patch_max_abs_delta": 0.2979283630847931
+    },
+    {
+      "image": "images/color/carpet_000009_e035a641a92b.png",
+      "image_sha256": "e25b1594f3657f42450156712a3022e4208e4f11ac38b6f83946af9f6615af76",
+      "label": 1,
+      "float_topk": 0.6337241530418396,
+      "quant_topk": 0.710035502910614,
+      "patch_mean_abs_delta": 0.009061954915523529,
+      "patch_max_abs_delta": 0.3075663149356842
+    },
+    {
+      "image": "images/color/carpet_000010_64316661e3c9.png",
+      "image_sha256": "6266cae736384ed3a1aa7fbfe741b0f79d9742232b678e0d7cfa3462df656d17",
+      "label": 1,
+      "float_topk": 0.5378342866897583,
+      "quant_topk": 0.6390493512153625,
+      "patch_mean_abs_delta": 0.008996552787721157,
+      "patch_max_abs_delta": 0.25614455342292786
+    },
+    {
+      "image": "images/color/carpet_000011_0f86d1bb5e8a.png",
+      "image_sha256": "89ba009025eef4070c261b112094e6c04087474de92d9aa160a592a1b8e2f797",
+      "label": 1,
+      "float_topk": 0.5334522724151611,
+      "quant_topk": 0.6082403063774109,
+      "patch_mean_abs_delta": 0.009052829816937447,
+      "patch_max_abs_delta": 0.2703132629394531
+    },
+    {
+      "image": "images/color/carpet_000012_a7f48979dcbf.png",
+      "image_sha256": "7a3fe4b4219ea2bd66babffd3dfd89bf561840cf6ea94c518b4d8f7a7f884410",
+      "label": 1,
+      "float_topk": 0.6676952838897705,
+      "quant_topk": 0.7185800671577454,
+      "patch_mean_abs_delta": 0.009070262312889099,
+      "patch_max_abs_delta": 0.2905120253562927
+    },
+    {
+      "image": "images/color/carpet_000013_bf4103e3a90d.png",
+      "image_sha256": "8a07bc59ea307db6e2b6ba21d08b6caf1c30e9b330e7fc1e4df8939ac0081b87",
+      "label": 1,
+      "float_topk": 0.5151429772377014,
+      "quant_topk": 0.5851280093193054,
+      "patch_mean_abs_delta": 0.008988449349999428,
+      "patch_max_abs_delta": 0.25988513231277466
+    },
+    {
+      "image": "images/color/carpet_000014_5f6e81472431.png",
+      "image_sha256": "627a5931d6a4633adfaf39ee96f17ec73d253c1a441471de6dbf8b7edb927fb0",
+      "label": 1,
+      "float_topk": 0.6451113820075989,
+      "quant_topk": 0.663554847240448,
+      "patch_mean_abs_delta": 0.009009587578475475,
+      "patch_max_abs_delta": 0.269121915102005
+    },
+    {
+      "image": "images/color/carpet_000015_b67335055936.png",
+      "image_sha256": "9ea57026f487ed28780996e1de8bfcdfd297836b60a0b73925575d0c69397996",
+      "label": 1,
+      "float_topk": 0.5085949897766113,
+      "quant_topk": 0.6190974712371826,
+      "patch_mean_abs_delta": 0.009094974026083946,
+      "patch_max_abs_delta": 0.28074246644973755
+    },
+    {
+      "image": "images/color/carpet_000016_383b7b363995.png",
+      "image_sha256": "d90c446e5ae741502e14aad80e4efa5da9172b2e61c823583e3b066dd1d65cac",
+      "label": 1,
+      "float_topk": 0.7445975542068481,
+      "quant_topk": 0.7697654366493225,
+      "patch_mean_abs_delta": 0.009064680896699429,
+      "patch_max_abs_delta": 0.3391844630241394
+    },
+    {
+      "image": "images/color/carpet_000017_c874d63b1768.png",
+      "image_sha256": "c3332b825162ff6b4bef09ea770c2da6764715cdd2ffa41a2775cb8c8c17500a",
+      "label": 1,
+      "float_topk": 0.6005599498748779,
+      "quant_topk": 0.6765257716178894,
+      "patch_mean_abs_delta": 0.00901807565242052,
+      "patch_max_abs_delta": 0.29599669575691223
+    },
+    {
+      "image": "images/color/carpet_000018_84bb13edd7fb.png",
+      "image_sha256": "f5062ec7b15a3acea2e94957a22161e97541bd3ff93dbc16c5608483ffc0ea80",
+      "label": 1,
+      "float_topk": 0.5708796977996826,
+      "quant_topk": 0.6174614429473877,
+      "patch_mean_abs_delta": 0.009055162779986858,
+      "patch_max_abs_delta": 0.264717161655426
+    },
+    {
+      "image": "images/cut/carpet_000064_a54f10c64890.png",
+      "image_sha256": "7d658716416f95eb3f3a48ae4fa071f2fea7cc5dbc791759ced761e9fed7f4b3",
+      "label": 1,
+      "float_topk": 0.6883421540260315,
+      "quant_topk": 0.7471277117729187,
+      "patch_mean_abs_delta": 0.009109843522310257,
+      "patch_max_abs_delta": 0.27642709016799927
+    },
+    {
+      "image": "images/cut/carpet_000065_2f40ff49065b.png",
+      "image_sha256": "e8594cfeb8931b338d9c2b8772e4aeb8e7a39ae5917eeae946a4b2a9ce94f885",
+      "label": 1,
+      "float_topk": 0.651752769947052,
+      "quant_topk": 0.7036510705947876,
+      "patch_mean_abs_delta": 0.009013446047902107,
+      "patch_max_abs_delta": 0.26287445425987244
+    },
+    {
+      "image": "images/cut/carpet_000066_2cf01536a6bf.png",
+      "image_sha256": "a53b23c7b12312319f0cced672240ecad1c69bc7095709191c1d1685fb720117",
+      "label": 1,
+      "float_topk": 0.6745355129241943,
+      "quant_topk": 0.7373216152191162,
+      "patch_mean_abs_delta": 0.009129310958087444,
+      "patch_max_abs_delta": 0.2682152986526489
+    },
+    {
+      "image": "images/cut/carpet_000067_01cbcd826d7c.png",
+      "image_sha256": "85ff17233a1790f1f95f2c3b2817730dcbb12229195f978e82bdd6845cab6e60",
+      "label": 1,
+      "float_topk": 0.7102202773094177,
+      "quant_topk": 0.7919867634773254,
+      "patch_mean_abs_delta": 0.008995645679533482,
+      "patch_max_abs_delta": 0.2627635896205902
+    },
+    {
+      "image": "images/cut/carpet_000068_c5a4804fe8db.png",
+      "image_sha256": "f2d0728049e6327020ed544e37c1e8895414b814e5e20faee003fd98a3546724",
+      "label": 1,
+      "float_topk": 0.6484231352806091,
+      "quant_topk": 0.7211721539497375,
+      "patch_mean_abs_delta": 0.009201825596392155,
+      "patch_max_abs_delta": 0.2666354477405548
+    },
+    {
+      "image": "images/cut/carpet_000069_fb472bc7dbb8.png",
+      "image_sha256": "d164d89352696432555ba0b0b08f1b0bc739251b4b594ffad386f296babb3a94",
+      "label": 1,
+      "float_topk": 0.7030295133590698,
+      "quant_topk": 0.7534123063087463,
+      "patch_mean_abs_delta": 0.009095610119402409,
+      "patch_max_abs_delta": 0.2710943818092346
+    },
+    {
+      "image": "images/cut/carpet_000070_9977bb8a5dbb.png",
+      "image_sha256": "41c35d3df9ecf302e859b780dca7042524d6e7a01aedbd07ad0d0aa21888f2e3",
+      "label": 1,
+      "float_topk": 0.6199954748153687,
+      "quant_topk": 0.6752915382385254,
+      "patch_mean_abs_delta": 0.009004968218505383,
+      "patch_max_abs_delta": 0.26104646921157837
+    },
+    {
+      "image": "images/cut/carpet_000071_f6ea2307e682.png",
+      "image_sha256": "b5e476c816a8f7e672bba422832652bd764adc4e469715fc2a03487bf6cb431a",
+      "label": 1,
+      "float_topk": 0.6083742380142212,
+      "quant_topk": 0.7014949917793274,
+      "patch_mean_abs_delta": 0.00911344587802887,
+      "patch_max_abs_delta": 0.2668052613735199
+    },
+    {
+      "image": "images/cut/carpet_000072_be41f6180659.png",
+      "image_sha256": "67a67fd3b866c544843166bd57f37d409ff86d93c6ba57952d914433e5ae5982",
+      "label": 1,
+      "float_topk": 0.6018499732017517,
+      "quant_topk": 0.6633283495903015,
+      "patch_mean_abs_delta": 0.009137522429227829,
+      "patch_max_abs_delta": 0.266745924949646
+    },
+    {
+      "image": "images/cut/carpet_000073_377a907cbfcc.png",
+      "image_sha256": "52108820d89f8ca17515b841f2191dd9f245be42c172d6709756fdf5a2bd4c92",
+      "label": 1,
+      "float_topk": 0.6479029655456543,
+      "quant_topk": 0.6822521090507507,
+      "patch_mean_abs_delta": 0.009065155871212482,
+      "patch_max_abs_delta": 0.30173414945602417
+    },
+    {
+      "image": "images/cut/carpet_000074_fd8826fadd3f.png",
+      "image_sha256": "fb6d6855dfd18109dec233191266bdd38f6ad92a07413297e7d240e9c891f1bc",
+      "label": 1,
+      "float_topk": 0.6745657920837402,
+      "quant_topk": 0.7238920331001282,
+      "patch_mean_abs_delta": 0.00909609068185091,
+      "patch_max_abs_delta": 0.2706023156642914
+    },
+    {
+      "image": "images/cut/carpet_000075_ef23b081590c.png",
+      "image_sha256": "a45807200a356fe0e348fdcc49840a72f4df72822555a5f8bc9cd1ab0b5a921c",
+      "label": 1,
+      "float_topk": 0.5974832773208618,
+      "quant_topk": 0.6650860905647278,
+      "patch_mean_abs_delta": 0.00915355235338211,
+      "patch_max_abs_delta": 0.27373966574668884
+    },
+    {
+      "image": "images/cut/carpet_000076_e31ac3ab769c.png",
+      "image_sha256": "3dbd6a80fdfd3b04c642b7ffe5b8d5110b6b38877cfbc5f24d625cdfb3d12106",
+      "label": 1,
+      "float_topk": 0.6664261221885681,
+      "quant_topk": 0.7291812896728516,
+      "patch_mean_abs_delta": 0.009146787226200104,
+      "patch_max_abs_delta": 0.2778150737285614
+    },
+    {
+      "image": "images/cut/carpet_000077_f2f4cd8750d6.png",
+      "image_sha256": "30653ad457cb7fc1fc1480a3f31ec2b37ec444a59dce15c7531dc6fe5079c3b4",
+      "label": 1,
+      "float_topk": 0.7184405326843262,
+      "quant_topk": 0.7797874212265015,
+      "patch_mean_abs_delta": 0.009011630900204182,
+      "patch_max_abs_delta": 0.2653874158859253
+    },
+    {
+      "image": "images/cut/carpet_000078_4a38aa2da313.png",
+      "image_sha256": "a965a93cfc283e79e467050b5dc6232e81e2492c16087fb11889c596de86f2e8",
+      "label": 1,
+      "float_topk": 0.7022008895874023,
+      "quant_topk": 0.7649317979812622,
+      "patch_mean_abs_delta": 0.009125784039497375,
+      "patch_max_abs_delta": 0.2924194931983948
+    },
+    {
+      "image": "images/cut/carpet_000079_70f93bc5da2e.png",
+      "image_sha256": "c9e5478e152228542b7d09c6d30815f86a4863d12a7031433af56a472fe53137",
+      "label": 1,
+      "float_topk": 0.6148825287818909,
+      "quant_topk": 0.6836613416671753,
+      "patch_mean_abs_delta": 0.009214648976922035,
+      "patch_max_abs_delta": 0.2689897418022156
+    },
+    {
+      "image": "images/cut/carpet_000080_e3f3e55f6589.png",
+      "image_sha256": "abf9f0b664d891613c2065f65444a031ef698f4c5779cbeed650e3daf29b7fe1",
+      "label": 1,
+      "float_topk": 0.7113696336746216,
+      "quant_topk": 0.7312076687812805,
+      "patch_mean_abs_delta": 0.009123972617089748,
+      "patch_max_abs_delta": 0.270790159702301
+    },
+    {
+      "image": "images/good/carpet_000036_6732f467f316.png",
+      "image_sha256": "638a9a228edce710a2b64a1434addf6d25cad7cb94bd8bafacc1e5726e7d5311",
+      "label": 0,
+      "float_topk": 0.436845988035202,
+      "quant_topk": 0.5620867013931274,
+      "patch_mean_abs_delta": 0.008885737508535385,
+      "patch_max_abs_delta": 0.26512831449508667
+    },
+    {
+      "image": "images/good/carpet_000037_4274939c4e5e.png",
+      "image_sha256": "9d96315064f0a24187492c79afe05faf89af2babc703ccccdda61023ab3098fc",
+      "label": 0,
+      "float_topk": 0.4036811888217926,
+      "quant_topk": 0.5446320176124573,
+      "patch_mean_abs_delta": 0.009075094014406204,
+      "patch_max_abs_delta": 0.2586401700973511
+    },
+    {
+      "image": "images/good/carpet_000038_6e40c1f66858.png",
+      "image_sha256": "53d55a7d9662146e12d3cd52c6f96b545f29eb1eadff5ac2d6bb4666012b2f58",
+      "label": 0,
+      "float_topk": 0.4154193103313446,
+      "quant_topk": 0.5398181676864624,
+      "patch_mean_abs_delta": 0.009077277965843678,
+      "patch_max_abs_delta": 0.259388267993927
+    },
+    {
+      "image": "images/good/carpet_000039_c60f95c43103.png",
+      "image_sha256": "a5e4caaf4e2b2746a1ada534c58d8d41f199ba72baabb714d7a1dddeadee26f7",
+      "label": 0,
+      "float_topk": 0.4553394615650177,
+      "quant_topk": 0.554953932762146,
+      "patch_mean_abs_delta": 0.009020725265145302,
+      "patch_max_abs_delta": 0.26680150628089905
+    },
+    {
+      "image": "images/good/carpet_000040_6a244b3a3086.png",
+      "image_sha256": "5ddeef052a24f65866d11fbb0a6b8a94375c445476647e7e3cfe4ebb3b43a0b5",
+      "label": 0,
+      "float_topk": 0.44467103481292725,
+      "quant_topk": 0.5572156310081482,
+      "patch_mean_abs_delta": 0.009096473455429077,
+      "patch_max_abs_delta": 0.27658355236053467
+    },
+    {
+      "image": "images/good/carpet_000041_11e80a6f2e1e.png",
+      "image_sha256": "6710f9195e0c28662bfa62d4ccf33edcc24a5b00dd3518e692ed03efcdd4bae8",
+      "label": 0,
+      "float_topk": 0.4466743469238281,
+      "quant_topk": 0.5662306547164917,
+      "patch_mean_abs_delta": 0.009144819341599941,
+      "patch_max_abs_delta": 0.2708791494369507
+    },
+    {
+      "image": "images/good/carpet_000042_65abfc4aa6c3.png",
+      "image_sha256": "66062d12066077a89bda098c095ec90202dc3a85b525a44c4b690cbebbef2bc6",
+      "label": 0,
+      "float_topk": 0.40053412318229675,
+      "quant_topk": 0.5434440970420837,
+      "patch_mean_abs_delta": 0.009004756808280945,
+      "patch_max_abs_delta": 0.2589089572429657
+    },
+    {
+      "image": "images/good/carpet_000043_913bd4f6f448.png",
+      "image_sha256": "e5ee54715ab76dbb41a7ced6ca15d62bbf4bff77023d98c67cadf2588ad522fc",
+      "label": 0,
+      "float_topk": 0.4430355429649353,
+      "quant_topk": 0.5540585517883301,
+      "patch_mean_abs_delta": 0.00888209417462349,
+      "patch_max_abs_delta": 0.27382585406303406
+    },
+    {
+      "image": "images/good/carpet_000044_d3ff9fc9a7c2.png",
+      "image_sha256": "937b7f1e4199c40d37822d8631e518c48fe3fb71bcb980f8a573abd4d3ba7e86",
+      "label": 0,
+      "float_topk": 0.4035443067550659,
+      "quant_topk": 0.5396570563316345,
+      "patch_mean_abs_delta": 0.009013962000608444,
+      "patch_max_abs_delta": 0.26103317737579346
+    },
+    {
+      "image": "images/good/carpet_000045_cf1fef8ea641.png",
+      "image_sha256": "8778cdbc9c19cfafc42afe908a771bc996ca784a5098da85e9548b52870303ba",
+      "label": 0,
+      "float_topk": 0.4359145760536194,
+      "quant_topk": 0.5499551296234131,
+      "patch_mean_abs_delta": 0.009068132378160954,
+      "patch_max_abs_delta": 0.2814858555793762
+    },
+    {
+      "image": "images/good/carpet_000046_fc6df7b2cca9.png",
+      "image_sha256": "07ff2ec3b368a20424f50ed6b92024be657bdacba57f314d8da201e52af75986",
+      "label": 0,
+      "float_topk": 0.4684503376483917,
+      "quant_topk": 0.5702869892120361,
+      "patch_mean_abs_delta": 0.009059473872184753,
+      "patch_max_abs_delta": 0.2767409682273865
+    },
+    {
+      "image": "images/good/carpet_000047_3a4d160c1dfe.png",
+      "image_sha256": "1b368cb7fc0785fb1550220207356c272df0e91ba8484af7f806a7d4a34ffd7c",
+      "label": 0,
+      "float_topk": 0.4343063533306122,
+      "quant_topk": 0.5483666062355042,
+      "patch_mean_abs_delta": 0.009132150560617447,
+      "patch_max_abs_delta": 0.26717209815979004
+    },
+    {
+      "image": "images/good/carpet_000048_7a7ceee3b00b.png",
+      "image_sha256": "79f3c9a9de26fabc24ffee4f03a9bd8289311b26b6316284f4500835721c5d51",
+      "label": 0,
+      "float_topk": 0.42476609349250793,
+      "quant_topk": 0.5546086430549622,
+      "patch_mean_abs_delta": 0.008977382443845272,
+      "patch_max_abs_delta": 0.26962828636169434
+    },
+    {
+      "image": "images/good/carpet_000049_1c2447d91a96.png",
+      "image_sha256": "a4748c45299f98ad83dfb31e3ad4fa6a9f7ada4bc21fde8bab4160e67142cef6",
+      "label": 0,
+      "float_topk": 0.44885358214378357,
+      "quant_topk": 0.5598862767219543,
+      "patch_mean_abs_delta": 0.009019454941153526,
+      "patch_max_abs_delta": 0.2543552815914154
+    },
+    {
+      "image": "images/good/carpet_000050_64e92f0fe093.png",
+      "image_sha256": "d06f4cded761f025717451c3e70928b039342f08a28c175d111f288346701b8a",
+      "label": 0,
+      "float_topk": 0.4775411784648895,
+      "quant_topk": 0.5504255294799805,
+      "patch_mean_abs_delta": 0.008766804821789265,
+      "patch_max_abs_delta": 0.2495277374982834
+    },
+    {
+      "image": "images/good/carpet_000051_97fcc09461bf.png",
+      "image_sha256": "748ea858a4f9be54154e692ee490204f692a0e37c8bf0ce174c744936b1f321a",
+      "label": 0,
+      "float_topk": 0.5187761187553406,
+      "quant_topk": 0.5652410984039307,
+      "patch_mean_abs_delta": 0.009012344293296337,
+      "patch_max_abs_delta": 0.2665010094642639
+    },
+    {
+      "image": "images/good/carpet_000052_bf8a7b49abfd.png",
+      "image_sha256": "c78ef0dd0323950a28deb48aef4813d91497328b7d1d34e655d51cd1b5b373eb",
+      "label": 0,
+      "float_topk": 0.4090183973312378,
+      "quant_topk": 0.5449461340904236,
+      "patch_mean_abs_delta": 0.008926838636398315,
+      "patch_max_abs_delta": 0.25028014183044434
+    },
+    {
+      "image": "images/good/carpet_000053_a1c0dfb7570f.png",
+      "image_sha256": "98ee13b8f08170ddddd5366decb5aaff444909145a2b4402446eabc8560b7ce9",
+      "label": 0,
+      "float_topk": 0.43703845143318176,
+      "quant_topk": 0.5424814820289612,
+      "patch_mean_abs_delta": 0.008930099196732044,
+      "patch_max_abs_delta": 0.26429805159568787
+    },
+    {
+      "image": "images/good/carpet_000054_8b0cf2697f07.png",
+      "image_sha256": "f4f65c7d621edab9005bf9a4ec3b8877be2bade1a480a659770c9ad1e8e28cbe",
+      "label": 0,
+      "float_topk": 0.449724406003952,
+      "quant_topk": 0.551546037197113,
+      "patch_mean_abs_delta": 0.008945106528699398,
+      "patch_max_abs_delta": 0.26825040578842163
+    },
+    {
+      "image": "images/good/carpet_000055_0f5a1057cad7.png",
+      "image_sha256": "b7ead05cc00d807b96a185ad5a2f4900863ac773f4e717c8bd4c1f44bda81bf6",
+      "label": 0,
+      "float_topk": 0.42931002378463745,
+      "quant_topk": 0.5348016023635864,
+      "patch_mean_abs_delta": 0.009023902006447315,
+      "patch_max_abs_delta": 0.2565399408340454
+    },
+    {
+      "image": "images/good/carpet_000056_443b0d1224e2.png",
+      "image_sha256": "d7e46227a07c1305c878f78f9c5d620817bb0ff337ed7fa356d4a6b2c80a5650",
+      "label": 0,
+      "float_topk": 0.4443642497062683,
+      "quant_topk": 0.5555843710899353,
+      "patch_mean_abs_delta": 0.008981121703982353,
+      "patch_max_abs_delta": 0.26908156275749207
+    },
+    {
+      "image": "images/good/carpet_000057_6312fadde837.png",
+      "image_sha256": "74b41cf529a79cef866778e897c28990441709f0a0954d5c3819ca62a717e81b",
+      "label": 0,
+      "float_topk": 0.44263187050819397,
+      "quant_topk": 0.5603258013725281,
+      "patch_mean_abs_delta": 0.008871610276401043,
+      "patch_max_abs_delta": 0.2623271048069
+    },
+    {
+      "image": "images/good/carpet_000058_1a68f6a85862.png",
+      "image_sha256": "f51a5d631d3928902d0b90e70e713b58c2fa8b120635b7772261a2dc5b41b602",
+      "label": 0,
+      "float_topk": 0.42443928122520447,
+      "quant_topk": 0.5465810894966125,
+      "patch_mean_abs_delta": 0.00908755138516426,
+      "patch_max_abs_delta": 0.26662716269493103
+    },
+    {
+      "image": "images/good/carpet_000059_9b048b21e395.png",
+      "image_sha256": "046d2b8ea2bfe0411bd15ca709a193a8e6619f34bc86f718b8541bf6098d97ac",
+      "label": 0,
+      "float_topk": 0.4344941973686218,
+      "quant_topk": 0.5391283631324768,
+      "patch_mean_abs_delta": 0.009022668935358524,
+      "patch_max_abs_delta": 0.26574623584747314
+    },
+    {
+      "image": "images/good/carpet_000060_4f4e51e3c318.png",
+      "image_sha256": "c0077083feba6778a5ef63431f85bd85dd935420245e157d3d5f487e787176db",
+      "label": 0,
+      "float_topk": 0.41623035073280334,
+      "quant_topk": 0.5354617834091187,
+      "patch_mean_abs_delta": 0.009115819819271564,
+      "patch_max_abs_delta": 0.2556324899196625
+    },
+    {
+      "image": "images/good/carpet_000061_d107d525459f.png",
+      "image_sha256": "785dc7c7374f06fef7a3c84a068ab7e8c876eeb1a6588f24a6e59e29b288d437",
+      "label": 0,
+      "float_topk": 0.41719311475753784,
+      "quant_topk": 0.5447651147842407,
+      "patch_mean_abs_delta": 0.009103440679609776,
+      "patch_max_abs_delta": 0.2715149521827698
+    },
+    {
+      "image": "images/good/carpet_000062_391d5f3def6c.png",
+      "image_sha256": "82738635ea9dc7fdcf4d325a3e5eabf1da6c280448745f9a980cf27d10e24e32",
+      "label": 0,
+      "float_topk": 0.43460530042648315,
+      "quant_topk": 0.5369519591331482,
+      "patch_mean_abs_delta": 0.008995370008051395,
+      "patch_max_abs_delta": 0.2602873742580414
+    },
+    {
+      "image": "images/good/carpet_000063_b9688f70447a.png",
+      "image_sha256": "d31d024c85ca9632c2ab3611747c541ad4ffc6cefc28035e92db0054ec2e8bc9",
+      "label": 0,
+      "float_topk": 0.4430866539478302,
+      "quant_topk": 0.5474991798400879,
+      "patch_mean_abs_delta": 0.008967654779553413,
+      "patch_max_abs_delta": 0.2533085346221924
+    },
+    {
+      "image": "images/hole/carpet_000100_d2e0dc9f424f.png",
+      "image_sha256": "680359f388b3b6d59998090736b811d31cd0d99b9336085380c00c288fca5086",
+      "label": 1,
+      "float_topk": 0.565213680267334,
+      "quant_topk": 0.6537408232688904,
+      "patch_mean_abs_delta": 0.009048806503415108,
+      "patch_max_abs_delta": 0.25979673862457275
+    },
+    {
+      "image": "images/hole/carpet_000101_9cb454a4548d.png",
+      "image_sha256": "f41aea9f912eed0ff5ecfc11a3909e4be8d1e2faa226bb4e4c7513dd2e27c022",
+      "label": 1,
+      "float_topk": 0.5912797451019287,
+      "quant_topk": 0.672734260559082,
+      "patch_mean_abs_delta": 0.00897506158798933,
+      "patch_max_abs_delta": 0.2763906717300415
+    },
+    {
+      "image": "images/hole/carpet_000102_1ea7f575804e.png",
+      "image_sha256": "211233809f5d07720b83b9ef2a3466d6aab40fa36b146e9451f56a848c309960",
+      "label": 1,
+      "float_topk": 0.6328442096710205,
+      "quant_topk": 0.6767495274543762,
+      "patch_mean_abs_delta": 0.009002460166811943,
+      "patch_max_abs_delta": 0.2735441327095032
+    },
+    {
+      "image": "images/hole/carpet_000103_78137b128a1a.png",
+      "image_sha256": "fa3881285181044420af04b3f751d40b4f842e07c116f81327b8472a7916301b",
+      "label": 1,
+      "float_topk": 0.6089603304862976,
+      "quant_topk": 0.6884585618972778,
+      "patch_mean_abs_delta": 0.00895258504897356,
+      "patch_max_abs_delta": 0.2771872282028198
+    },
+    {
+      "image": "images/hole/carpet_000104_25f0d57add63.png",
+      "image_sha256": "7fb052a3f6433de79d2dbb36ecee32293123805b5f62cbee6bf8afa3d9816bfa",
+      "label": 1,
+      "float_topk": 0.47012168169021606,
+      "quant_topk": 0.5906343460083008,
+      "patch_mean_abs_delta": 0.009037324227392673,
+      "patch_max_abs_delta": 0.2610172927379608
+    },
+    {
+      "image": "images/hole/carpet_000105_16f55f4c9271.png",
+      "image_sha256": "0f103a9aa59652668137b2dd71279b9e725a63c6956c304ab64431d17250d163",
+      "label": 1,
+      "float_topk": 0.6356088519096375,
+      "quant_topk": 0.696801483631134,
+      "patch_mean_abs_delta": 0.008879720233380795,
+      "patch_max_abs_delta": 0.26815730333328247
+    },
+    {
+      "image": "images/hole/carpet_000106_3f157cc5c3ee.png",
+      "image_sha256": "7b63c99a01798e28b23d335e079b531687d9489eec2043fbc56e30466359bad1",
+      "label": 1,
+      "float_topk": 0.7035553455352783,
+      "quant_topk": 0.7098713517189026,
+      "patch_mean_abs_delta": 0.008962982334196568,
+      "patch_max_abs_delta": 0.2599128186702728
+    },
+    {
+      "image": "images/hole/carpet_000107_bb34d365de37.png",
+      "image_sha256": "2d20099c8b6974e871947a3877349ab7e6c101c2bd84e2f4fad7968005c44e71",
+      "label": 1,
+      "float_topk": 0.7039909362792969,
+      "quant_topk": 0.720380961894989,
+      "patch_mean_abs_delta": 0.00890925619751215,
+      "patch_max_abs_delta": 0.2678203880786896
+    },
+    {
+      "image": "images/hole/carpet_000108_b10423e82bb2.png",
+      "image_sha256": "ddc59fcec1d36d37e6f996a3dd6b5fae58373b67f59be23ab4cf3b50ec8a87d2",
+      "label": 1,
+      "float_topk": 0.6368201375007629,
+      "quant_topk": 0.6944198608398438,
+      "patch_mean_abs_delta": 0.00914496835321188,
+      "patch_max_abs_delta": 0.26803502440452576
+    },
+    {
+      "image": "images/hole/carpet_000109_061cf86cdccb.png",
+      "image_sha256": "c8134caaeea39fee6b17b48aa48ef46c5053edfd6bbc2634362e92de7139bf98",
+      "label": 1,
+      "float_topk": 0.6175848841667175,
+      "quant_topk": 0.6832661628723145,
+      "patch_mean_abs_delta": 0.009140762500464916,
+      "patch_max_abs_delta": 0.2706982493400574
+    },
+    {
+      "image": "images/hole/carpet_000110_388695710011.png",
+      "image_sha256": "9b5d4c40b509cf136862f784a5b379aef02530232ff199275a1660c70118fb07",
+      "label": 1,
+      "float_topk": 0.6482823491096497,
+      "quant_topk": 0.7241941094398499,
+      "patch_mean_abs_delta": 0.008899851702153683,
+      "patch_max_abs_delta": 0.25707554817199707
+    },
+    {
+      "image": "images/hole/carpet_000111_9de036267882.png",
+      "image_sha256": "42af45da5281d020d7add3fdb4d4330eeb87c2f3a291deb5930eae820b83892c",
+      "label": 1,
+      "float_topk": 0.7577900290489197,
+      "quant_topk": 0.8010388612747192,
+      "patch_mean_abs_delta": 0.00902102142572403,
+      "patch_max_abs_delta": 0.27374905347824097
+    },
+    {
+      "image": "images/hole/carpet_000112_4f4eb499734b.png",
+      "image_sha256": "60690f59ad27db903edbd6d0081e17b1918b0e190e54fcb85a3f98e6168dd509",
+      "label": 1,
+      "float_topk": 0.7004618644714355,
+      "quant_topk": 0.738193154335022,
+      "patch_mean_abs_delta": 0.00917746126651764,
+      "patch_max_abs_delta": 0.2687452435493469
+    },
+    {
+      "image": "images/hole/carpet_000113_a5f9bcfa6679.png",
+      "image_sha256": "ce2f228b8a54c40038b8b18ac07eb18cfbc698bfff735663955f902fe3076f6c",
+      "label": 1,
+      "float_topk": 0.6701149344444275,
+      "quant_topk": 0.7049104571342468,
+      "patch_mean_abs_delta": 0.009112155996263027,
+      "patch_max_abs_delta": 0.2684190273284912
+    },
+    {
+      "image": "images/hole/carpet_000114_faf5605aae8a.png",
+      "image_sha256": "70b564ddb28c68e34fc93058bd33f5b1489b7f1dc1745fc1896ee3e80633056e",
+      "label": 1,
+      "float_topk": 0.7336069941520691,
+      "quant_topk": 0.7667548060417175,
+      "patch_mean_abs_delta": 0.009088560938835144,
+      "patch_max_abs_delta": 0.26431605219841003
+    },
+    {
+      "image": "images/hole/carpet_000115_d4bf8f526098.png",
+      "image_sha256": "16e20949c6bca4a809c9d6dd095eea9c8a90cd86466bfef7343317602bffd39a",
+      "label": 1,
+      "float_topk": 0.7371507883071899,
+      "quant_topk": 0.7867013216018677,
+      "patch_mean_abs_delta": 0.008945433422923088,
+      "patch_max_abs_delta": 0.267232745885849
+    },
+    {
+      "image": "images/hole/carpet_000116_34792e795f5d.png",
+      "image_sha256": "633c4ab2a7eb2d73915e6ad5db0898b455a9d0c33e7a0b6e37a935576db21fec",
+      "label": 1,
+      "float_topk": 0.6632223725318909,
+      "quant_topk": 0.7185008525848389,
+      "patch_mean_abs_delta": 0.009055879898369312,
+      "patch_max_abs_delta": 0.2641606628894806
+    },
+    {
+      "image": "images/metal_contamination/carpet_000019_8d2c64e6c3b0.png",
+      "image_sha256": "30af419fbeb6582e3e58a8dbaa51cdc8e632dd5ff9b504771fe6036ae625e73f",
+      "label": 1,
+      "float_topk": 0.5706011056900024,
+      "quant_topk": 0.6551066637039185,
+      "patch_mean_abs_delta": 0.008991892449557781,
+      "patch_max_abs_delta": 0.2585291564464569
+    },
+    {
+      "image": "images/metal_contamination/carpet_000020_aece324b57d5.png",
+      "image_sha256": "cb47848fcbc20cc1b1d41c5cfa882051bb253db691f87d3f66b89410b9b66682",
+      "label": 1,
+      "float_topk": 0.6052308678627014,
+      "quant_topk": 0.6259888410568237,
+      "patch_mean_abs_delta": 0.008933155797421932,
+      "patch_max_abs_delta": 0.2568434178829193
+    },
+    {
+      "image": "images/metal_contamination/carpet_000021_487600d75bdd.png",
+      "image_sha256": "45d4c49d81d3f432d71936900eaa532ad3f5e50d3388f95538919be40cebac1d",
+      "label": 1,
+      "float_topk": 0.6221500039100647,
+      "quant_topk": 0.653279185295105,
+      "patch_mean_abs_delta": 0.009041366167366505,
+      "patch_max_abs_delta": 0.26196029782295227
+    },
+    {
+      "image": "images/metal_contamination/carpet_000022_132c79a1d6fd.png",
+      "image_sha256": "676f484d9709837c619e9f33ad7be05773e00e05e46c04a6a0743a1f96c441f6",
+      "label": 1,
+      "float_topk": 0.5547556281089783,
+      "quant_topk": 0.6403080821037292,
+      "patch_mean_abs_delta": 0.00923850480467081,
+      "patch_max_abs_delta": 0.2701188027858734
+    },
+    {
+      "image": "images/metal_contamination/carpet_000023_1b4841a26518.png",
+      "image_sha256": "0ea129a7db6f8eafd2aa756e0f9c04bdb4e45328bd23d09058318858faec893b",
+      "label": 1,
+      "float_topk": 0.47371965646743774,
+      "quant_topk": 0.6162298917770386,
+      "patch_mean_abs_delta": 0.009083844721317291,
+      "patch_max_abs_delta": 0.27251264452934265
+    },
+    {
+      "image": "images/metal_contamination/carpet_000024_df777ceaf8cd.png",
+      "image_sha256": "2568cc26732612a9511adb23b30cfbbe838c41094c9842f99a302714062f7fcd",
+      "label": 1,
+      "float_topk": 0.4607864320278168,
+      "quant_topk": 0.5770477056503296,
+      "patch_mean_abs_delta": 0.00909554585814476,
+      "patch_max_abs_delta": 0.28133636713027954
+    },
+    {
+      "image": "images/metal_contamination/carpet_000025_cd7abc0ec1f1.png",
+      "image_sha256": "779eeb1037580b514fa6fe73712def139c9a9d3b5f68e3299c36f680c766fffb",
+      "label": 1,
+      "float_topk": 0.5205142498016357,
+      "quant_topk": 0.6203063130378723,
+      "patch_mean_abs_delta": 0.009016089141368866,
+      "patch_max_abs_delta": 0.2611277997493744
+    },
+    {
+      "image": "images/metal_contamination/carpet_000026_e6c5091eeefe.png",
+      "image_sha256": "244202180d0c45441dcf3fa8d6fc5801f0430e766dc9fa2f53dd5265438f5d0a",
+      "label": 1,
+      "float_topk": 0.665092945098877,
+      "quant_topk": 0.732641339302063,
+      "patch_mean_abs_delta": 0.009139216504991055,
+      "patch_max_abs_delta": 0.2658432126045227
+    },
+    {
+      "image": "images/metal_contamination/carpet_000027_418796ef7f75.png",
+      "image_sha256": "507049f3d7327d106d1803e6da501572118cc140cad3019b5bf5feb8158bc673",
+      "label": 1,
+      "float_topk": 0.6869279146194458,
+      "quant_topk": 0.6923249363899231,
+      "patch_mean_abs_delta": 0.009113567881286144,
+      "patch_max_abs_delta": 0.27171069383621216
+    },
+    {
+      "image": "images/metal_contamination/carpet_000028_b5bddd4108e3.png",
+      "image_sha256": "37321e4a5a84baf2ef16ae83ab5841acce7f07109e03eb2d5f92525fec7c0319",
+      "label": 1,
+      "float_topk": 0.6742338538169861,
+      "quant_topk": 0.7191638946533203,
+      "patch_mean_abs_delta": 0.009131903760135174,
+      "patch_max_abs_delta": 0.2670024037361145
+    },
+    {
+      "image": "images/metal_contamination/carpet_000029_264cac1035c2.png",
+      "image_sha256": "e14e50d7c8a4efa6cbb9a4f29b2b26ca645a5c3a1e252dc52226b86d7fb2ac35",
+      "label": 1,
+      "float_topk": 0.5924074053764343,
+      "quant_topk": 0.6728180646896362,
+      "patch_mean_abs_delta": 0.009143423289060593,
+      "patch_max_abs_delta": 0.2637012302875519
+    },
+    {
+      "image": "images/metal_contamination/carpet_000030_3ccd8e8b2821.png",
+      "image_sha256": "68b5d51336f3cd6cd94cd708276177e65a7d1204402465f75720397eea9e082f",
+      "label": 1,
+      "float_topk": 0.6416897177696228,
+      "quant_topk": 0.7126511335372925,
+      "patch_mean_abs_delta": 0.009152435697615147,
+      "patch_max_abs_delta": 0.27868714928627014
+    },
+    {
+      "image": "images/metal_contamination/carpet_000031_dcb3730853b1.png",
+      "image_sha256": "d7d26ea223cd833317140690a6b0160a4de1a810135f735013de6e6bf7909e54",
+      "label": 1,
+      "float_topk": 0.55250084400177,
+      "quant_topk": 0.6380814909934998,
+      "patch_mean_abs_delta": 0.009076796472072601,
+      "patch_max_abs_delta": 0.27640312910079956
+    },
+    {
+      "image": "images/metal_contamination/carpet_000032_300e455db7a6.png",
+      "image_sha256": "3896f9beebcc529e86ab4d2bdb5fbfece6099913ad8c5cd2665bb86c461c1855",
+      "label": 1,
+      "float_topk": 0.6041799187660217,
+      "quant_topk": 0.6421908140182495,
+      "patch_mean_abs_delta": 0.00926771480590105,
+      "patch_max_abs_delta": 0.2687467932701111
+    },
+    {
+      "image": "images/metal_contamination/carpet_000033_10a188b40b20.png",
+      "image_sha256": "faa2b23d6d6c448d54f2b2ede11602d10ca6aafe75564a8af03e04cba40f6630",
+      "label": 1,
+      "float_topk": 0.655784547328949,
+      "quant_topk": 0.6611335277557373,
+      "patch_mean_abs_delta": 0.009260117076337337,
+      "patch_max_abs_delta": 0.2588787376880646
+    },
+    {
+      "image": "images/metal_contamination/carpet_000034_a67337ad1b3c.png",
+      "image_sha256": "d2c66b74be05e7db2840f2a97d92f34f7b757ea3f436914d5f032bc0eb703038",
+      "label": 1,
+      "float_topk": 0.6537908911705017,
+      "quant_topk": 0.715782105922699,
+      "patch_mean_abs_delta": 0.009129146113991737,
+      "patch_max_abs_delta": 0.2731534242630005
+    },
+    {
+      "image": "images/metal_contamination/carpet_000035_7a9eb58948ab.png",
+      "image_sha256": "524c2287500e6f4c7bf2d70bcd75572c11c9647cabf53dfe30ccecf950e2bbf6",
+      "label": 1,
+      "float_topk": 0.5650777220726013,
+      "quant_topk": 0.6736361384391785,
+      "patch_mean_abs_delta": 0.009165155701339245,
+      "patch_max_abs_delta": 0.2759442925453186
+    },
+    {
+      "image": "images/thread/carpet_000081_fcac93f86f85.png",
+      "image_sha256": "9a74f53b4b6537f8ab90a853aab8a3a76b5cb4fd6cbefd1c4c1c55ca1d22a90b",
+      "label": 1,
+      "float_topk": 0.6424647569656372,
+      "quant_topk": 0.684559166431427,
+      "patch_mean_abs_delta": 0.009299885481595993,
+      "patch_max_abs_delta": 0.25775039196014404
+    },
+    {
+      "image": "images/thread/carpet_000082_558c29bfa4a4.png",
+      "image_sha256": "2575e96b080726882c99e0e6d8f866ce9f1b07636a9471815596119338fdbfe4",
+      "label": 1,
+      "float_topk": 0.6277981400489807,
+      "quant_topk": 0.6813685297966003,
+      "patch_mean_abs_delta": 0.009186983108520508,
+      "patch_max_abs_delta": 0.27118223905563354
+    },
+    {
+      "image": "images/thread/carpet_000083_64bc7fb045a3.png",
+      "image_sha256": "1862ae1023f19ae6f4db99425005affe6e1f75322ba9e1fc6991547f86f900c2",
+      "label": 1,
+      "float_topk": 0.6887983679771423,
+      "quant_topk": 0.7149558067321777,
+      "patch_mean_abs_delta": 0.00908032339066267,
+      "patch_max_abs_delta": 0.26349687576293945
+    },
+    {
+      "image": "images/thread/carpet_000084_0134d2e0f2b3.png",
+      "image_sha256": "06373960261fe4969cd438cc90b31cb445ee2567fa6c7be6bdf250c0ff1cc0de",
+      "label": 1,
+      "float_topk": 0.5978485941886902,
+      "quant_topk": 0.6534437537193298,
+      "patch_mean_abs_delta": 0.008998128585517406,
+      "patch_max_abs_delta": 0.26596230268478394
+    },
+    {
+      "image": "images/thread/carpet_000085_30953c264ee2.png",
+      "image_sha256": "e1fbca7a6d34eff318b060313ca26ae95b5c4bea41a16d93f5227e4453ac2f0f",
+      "label": 1,
+      "float_topk": 0.429369181394577,
+      "quant_topk": 0.5586521029472351,
+      "patch_mean_abs_delta": 0.009116179309785366,
+      "patch_max_abs_delta": 0.26958680152893066
+    },
+    {
+      "image": "images/thread/carpet_000086_4c2333ee8f7d.png",
+      "image_sha256": "bb535d19e09f122e5d30e4d79cc8b7a4a2d02da4f500e2204f993833ad2482c9",
+      "label": 1,
+      "float_topk": 0.5278070569038391,
+      "quant_topk": 0.6366309523582458,
+      "patch_mean_abs_delta": 0.0092774024233222,
+      "patch_max_abs_delta": 0.2745383381843567
+    },
+    {
+      "image": "images/thread/carpet_000087_64630210ffa3.png",
+      "image_sha256": "b478a975b16b27c7b4374f441d7d65b25713f38a3e6e1a7e2c262e5cc84ab7b9",
+      "label": 1,
+      "float_topk": 0.6755291223526001,
+      "quant_topk": 0.7319785356521606,
+      "patch_mean_abs_delta": 0.009250354021787643,
+      "patch_max_abs_delta": 0.2657785713672638
+    },
+    {
+      "image": "images/thread/carpet_000088_6a99d248e0bb.png",
+      "image_sha256": "8689846b3c4c58f875f6f656948b62cbaff7c4a2132b602f4076dbbaf23efb01",
+      "label": 1,
+      "float_topk": 0.575762927532196,
+      "quant_topk": 0.6269183158874512,
+      "patch_mean_abs_delta": 0.00915153231471777,
+      "patch_max_abs_delta": 0.2633737623691559
+    },
+    {
+      "image": "images/thread/carpet_000089_0aedaa1b05fe.png",
+      "image_sha256": "3a13fcc5a55b9bd51ecd2cd56478404dfcbadc87a2d9a99f285c658ba405c850",
+      "label": 1,
+      "float_topk": 0.7045291066169739,
+      "quant_topk": 0.7164439558982849,
+      "patch_mean_abs_delta": 0.009122761897742748,
+      "patch_max_abs_delta": 0.2707979083061218
+    },
+    {
+      "image": "images/thread/carpet_000090_5a78e989450d.png",
+      "image_sha256": "377b07b91ea0e83bed152483dc88726d0d2086fb3ed2f2f1b835b7796072753e",
+      "label": 1,
+      "float_topk": 0.6509072184562683,
+      "quant_topk": 0.688901424407959,
+      "patch_mean_abs_delta": 0.0091360779479146,
+      "patch_max_abs_delta": 0.28461477160453796
+    },
+    {
+      "image": "images/thread/carpet_000091_1e18047c7d87.png",
+      "image_sha256": "03cb1ff44167ca2edea257fc99af55d4979eec96643e14674b8fc83dbfe3f926",
+      "label": 1,
+      "float_topk": 0.6901036500930786,
+      "quant_topk": 0.7321174144744873,
+      "patch_mean_abs_delta": 0.0090036541223526,
+      "patch_max_abs_delta": 0.27594080567359924
+    },
+    {
+      "image": "images/thread/carpet_000092_46d8b6848b63.png",
+      "image_sha256": "812c60d8916f4f3e2bca8e9c23a797cc1980a7923a911a1fdafc5100aa01e70b",
+      "label": 1,
+      "float_topk": 0.5687057971954346,
+      "quant_topk": 0.6235606670379639,
+      "patch_mean_abs_delta": 0.009187864139676094,
+      "patch_max_abs_delta": 0.2625519037246704
+    },
+    {
+      "image": "images/thread/carpet_000093_7404d90673c1.png",
+      "image_sha256": "6a6a5d77015187feb368425ed14cb18707c337eb6b9c1f98ecdde2f48db0d9e1",
+      "label": 1,
+      "float_topk": 0.735596776008606,
+      "quant_topk": 0.7377911806106567,
+      "patch_mean_abs_delta": 0.00909221451729536,
+      "patch_max_abs_delta": 0.27279093861579895
+    },
+    {
+      "image": "images/thread/carpet_000094_bdeb45c69c2d.png",
+      "image_sha256": "c646e025510fda8345b2a8256d713ad0fc8d6f5556a1ade378d8332c50790de6",
+      "label": 1,
+      "float_topk": 0.7236574292182922,
+      "quant_topk": 0.7316617965698242,
+      "patch_mean_abs_delta": 0.009218036197125912,
+      "patch_max_abs_delta": 0.27180325984954834
+    },
+    {
+      "image": "images/thread/carpet_000095_129645d2ac44.png",
+      "image_sha256": "16b49a196dc3c3513fa9a7d89b6f6a74a9b49ca8d89db4de6ffc60219954d417",
+      "label": 1,
+      "float_topk": 0.7225478291511536,
+      "quant_topk": 0.7673119306564331,
+      "patch_mean_abs_delta": 0.009060399606823921,
+      "patch_max_abs_delta": 0.25602686405181885
+    },
+    {
+      "image": "images/thread/carpet_000096_de8895d3cb40.png",
+      "image_sha256": "7664b507b94b62479a6793313d1bf3df78851a26572aab244d22a85690337fd6",
+      "label": 1,
+      "float_topk": 0.6689613461494446,
+      "quant_topk": 0.7072311043739319,
+      "patch_mean_abs_delta": 0.008976411074399948,
+      "patch_max_abs_delta": 0.25994375348091125
+    },
+    {
+      "image": "images/thread/carpet_000097_3051480ec42d.png",
+      "image_sha256": "f287f7e312997783caa8929beac90d056b8ddb6842506a6554736189f1caaf8f",
+      "label": 1,
+      "float_topk": 0.7267722487449646,
+      "quant_topk": 0.7578242421150208,
+      "patch_mean_abs_delta": 0.009099235758185387,
+      "patch_max_abs_delta": 0.2618868947029114
+    },
+    {
+      "image": "images/thread/carpet_000098_d79df1ec7286.png",
+      "image_sha256": "5a5105c2b9765760901880134ed7f892a4acd07dce20b630b30226e82be1109a",
+      "label": 1,
+      "float_topk": 0.48258814215660095,
+      "quant_topk": 0.5908221006393433,
+      "patch_mean_abs_delta": 0.009244079701602459,
+      "patch_max_abs_delta": 0.2747162878513336
+    },
+    {
+      "image": "images/thread/carpet_000099_89e0a67e1451.png",
+      "image_sha256": "f16182b4e5f131ad6eb94a88de806d20a9b1d1e50c5095da1d322ea223783538",
+      "label": 1,
+      "float_topk": 0.4395703077316284,
+      "quant_topk": 0.5727264285087585,
+      "patch_mean_abs_delta": 0.009089350700378418,
+      "patch_max_abs_delta": 0.2684631943702698
+    }
+  ]
+}

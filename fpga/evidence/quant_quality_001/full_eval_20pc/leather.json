@@ -1,0 +1,1139 @@
+{
+  "category": "leather",
+  "scope": "all materialized test images, selected K=3000 float bank, 20pc-quantized CNN, unchanged frozen threshold",
+  "bank_raw_sha256": "8648a01368bea73fb2b387a0cedf1239ef3377026e235349b407bd278fa57a1b",
+  "threshold": 0.452699,
+  "image_count": 124,
+  "good_count": 32,
+  "defect_count": 92,
+  "float_quality": {
+    "image_auroc": 1.0,
+    "good_pass_rate": 1.0,
+    "false_pass_rate_defect": 0.0
+  },
+  "quant_quality": {
+    "image_auroc": 1.0,
+    "good_pass_rate": 0.0,
+    "false_pass_rate_defect": 0.0
+  },
+  "score_mean_abs_delta": 0.06343842970748101,
+  "decision_disagreements": 32,
+  "rows": [
+    {
+      "image": "images/color/leather_000019_8615774ca18f.png",
+      "image_sha256": "a0c13c4463aaf19c924f4c809de7b320ca49dcc1f2ffd8aba2b62f86a558c691",
+      "label": 1,
+      "float_topk": 0.7593711018562317,
+      "quant_topk": 0.7312262654304504,
+      "patch_mean_abs_delta": 0.010018578730523586,
+      "patch_max_abs_delta": 0.2976531386375427
+    },
+    {
+      "image": "images/color/leather_000020_f02095f7b31a.png",
+      "image_sha256": "14c712daeaac3769b2491c1dd56754abe058390081fe97776fba0a3db8ea3dfd",
+      "label": 1,
+      "float_topk": 0.657579779624939,
+      "quant_topk": 0.6693142652511597,
+      "patch_mean_abs_delta": 0.009601172059774399,
+      "patch_max_abs_delta": 0.3108770549297333
+    },
+    {
+      "image": "images/color/leather_000021_0f45402c3d59.png",
+      "image_sha256": "6fa3ef629f26e2f8f233980ba093db7f9f682870c41dcafcf937416152d8fb27",
+      "label": 1,
+      "float_topk": 0.6220980882644653,
+      "quant_topk": 0.6387103199958801,
+      "patch_mean_abs_delta": 0.009576460346579552,
+      "patch_max_abs_delta": 0.2711803615093231
+    },
+    {
+      "image": "images/color/leather_000022_c88ab220a80f.png",
+      "image_sha256": "21ecb1b9ce78035e9cf80da012b3de6ffc1ca9d2721c7b4414ce05673c746b6a",
+      "label": 1,
+      "float_topk": 0.6598392724990845,
+      "quant_topk": 0.7144904136657715,
+      "patch_mean_abs_delta": 0.00990789383649826,
+      "patch_max_abs_delta": 0.2918195128440857
+    },
+    {
+      "image": "images/color/leather_000023_8a77c649de25.png",
+      "image_sha256": "df9b01a71cafc683fba280d83f8d1bac1003163dfbb3b2695289b2d5aeb90d89",
+      "label": 1,
+      "float_topk": 0.7090824246406555,
+      "quant_topk": 0.7183158993721008,
+      "patch_mean_abs_delta": 0.009799155406653881,
+      "patch_max_abs_delta": 0.30107417702674866
+    },
+    {
+      "image": "images/color/leather_000024_a6dc77245813.png",
+      "image_sha256": "40aaf16826fb9248c602bfb308371903f80d657f5ddff4cda49f2f409676ebff",
+      "label": 1,
+      "float_topk": 0.71375972032547,
+      "quant_topk": 0.7504416108131409,
+      "patch_mean_abs_delta": 0.009823544882237911,
+      "patch_max_abs_delta": 0.2898600697517395
+    },
+    {
+      "image": "images/color/leather_000025_1d635fbe90b6.png",
+      "image_sha256": "07152175cd757d2535ebe0ed408c8826576d67a6146203e8fe1d0bae72d76bd4",
+      "label": 1,
+      "float_topk": 0.7121163010597229,
+      "quant_topk": 0.7402987480163574,
+      "patch_mean_abs_delta": 0.009698832407593727,
+      "patch_max_abs_delta": 0.2904506325721741
+    },
+    {
+      "image": "images/color/leather_000026_ce7f3c11eacb.png",
+      "image_sha256": "2326081cafb70c2783ecd558a9069fc83ff3e36cf1aa53bba5417c4e9c33a122",
+      "label": 1,
+      "float_topk": 0.7188537120819092,
+      "quant_topk": 0.7218849062919617,
+      "patch_mean_abs_delta": 0.010051596909761429,
+      "patch_max_abs_delta": 0.2949713170528412
+    },
+    {
+      "image": "images/color/leather_000027_10c73a022679.png",
+      "image_sha256": "35df781490f10e713e67d4145b874065e964937c4f76604d706a873a685c1ef7",
+      "label": 1,
+      "float_topk": 0.7367380261421204,
+      "quant_topk": 0.717538058757782,
+      "patch_mean_abs_delta": 0.009605628438293934,
+      "patch_max_abs_delta": 0.27733275294303894
+    },
+    {
+      "image": "images/color/leather_000028_3704c6790259.png",
+      "image_sha256": "5074f8bdac8e9c3ecfcc33ce58eec6e048955671e6aef32ea7af7f712687a0c2",
+      "label": 1,
+      "float_topk": 0.6229461431503296,
+      "quant_topk": 0.680243194103241,
+      "patch_mean_abs_delta": 0.009780485183000565,
+      "patch_max_abs_delta": 0.3080700635910034
+    },
+    {
+      "image": "images/color/leather_000029_d4d2b2329040.png",
+      "image_sha256": "7ed2745f766337561b2aa93098a73cf1f2ec877ccb3852319fc59b2a88163c40",
+      "label": 1,
+      "float_topk": 0.6448872089385986,
+      "quant_topk": 0.6437452435493469,
+      "patch_mean_abs_delta": 0.00977542344480753,
+      "patch_max_abs_delta": 0.2902195155620575
+    },
+    {
+      "image": "images/color/leather_000030_2c28b98ca265.png",
+      "image_sha256": "17c87b6ce1f07d007986cb5478306b45d97529b1baebf851f7ebc878084a45f1",
+      "label": 1,
+      "float_topk": 0.7766832113265991,
+      "quant_topk": 0.7618240714073181,
+      "patch_mean_abs_delta": 0.00971192866563797,
+      "patch_max_abs_delta": 0.28595662117004395
+    },
+    {
+      "image": "images/color/leather_000031_3a08ea9e22c6.png",
+      "image_sha256": "4ba3f38067bda3bda984e404e929be91a2d8bbad0c54c4c32384b1b1d882a67b",
+      "label": 1,
+      "float_topk": 0.6154818534851074,
+      "quant_topk": 0.6593897938728333,
+      "patch_mean_abs_delta": 0.009811309166252613,
+      "patch_max_abs_delta": 0.32042044401168823
+    },
+    {
+      "image": "images/color/leather_000032_5a38b23dd36d.png",
+      "image_sha256": "47a784d0c58d5d516434da770c5a26f2895e05218a8cf30c4226f5ffa3101068",
+      "label": 1,
+      "float_topk": 0.742891788482666,
+      "quant_topk": 0.6748790740966797,
+      "patch_mean_abs_delta": 0.00974980928003788,
+      "patch_max_abs_delta": 0.3266827464103699
+    },
+    {
+      "image": "images/color/leather_000033_f7479f9dac19.png",
+      "image_sha256": "7d14fb86ec555ceac51848d6bb89df0aaf396029d6a8a7e18fa8ed1c46068417",
+      "label": 1,
+      "float_topk": 0.6002678871154785,
+      "quant_topk": 0.6760677695274353,
+      "patch_mean_abs_delta": 0.0097736194729805,
+      "patch_max_abs_delta": 0.28419238328933716
+    },
+    {
+      "image": "images/color/leather_000034_e45503e6044c.png",
+      "image_sha256": "f4d2aafcbba5151ce866d44519d27ccfb2f3a46a9335d2187d007529d4200d5c",
+      "label": 1,
+      "float_topk": 0.5999361276626587,
+      "quant_topk": 0.6333321332931519,
+      "patch_mean_abs_delta": 0.009782643988728523,
+      "patch_max_abs_delta": 0.2883128225803375
+    },
+    {
+      "image": "images/color/leather_000035_e3fb9c1b0e78.png",
+      "image_sha256": "080dfa59980d42dba4c99f35d389bb1e88683c3ca39ebd2116a23af29eee7404",
+      "label": 1,
+      "float_topk": 0.6215260028839111,
+      "quant_topk": 0.6622006297111511,
+      "patch_mean_abs_delta": 0.009947163984179497,
+      "patch_max_abs_delta": 0.3283648192882538
+    },
+    {
+      "image": "images/color/leather_000036_42f2910fda16.png",
+      "image_sha256": "dfadce2836ee63601a72758c0e9e332236bf32e08f88b4816f58420d14e5ffd1",
+      "label": 1,
+      "float_topk": 0.6453117728233337,
+      "quant_topk": 0.66402667760849,
+      "patch_mean_abs_delta": 0.009758656844496727,
+      "patch_max_abs_delta": 0.29617494344711304
+    },
+    {
+      "image": "images/color/leather_000037_6a6f6cbf559d.png",
+      "image_sha256": "e84b849431ee93453ebe48c7e14ce6fad45f0dc5e08d15f21efca967da1ec1c5",
+      "label": 1,
+      "float_topk": 0.6527907848358154,
+      "quant_topk": 0.6969858407974243,
+      "patch_mean_abs_delta": 0.009965711273252964,
+      "patch_max_abs_delta": 0.2867410182952881
+    },
+    {
+      "image": "images/cut/leather_000088_eadf651f3844.png",
+      "image_sha256": "0dac705bdeadb972abeabcb619bd430c16674859556a0e3788cfb6bcfe3fdffa",
+      "label": 1,
+      "float_topk": 0.576034665107727,
+      "quant_topk": 0.6290181875228882,
+      "patch_mean_abs_delta": 0.010258860886096954,
+      "patch_max_abs_delta": 0.30027738213539124
+    },
+    {
+      "image": "images/cut/leather_000089_d4da816aebdb.png",
+      "image_sha256": "32bc637377cbafc251609de2e611ba3ede408b28e348bbf3ce02cef9ad85e6cd",
+      "label": 1,
+      "float_topk": 0.711487889289856,
+      "quant_topk": 0.7526684999465942,
+      "patch_mean_abs_delta": 0.010302677750587463,
+      "patch_max_abs_delta": 0.32761290669441223
+    },
+    {
+      "image": "images/cut/leather_000090_e401df76fb85.png",
+      "image_sha256": "d249a38b4728dbb33309721ae2374def146d7e935bd7605d97232971868f9ddb",
+      "label": 1,
+      "float_topk": 0.656054675579071,
+      "quant_topk": 0.6821587085723877,
+      "patch_mean_abs_delta": 0.010629775933921337,
+      "patch_max_abs_delta": 0.30801960825920105
+    },
+    {
+      "image": "images/cut/leather_000091_33dbfb946345.png",
+      "image_sha256": "cd369c925396b4ac26669ec9630affa89d342d93ff8a95951ebd3bd333745c37",
+      "label": 1,
+      "float_topk": 0.7840046286582947,
+      "quant_topk": 0.7853752970695496,
+      "patch_mean_abs_delta": 0.010193787515163422,
+      "patch_max_abs_delta": 0.2998807430267334
+    },
+    {
+      "image": "images/cut/leather_000092_c9a03a17de3c.png",
+      "image_sha256": "d31f8f71072d7a9a07a9214c5b80baa3e6fcb3751f5bf663a8fabf91f2ee1dc6",
+      "label": 1,
+      "float_topk": 0.5894178748130798,
+      "quant_topk": 0.6528697609901428,
+      "patch_mean_abs_delta": 0.010463280603289604,
+      "patch_max_abs_delta": 0.3092447519302368
+    },
+    {
+      "image": "images/cut/leather_000093_07030f26c1f9.png",
+      "image_sha256": "2bc859a0f6dc14e5873421472a502e9326970f980bb82805927e39fc608cdf68",
+      "label": 1,
+      "float_topk": 0.6931604146957397,
+      "quant_topk": 0.7052956223487854,
+      "patch_mean_abs_delta": 0.01044001430273056,
+      "patch_max_abs_delta": 0.30206140875816345
+    },
+    {
+      "image": "images/cut/leather_000094_41bb8ab8d708.png",
+      "image_sha256": "e2e82f47a5b059c93b228592555ef0d1f62b226565ef0ecff116f39339ff3c18",
+      "label": 1,
+      "float_topk": 0.6494612097740173,
+      "quant_topk": 0.7046471238136292,
+      "patch_mean_abs_delta": 0.010353135876357555,
+      "patch_max_abs_delta": 0.3002166748046875
+    },
+    {
+      "image": "images/cut/leather_000095_ec1ccbeedbe7.png",
+      "image_sha256": "47e77c3e4192d43d84453aa31e05c105b61022ea3f4cc1c51f2e44684c8d7067",
+      "label": 1,
+      "float_topk": 0.5723403096199036,
+      "quant_topk": 0.6695539355278015,
+      "patch_mean_abs_delta": 0.01038331724703312,
+      "patch_max_abs_delta": 0.3070421814918518
+    },
+    {
+      "image": "images/cut/leather_000096_5ac681315397.png",
+      "image_sha256": "36c166473bf502ca5c57feba75e121cd8dfa4a9edd8a4ff92445d601d974a5a1",
+      "label": 1,
+      "float_topk": 0.6126387715339661,
+      "quant_topk": 0.6713236570358276,
+      "patch_mean_abs_delta": 0.010815615765750408,
+      "patch_max_abs_delta": 0.31206685304641724
+    },
+    {
+      "image": "images/cut/leather_000097_033fdb7a3e45.png",
+      "image_sha256": "0d78d76be0208a1d092378085c731eaba5038b2c6b9e6f0efe1ea63a443c786c",
+      "label": 1,
+      "float_topk": 0.6856946349143982,
+      "quant_topk": 0.7260168194770813,
+      "patch_mean_abs_delta": 0.010226194746792316,
+      "patch_max_abs_delta": 0.31116312742233276
+    },
+    {
+      "image": "images/cut/leather_000098_a72d165b327a.png",
+      "image_sha256": "443990837ef7b7afebbbea785433303f2a1f3ff2ed61af13ead6ad727fe35094",
+      "label": 1,
+      "float_topk": 0.6248995661735535,
+      "quant_topk": 0.6796245574951172,
+      "patch_mean_abs_delta": 0.010594303719699383,
+      "patch_max_abs_delta": 0.3103497326374054
+    },
+    {
+      "image": "images/cut/leather_000099_71ca8a210a0e.png",
+      "image_sha256": "4da332bf5dac81fd7898b660cfde62e23197c3d76be1cccdb0fbfa8cdc08e22e",
+      "label": 1,
+      "float_topk": 0.6090204119682312,
+      "quant_topk": 0.6484617590904236,
+      "patch_mean_abs_delta": 0.010802233591675758,
+      "patch_max_abs_delta": 0.3209099769592285
+    },
+    {
+      "image": "images/cut/leather_000100_b9127ff70c29.png",
+      "image_sha256": "4cbac455155f6f99b719a892b445f21c6f288512e03852017ae436af0f3eeb3e",
+      "label": 1,
+      "float_topk": 0.8069683313369751,
+      "quant_topk": 0.7980738878250122,
+      "patch_mean_abs_delta": 0.010408307425677776,
+      "patch_max_abs_delta": 0.3028538227081299
+    },
+    {
+      "image": "images/cut/leather_000101_8e208c2ea68c.png",
+      "image_sha256": "34be19de0782d63e446fd1130078acfa6c21c2108b2b225b83df429fcfc64557",
+      "label": 1,
+      "float_topk": 0.6590062379837036,
+      "quant_topk": 0.7150787115097046,
+      "patch_mean_abs_delta": 0.010173464193940163,
+      "patch_max_abs_delta": 0.2935498356819153
+    },
+    {
+      "image": "images/cut/leather_000102_a95e594fa358.png",
+      "image_sha256": "0addd3197126632b83ec0c1169e6e478567650a6c185ac7e8a38d681b559aa80",
+      "label": 1,
+      "float_topk": 0.6434075832366943,
+      "quant_topk": 0.6746886372566223,
+      "patch_mean_abs_delta": 0.010449652560055256,
+      "patch_max_abs_delta": 0.30016088485717773
+    },
+    {
+      "image": "images/cut/leather_000103_13cefe9a1700.png",
+      "image_sha256": "5e4ed3baa0b845328d8ed804df7de2e245f8b45db20ecfdc0cbb1a06817afc89",
+      "label": 1,
+      "float_topk": 0.6773245930671692,
+      "quant_topk": 0.7226566672325134,
+      "patch_mean_abs_delta": 0.010167254135012627,
+      "patch_max_abs_delta": 0.3029371201992035
+    },
+    {
+      "image": "images/cut/leather_000104_d299d7815000.png",
+      "image_sha256": "e85292be75748d0d90c51e0b6de0243f0d458d1db738becda0d879196c1517aa",
+      "label": 1,
+      "float_topk": 0.6527058482170105,
+      "quant_topk": 0.712132453918457,
+      "patch_mean_abs_delta": 0.010409875772893429,
+      "patch_max_abs_delta": 0.30624645948410034
+    },
+    {
+      "image": "images/cut/leather_000105_71d5b68524c1.png",
+      "image_sha256": "64138a92c1b91b88f62f2f2eb912d0f86c2b928c9886655469cb02a8a4de7c55",
+      "label": 1,
+      "float_topk": 0.5966747999191284,
+      "quant_topk": 0.6212401986122131,
+      "patch_mean_abs_delta": 0.01071521732956171,
+      "patch_max_abs_delta": 0.3150075078010559
+    },
+    {
+      "image": "images/cut/leather_000106_9aca78a52e74.png",
+      "image_sha256": "d658f3dff2676724ff2f05b2423a9ee414594fff125004d63b3c0f9ce166fee1",
+      "label": 1,
+      "float_topk": 0.7330775856971741,
+      "quant_topk": 0.735884428024292,
+      "patch_mean_abs_delta": 0.00989660806953907,
+      "patch_max_abs_delta": 0.296245813369751
+    },
+    {
+      "image": "images/fold/leather_000107_29c62363d97f.png",
+      "image_sha256": "51cf15ef220e15eb50be0ac0140a5b919cba7d955f8b50e16195b327b4fc4ee4",
+      "label": 1,
+      "float_topk": 0.6983025670051575,
+      "quant_topk": 0.7063928842544556,
+      "patch_mean_abs_delta": 0.0097763417288661,
+      "patch_max_abs_delta": 0.3114567995071411
+    },
+    {
+      "image": "images/fold/leather_000108_60c38d24ceee.png",
+      "image_sha256": "4cc8bed69991e191d8a247ea1cb60b76a45b99f47152011f1460f6ff98091312",
+      "label": 1,
+      "float_topk": 0.6501058340072632,
+      "quant_topk": 0.6936862468719482,
+      "patch_mean_abs_delta": 0.010117518715560436,
+      "patch_max_abs_delta": 0.29682600498199463
+    },
+    {
+      "image": "images/fold/leather_000109_2741a065ea8a.png",
+      "image_sha256": "9aaa89068d80c730fd1d614226508c56636701a56e1716a795431cf488c210b0",
+      "label": 1,
+      "float_topk": 0.7406159043312073,
+      "quant_topk": 0.7475894093513489,
+      "patch_mean_abs_delta": 0.00984135176986456,
+      "patch_max_abs_delta": 0.2784528434276581
+    },
+    {
+      "image": "images/fold/leather_000110_cbb578d67803.png",
+      "image_sha256": "c424ba26ade28603d248afcf962dfb44a02751a0fe1527c2aaca617d5da7ec18",
+      "label": 1,
+      "float_topk": 0.6947615742683411,
+      "quant_topk": 0.737680971622467,
+      "patch_mean_abs_delta": 0.009975239634513855,
+      "patch_max_abs_delta": 0.33963438868522644
+    },
+    {
+      "image": "images/fold/leather_000111_75b4ce284d1b.png",
+      "image_sha256": "725f6742ed35f99508e4683ada126b5a0619aec868150c79832585cb519ae6ba",
+      "label": 1,
+      "float_topk": 0.7140270471572876,
+      "quant_topk": 0.7325575351715088,
+      "patch_mean_abs_delta": 0.009668391197919846,
+      "patch_max_abs_delta": 0.28308266401290894
+    },
+    {
+      "image": "images/fold/leather_000112_b90768106d9b.png",
+      "image_sha256": "329b6a19174f90d2544202d5fc77c97809f8856b90d63fbe1c0828df4b62395e",
+      "label": 1,
+      "float_topk": 0.754235565662384,
+      "quant_topk": 0.761219322681427,
+      "patch_mean_abs_delta": 0.010024446994066238,
+      "patch_max_abs_delta": 0.2981627583503723
+    },
+    {
+      "image": "images/fold/leather_000113_04e02c0b4868.png",
+      "image_sha256": "ade949ef8376ecb9eacb9761ad20e2396a4f9781329af0056b321b0736e2ce2e",
+      "label": 1,
+      "float_topk": 0.7304282784461975,
+      "quant_topk": 0.7424044013023376,
+      "patch_mean_abs_delta": 0.009907062165439129,
+      "patch_max_abs_delta": 0.303730309009552
+    },
+    {
+      "image": "images/fold/leather_000114_87967e0ceb71.png",
+      "image_sha256": "88649b4469993582db34e258a10f4fe4ee4cfe53e7276c8391a2f9c52aefd368",
+      "label": 1,
+      "float_topk": 0.6727462410926819,
+      "quant_topk": 0.7141432762145996,
+      "patch_mean_abs_delta": 0.009850956499576569,
+      "patch_max_abs_delta": 0.31582775712013245
+    },
+    {
+      "image": "images/fold/leather_000115_dde9ce67f7e6.png",
+      "image_sha256": "94a692981b8ff958dacbcb30e6d2b5dcf39b7d0b62ff82c4d3025e7be7980287",
+      "label": 1,
+      "float_topk": 0.6817838549613953,
+      "quant_topk": 0.7482854723930359,
+      "patch_mean_abs_delta": 0.009904271923005581,
+      "patch_max_abs_delta": 0.31066006422042847
+    },
+    {
+      "image": "images/fold/leather_000116_743ee0adba4e.png",
+      "image_sha256": "0d224843efe3ccf37373934e642b453d7e8bdf0c04c3bed86c104e479fa097da",
+      "label": 1,
+      "float_topk": 0.7356519103050232,
+      "quant_topk": 0.755005419254303,
+      "patch_mean_abs_delta": 0.00976218655705452,
+      "patch_max_abs_delta": 0.31885966658592224
+    },
+    {
+      "image": "images/fold/leather_000117_07a7ed949428.png",
+      "image_sha256": "b581926584a0add9503702a765e1aa272a4690485b1976e18bf0efc263e4af07",
+      "label": 1,
+      "float_topk": 0.6512759327888489,
+      "quant_topk": 0.700157880783081,
+      "patch_mean_abs_delta": 0.010094462893903255,
+      "patch_max_abs_delta": 0.3033933937549591
+    },
+    {
+      "image": "images/fold/leather_000118_d7c02dfa0d09.png",
+      "image_sha256": "3ee29acefdb9e9dde80e3f7567b4722d99098892d9c712c68f1514e6e5496a4c",
+      "label": 1,
+      "float_topk": 0.6782641410827637,
+      "quant_topk": 0.6914317607879639,
+      "patch_mean_abs_delta": 0.00996351521462202,
+      "patch_max_abs_delta": 0.28836050629615784
+    },
+    {
+      "image": "images/fold/leather_000119_45794e8fa120.png",
+      "image_sha256": "03c7a23aedc87e7a70621671943f7b98f483d060ff326d39c92959bc0781147b",
+      "label": 1,
+      "float_topk": 0.6670613288879395,
+      "quant_topk": 0.7165005803108215,
+      "patch_mean_abs_delta": 0.00969646219164133,
+      "patch_max_abs_delta": 0.28744885325431824
+    },
+    {
+      "image": "images/fold/leather_000120_877dff33c67a.png",
+      "image_sha256": "9f918217c450725287fdc3f47da9e3dc07f784ff9d61639b3f1194f57a539287",
+      "label": 1,
+      "float_topk": 0.7030600309371948,
+      "quant_topk": 0.7158755660057068,
+      "patch_mean_abs_delta": 0.009917370975017548,
+      "patch_max_abs_delta": 0.3046850860118866
+    },
+    {
+      "image": "images/fold/leather_000121_b9282cc484c7.png",
+      "image_sha256": "d3d29cfb2255efac6db3e50a2756dcfa9a8f222bf28ccaa690b52b563e5623df",
+      "label": 1,
+      "float_topk": 0.6505566835403442,
+      "quant_topk": 0.7155154943466187,
+      "patch_mean_abs_delta": 0.010228883475065231,
+      "patch_max_abs_delta": 0.29846012592315674
+    },
+    {
+      "image": "images/fold/leather_000122_34c015e7cffb.png",
+      "image_sha256": "a8e4d40a6a5a44b6ad61577988a51d2b462795bef644c8c50ba40353b9601b37",
+      "label": 1,
+      "float_topk": 0.6264347434043884,
+      "quant_topk": 0.6848875284194946,
+      "patch_mean_abs_delta": 0.009926345199346542,
+      "patch_max_abs_delta": 0.30331870913505554
+    },
+    {
+      "image": "images/fold/leather_000123_a2c72d018ef4.png",
+      "image_sha256": "6c34a7647134d01b52bc7d9458bfdcc92ce9253dba4fcd72af914c0520b466c8",
+      "label": 1,
+      "float_topk": 0.6458779573440552,
+      "quant_topk": 0.7319437265396118,
+      "patch_mean_abs_delta": 0.009994791820645332,
+      "patch_max_abs_delta": 0.29617738723754883
+    },
+    {
+      "image": "images/glue/leather_000000_5a0acfeaa205.png",
+      "image_sha256": "4dd1e6d73c8dc0b3befd1dcda7f33bff12168565109180dd1be5c94ac5e85fcc",
+      "label": 1,
+      "float_topk": 0.7844748497009277,
+      "quant_topk": 0.8157289624214172,
+      "patch_mean_abs_delta": 0.010405438020825386,
+      "patch_max_abs_delta": 0.31268155574798584
+    },
+    {
+      "image": "images/glue/leather_000001_3594cd6ca5d9.png",
+      "image_sha256": "8ba7ab616efb6d37c3c406b2b0e7b5bd955a39cbc74f638a4e4ff229013980a3",
+      "label": 1,
+      "float_topk": 0.6190767884254456,
+      "quant_topk": 0.7146669626235962,
+      "patch_mean_abs_delta": 0.00969433132559061,
+      "patch_max_abs_delta": 0.2698565423488617
+    },
+    {
+      "image": "images/glue/leather_000002_e0a90301c8fe.png",
+      "image_sha256": "4abd92eb161e28c1a3c2fa26fad508f91c643524a66f5c84b95adbd7a6afe96c",
+      "label": 1,
+      "float_topk": 0.7725246548652649,
+      "quant_topk": 0.7925671339035034,
+      "patch_mean_abs_delta": 0.009333292953670025,
+      "patch_max_abs_delta": 0.2771608531475067
+    },
+    {
+      "image": "images/glue/leather_000003_db18b51c5629.png",
+      "image_sha256": "ed1c3a54b059dd781eae57758422416af693d2c8ef27b2eb44b331a1a61927bd",
+      "label": 1,
+      "float_topk": 0.7908735871315002,
+      "quant_topk": 0.7850275039672852,
+      "patch_mean_abs_delta": 0.010395573452115059,
+      "patch_max_abs_delta": 0.3020390272140503
+    },
+    {
+      "image": "images/glue/leather_000004_d08c4bc53501.png",
+      "image_sha256": "03155145edb33c67b501a5ffc474b8e3deb06b8e3594b4f0336a83c951f77d23",
+      "label": 1,
+      "float_topk": 0.854163646697998,
+      "quant_topk": 0.8622129559516907,
+      "patch_mean_abs_delta": 0.00989595428109169,
+      "patch_max_abs_delta": 0.29698094725608826
+    },
+    {
+      "image": "images/glue/leather_000005_9f29129c8623.png",
+      "image_sha256": "7bf6378e94083046bd37d09ba749d9212d3844351cceb98be7a3a3d737c57007",
+      "label": 1,
+      "float_topk": 0.778197169303894,
+      "quant_topk": 0.7547400593757629,
+      "patch_mean_abs_delta": 0.0103116724640131,
+      "patch_max_abs_delta": 0.30687716603279114
+    },
+    {
+      "image": "images/glue/leather_000006_c99b4ece8374.png",
+      "image_sha256": "d2e7dfadb127fcb785e39adf783cb0f0d0320badbe71d816a20e5411a18271d9",
+      "label": 1,
+      "float_topk": 0.8367643356323242,
+      "quant_topk": 0.8526888489723206,
+      "patch_mean_abs_delta": 0.010398867540061474,
+      "patch_max_abs_delta": 0.3172452747821808
+    },
+    {
+      "image": "images/glue/leather_000007_96a75ea5da29.png",
+      "image_sha256": "6a7e3c153f585754d0d59a07cc7d74dbe8a25cfae4ff253ed4fd17fae5e9c965",
+      "label": 1,
+      "float_topk": 0.8146470785140991,
+      "quant_topk": 0.820849597454071,
+      "patch_mean_abs_delta": 0.010159521363675594,
+      "patch_max_abs_delta": 0.3016899526119232
+    },
+    {
+      "image": "images/glue/leather_000008_bc87198c0cc2.png",
+      "image_sha256": "022debc9c7dcaa1409f1198fc557066626fc413982812e2c662e4d1d18a28042",
+      "label": 1,
+      "float_topk": 0.5966854691505432,
+      "quant_topk": 0.6975873708724976,
+      "patch_mean_abs_delta": 0.010548167861998081,
+      "patch_max_abs_delta": 0.3091551661491394
+    },
+    {
+      "image": "images/glue/leather_000009_29c02678b661.png",
+      "image_sha256": "18b79c4a5a4fe8529905dee2adc0b5f8e270326e737468d58c78d4386f106e59",
+      "label": 1,
+      "float_topk": 0.5706242918968201,
+      "quant_topk": 0.6276251673698425,
+      "patch_mean_abs_delta": 0.01033362839370966,
+      "patch_max_abs_delta": 0.28766298294067383
+    },
+    {
+      "image": "images/glue/leather_000010_f73fc45006c2.png",
+      "image_sha256": "7379039358468dec3d01792bc5de827f343f568916968a00ad8b62efc11a0970",
+      "label": 1,
+      "float_topk": 0.8293068408966064,
+      "quant_topk": 0.8567404747009277,
+      "patch_mean_abs_delta": 0.01046246662735939,
+      "patch_max_abs_delta": 0.30450621247291565
+    },
+    {
+      "image": "images/glue/leather_000011_c93666194ef2.png",
+      "image_sha256": "dc1543208a5b1dc49ee745323bab9afa2390a141765125752320cb6326aa2412",
+      "label": 1,
+      "float_topk": 0.6895487308502197,
+      "quant_topk": 0.7062250971794128,
+      "patch_mean_abs_delta": 0.01055984478443861,
+      "patch_max_abs_delta": 0.3113894462585449
+    },
+    {
+      "image": "images/glue/leather_000012_229ac179da4a.png",
+      "image_sha256": "8bd295b7776a201e7d6fb50ab539c6b4b751089513524493e2e1736d3fc95770",
+      "label": 1,
+      "float_topk": 0.7531816363334656,
+      "quant_topk": 0.7970805168151855,
+      "patch_mean_abs_delta": 0.010537417605519295,
+      "patch_max_abs_delta": 0.31128591299057007
+    },
+    {
+      "image": "images/glue/leather_000013_1cf875586270.png",
+      "image_sha256": "7609083d8fe85ad8ff24810614dbb35683cb06ffbdc734271d78893a313672f2",
+      "label": 1,
+      "float_topk": 0.8244732618331909,
+      "quant_topk": 0.8371598124504089,
+      "patch_mean_abs_delta": 0.0097054373472929,
+      "patch_max_abs_delta": 0.2809363007545471
+    },
+    {
+      "image": "images/glue/leather_000014_03adab412b8a.png",
+      "image_sha256": "4ab08f7542be15ae4690b0907882890bb76584083d46add9eae6a0d741e050e6",
+      "label": 1,
+      "float_topk": 0.727592945098877,
+      "quant_topk": 0.7561381459236145,
+      "patch_mean_abs_delta": 0.010666063986718655,
+      "patch_max_abs_delta": 0.31788313388824463
+    },
+    {
+      "image": "images/glue/leather_000015_e48905d7d28e.png",
+      "image_sha256": "efcbcea8efc891ad9b2e171133eb9b926acd79282bc55791d143dd2753895dd8",
+      "label": 1,
+      "float_topk": 0.8140872716903687,
+      "quant_topk": 0.7932798266410828,
+      "patch_mean_abs_delta": 0.010485250502824783,
+      "patch_max_abs_delta": 0.3032808303833008
+    },
+    {
+      "image": "images/glue/leather_000016_170dddf1b8d3.png",
+      "image_sha256": "3033a1515f3b1361a3415c5bda343dd283de458331a449f2c44eb94685b3e9fc",
+      "label": 1,
+      "float_topk": 0.7619789242744446,
+      "quant_topk": 0.7979856729507446,
+      "patch_mean_abs_delta": 0.010154224000871181,
+      "patch_max_abs_delta": 0.30178993940353394
+    },
+    {
+      "image": "images/glue/leather_000017_102a0795dcb7.png",
+      "image_sha256": "88a5c2bd740d7ea300f14310ac38bbf41bff0fe5562a549231cc1d44fa2e0994",
+      "label": 1,
+      "float_topk": 0.6262255311012268,
+      "quant_topk": 0.6604006290435791,
+      "patch_mean_abs_delta": 0.010288642719388008,
+      "patch_max_abs_delta": 0.3045499324798584
+    },
+    {
+      "image": "images/glue/leather_000018_7011bd39b30e.png",
+      "image_sha256": "fff9dd038a1b56e02d3281b1a7c1cdd81e8886e821f7005006693493628de422",
+      "label": 1,
+      "float_topk": 0.82328200340271,
+      "quant_topk": 0.8380479216575623,
+      "patch_mean_abs_delta": 0.009410056285560131,
+      "patch_max_abs_delta": 0.27246609330177307
+    },
+    {
+      "image": "images/good/leather_000056_dbd1c6df09c9.png",
+      "image_sha256": "59fd71e0d3f4c4ad18bf82a6899ffddcaab58854b7f46531c5ede600137f2d38",
+      "label": 0,
+      "float_topk": 0.41311466693878174,
+      "quant_topk": 0.568827748298645,
+      "patch_mean_abs_delta": 0.009790700860321522,
+      "patch_max_abs_delta": 0.2911129295825958
+    },
+    {
+      "image": "images/good/leather_000057_a9a7a8eaf0be.png",
+      "image_sha256": "4476166e2f29d26bb90cea606c829f39cf615d7a7b804e702c1ee8ab8bd1143a",
+      "label": 0,
+      "float_topk": 0.4394698143005371,
+      "quant_topk": 0.6052147150039673,
+      "patch_mean_abs_delta": 0.010137712582945824,
+      "patch_max_abs_delta": 0.3011048436164856
+    },
+    {
+      "image": "images/good/leather_000058_f09035b338d3.png",
+      "image_sha256": "890d2c3f9f1741ace6bd4222d757c6fa8ca66e8e8687a63ab2ea20cc9a6d2d91",
+      "label": 0,
+      "float_topk": 0.4141625463962555,
+      "quant_topk": 0.5621156096458435,
+      "patch_mean_abs_delta": 0.009730895981192589,
+      "patch_max_abs_delta": 0.2751479744911194
+    },
+    {
+      "image": "images/good/leather_000059_e025bbbe09c3.png",
+      "image_sha256": "8b832d7bfe0d98315a3c28190836c5803ac8ac6f620b1185668c2f3e98e3a8fc",
+      "label": 0,
+      "float_topk": 0.43595147132873535,
+      "quant_topk": 0.5652230381965637,
+      "patch_mean_abs_delta": 0.009768717922270298,
+      "patch_max_abs_delta": 0.28816941380500793
+    },
+    {
+      "image": "images/good/leather_000060_3b52f0fd2046.png",
+      "image_sha256": "7dc020790695e141e4bad51d5aaf3489930a021b7ad323c5deb6ff579160497c",
+      "label": 0,
+      "float_topk": 0.4362281262874603,
+      "quant_topk": 0.5499709844589233,
+      "patch_mean_abs_delta": 0.009552285075187683,
+      "patch_max_abs_delta": 0.27843597531318665
+    },
+    {
+      "image": "images/good/leather_000061_47d4c7b704ee.png",
+      "image_sha256": "536b98e37c543207b76c0801ee3794def96e582e110e45950c74c1db6ab247c4",
+      "label": 0,
+      "float_topk": 0.42764559388160706,
+      "quant_topk": 0.5716797709465027,
+      "patch_mean_abs_delta": 0.00992951076477766,
+      "patch_max_abs_delta": 0.2795597016811371
+    },
+    {
+      "image": "images/good/leather_000062_2a193eecca4d.png",
+      "image_sha256": "a51cf06a2149dd5c4c6a4e14470f6fa1860baa4429b2747fce8356a945490b51",
+      "label": 0,
+      "float_topk": 0.4246966242790222,
+      "quant_topk": 0.5584039688110352,
+      "patch_mean_abs_delta": 0.009714977815747261,
+      "patch_max_abs_delta": 0.2775875926017761
+    },
+    {
+      "image": "images/good/leather_000063_695272506953.png",
+      "image_sha256": "844ae7de053600bfb5944ad1da49dec2d0a245817cb6ff6b0d1aa3c4a4435d72",
+      "label": 0,
+      "float_topk": 0.41891029477119446,
+      "quant_topk": 0.563494086265564,
+      "patch_mean_abs_delta": 0.009758282452821732,
+      "patch_max_abs_delta": 0.27835580706596375
+    },
+    {
+      "image": "images/good/leather_000064_d696b27db991.png",
+      "image_sha256": "3e3b88dda5d97dcfde7da1d7c179aa64e07aae0331026c4d487146a65bf122a3",
+      "label": 0,
+      "float_topk": 0.4096836745738983,
+      "quant_topk": 0.5751284956932068,
+      "patch_mean_abs_delta": 0.010116186924278736,
+      "patch_max_abs_delta": 0.3032301366329193
+    },
+    {
+      "image": "images/good/leather_000065_7735bf8522bb.png",
+      "image_sha256": "96a214a1e60a5b96ac872ebd98ceab7c9dda12e3d812052f802f247472d42551",
+      "label": 0,
+      "float_topk": 0.4295966327190399,
+      "quant_topk": 0.5671431422233582,
+      "patch_mean_abs_delta": 0.009431273676455021,
+      "patch_max_abs_delta": 0.28713110089302063
+    },
+    {
+      "image": "images/good/leather_000066_6a29ec21a25d.png",
+      "image_sha256": "f807e8eebe1afdb188b69410553086f49dfbe01a366510fcbb94007eb949d4e4",
+      "label": 0,
+      "float_topk": 0.4112468957901001,
+      "quant_topk": 0.5583958029747009,
+      "patch_mean_abs_delta": 0.00963587686419487,
+      "patch_max_abs_delta": 0.28131940960884094
+    },
+    {
+      "image": "images/good/leather_000067_c82bb38c82fc.png",
+      "image_sha256": "b57b6a270745102b39e2b599e6939d8f9fc81f6d6ea350f938a69cdc9273241c",
+      "label": 0,
+      "float_topk": 0.4134708642959595,
+      "quant_topk": 0.5634956359863281,
+      "patch_mean_abs_delta": 0.009727733209729195,
+      "patch_max_abs_delta": 0.2845282256603241
+    },
+    {
+      "image": "images/good/leather_000068_9e8b98f26803.png",
+      "image_sha256": "112e97303b7b2ad4b36788ecbfdc8b4566f31b8cb25dbd830f3f45388d7591ac",
+      "label": 0,
+      "float_topk": 0.4215458333492279,
+      "quant_topk": 0.5602522492408752,
+      "patch_mean_abs_delta": 0.00988413579761982,
+      "patch_max_abs_delta": 0.29605603218078613
+    },
+    {
+      "image": "images/good/leather_000069_54ebe70d495c.png",
+      "image_sha256": "232b68c812b027090c281f06f109a9983ef9e261b2b9da0a9f433b5c69205e89",
+      "label": 0,
+      "float_topk": 0.44926121830940247,
+      "quant_topk": 0.5897398591041565,
+      "patch_mean_abs_delta": 0.009669598191976547,
+      "patch_max_abs_delta": 0.2880443036556244
+    },
+    {
+      "image": "images/good/leather_000070_550450f0add9.png",
+      "image_sha256": "8b88ac2f839deadb7a87fa5d31935736bc508f4e9265785aaf00ef8464e4f89d",
+      "label": 0,
+      "float_topk": 0.43178752064704895,
+      "quant_topk": 0.5767678618431091,
+      "patch_mean_abs_delta": 0.00977891031652689,
+      "patch_max_abs_delta": 0.28610655665397644
+    },
+    {
+      "image": "images/good/leather_000071_1efc5db21f49.png",
+      "image_sha256": "c42804c63582ef462b8346334695aea8870a0ffef268a1343f8fabf9df7e542b",
+      "label": 0,
+      "float_topk": 0.42612338066101074,
+      "quant_topk": 0.5573655962944031,
+      "patch_mean_abs_delta": 0.009725536219775677,
+      "patch_max_abs_delta": 0.28642669320106506
+    },
+    {
+      "image": "images/good/leather_000072_2a5f2602771f.png",
+      "image_sha256": "1007798693e0b44f4cebd0da7210d0c099aadee18a328e534d3b01de0e51675f",
+      "label": 0,
+      "float_topk": 0.42712971568107605,
+      "quant_topk": 0.5598655939102173,
+      "patch_mean_abs_delta": 0.00953820813447237,
+      "patch_max_abs_delta": 0.2834460735321045
+    },
+    {
+      "image": "images/good/leather_000073_764880e2aab7.png",
+      "image_sha256": "e1dd50f623bbd894639270840e7577b2c2c32a1c0b9024c4d1557d2c06b4c2a0",
+      "label": 0,
+      "float_topk": 0.42525288462638855,
+      "quant_topk": 0.5594927668571472,
+      "patch_mean_abs_delta": 0.009793608449399471,
+      "patch_max_abs_delta": 0.2876354157924652
+    },
+    {
+      "image": "images/good/leather_000074_03703ea026a9.png",
+      "image_sha256": "479d8ac66065ed1241cef73ac0b36cf9fda18503e73815419187f6a5f9b741e5",
+      "label": 0,
+      "float_topk": 0.42290329933166504,
+      "quant_topk": 0.5631589293479919,
+      "patch_mean_abs_delta": 0.009953934699296951,
+      "patch_max_abs_delta": 0.2811833918094635
+    },
+    {
+      "image": "images/good/leather_000075_98e84ac23634.png",
+      "image_sha256": "9e0c720b986f4fb2655019eb86ea167df35c8d616d184992b41df8f6ffd8e3a8",
+      "label": 0,
+      "float_topk": 0.452210396528244,
+      "quant_topk": 0.5626362562179565,
+      "patch_mean_abs_delta": 0.00974828377366066,
+      "patch_max_abs_delta": 0.293721467256546
+    },
+    {
+      "image": "images/good/leather_000076_cc144994c9d2.png",
+      "image_sha256": "57291474426e1eaf9a16544ec5fa6623279e92d9c0c9fc67efac6f47e491c17e",
+      "label": 0,
+      "float_topk": 0.425104558467865,
+      "quant_topk": 0.5725498795509338,
+      "patch_mean_abs_delta": 0.00970297958701849,
+      "patch_max_abs_delta": 0.29608628153800964
+    },
+    {
+      "image": "images/good/leather_000077_73bcadfac79e.png",
+      "image_sha256": "c1b1243658dba6974f20b3d35c93d84c26b913eb4affa38c813a8c69ef7ac640",
+      "label": 0,
+      "float_topk": 0.43042275309562683,
+      "quant_topk": 0.56732177734375,
+      "patch_mean_abs_delta": 0.009554055519402027,
+      "patch_max_abs_delta": 0.2804180979728699
+    },
+    {
+      "image": "images/good/leather_000078_16e8a69e6214.png",
+      "image_sha256": "3a7c761e3880568b4d6a1749d4a2ad9a4dbf11af5548c3cbccc74ec227f6de42",
+      "label": 0,
+      "float_topk": 0.42272862792015076,
+      "quant_topk": 0.577224850654602,
+      "patch_mean_abs_delta": 0.009710852988064289,
+      "patch_max_abs_delta": 0.28314104676246643
+    },
+    {
+      "image": "images/good/leather_000079_9587abbfc6ae.png",
+      "image_sha256": "6c5c03cc65fdab0fd426bc72fc896c6d7e1294231f4e1c90cdcbeaffa1578c98",
+      "label": 0,
+      "float_topk": 0.41429734230041504,
+      "quant_topk": 0.5808084607124329,
+      "patch_mean_abs_delta": 0.010022449307143688,
+      "patch_max_abs_delta": 0.2898411750793457
+    },
+    {
+      "image": "images/good/leather_000080_4b051d2ac739.png",
+      "image_sha256": "dbeb85e055535f35ad56c8987369dbfc93fa99cd0c044c981912b837b8aae441",
+      "label": 0,
+      "float_topk": 0.4385248124599457,
+      "quant_topk": 0.559940755367279,
+      "patch_mean_abs_delta": 0.009512362070381641,
+      "patch_max_abs_delta": 0.27775073051452637
+    },
+    {
+      "image": "images/good/leather_000081_921249219e29.png",
+      "image_sha256": "e40f3eddbe59a4c3c33d6b7b64df20ac8a64f40fd428db4331607c36a4c8c806",
+      "label": 0,
+      "float_topk": 0.4287949204444885,
+      "quant_topk": 0.5520163774490356,
+      "patch_mean_abs_delta": 0.00956141110509634,
+      "patch_max_abs_delta": 0.2749952971935272
+    },
+    {
+      "image": "images/good/leather_000082_287725577a6b.png",
+      "image_sha256": "5dad6c8e8e786d5ad8287684ec34bbf7fab009bba00f1bfe8fa8b01979383436",
+      "label": 0,
+      "float_topk": 0.4059276878833771,
+      "quant_topk": 0.5716680884361267,
+      "patch_mean_abs_delta": 0.009701771661639214,
+      "patch_max_abs_delta": 0.2829599678516388
+    },
+    {
+      "image": "images/good/leather_000083_e095db45df6c.png",
+      "image_sha256": "cf6edb620654cbc9e4689a3e7538642773f7039397e34dfac79e82863d22a74e",
+      "label": 0,
+      "float_topk": 0.41890349984169006,
+      "quant_topk": 0.5732918977737427,
+      "patch_mean_abs_delta": 0.009929976426064968,
+      "patch_max_abs_delta": 0.2999653220176697
+    },
+    {
+      "image": "images/good/leather_000084_f1dd0ca7e34b.png",
+      "image_sha256": "d2659f8c9bb7c4f45af7571517db75fae1dc497eefbff3e889816b083a4d46d1",
+      "label": 0,
+      "float_topk": 0.43344801664352417,
+      "quant_topk": 0.5698158740997314,
+      "patch_mean_abs_delta": 0.009408202022314072,
+      "patch_max_abs_delta": 0.2682715952396393
+    },
+    {
+      "image": "images/good/leather_000085_472237214ff6.png",
+      "image_sha256": "56368a31cac0cfefe2fb2d0c194875f2276af3136701cfa9454c3cb3f7305755",
+      "label": 0,
+      "float_topk": 0.44294658303260803,
+      "quant_topk": 0.5630724430084229,
+      "patch_mean_abs_delta": 0.009468651376664639,
+      "patch_max_abs_delta": 0.2723711431026459
+    },
+    {
+      "image": "images/good/leather_000086_6f1c96032a94.png",
+      "image_sha256": "67af2f7b5b07c9402f99fa1d03660af9b4c7ca12c1dc5475d5205774b8c4b88d",
+      "label": 0,
+      "float_topk": 0.4271022379398346,
+      "quant_topk": 0.5657996535301208,
+      "patch_mean_abs_delta": 0.009513282217085361,
+      "patch_max_abs_delta": 0.2675600051879883
+    },
+    {
+      "image": "images/good/leather_000087_fee2f0aa6555.png",
+      "image_sha256": "997702c279988a5cef608a7364d201a3b1f6ab6bda32bb8d5581e906ff2ada13",
+      "label": 0,
+      "float_topk": 0.42112666368484497,
+      "quant_topk": 0.5693994760513306,
+      "patch_mean_abs_delta": 0.009534912183880806,
+      "patch_max_abs_delta": 0.27970120310783386
+    },
+    {
+      "image": "images/poke/leather_000038_fb599d94ad09.png",
+      "image_sha256": "29970416c3852b775774fbe30acbb33793426ef27f26603a1dcc240176bcfae3",
+      "label": 1,
+      "float_topk": 0.6146186590194702,
+      "quant_topk": 0.6904502511024475,
+      "patch_mean_abs_delta": 0.00970012228935957,
+      "patch_max_abs_delta": 0.2831036448478699
+    },
+    {
+      "image": "images/poke/leather_000039_c67a2cef7ab0.png",
+      "image_sha256": "210ff07d6ad89a9860569069bbfe869463d1e6893dd0d22295f8f76b5c158ad3",
+      "label": 1,
+      "float_topk": 0.6894930005073547,
+      "quant_topk": 0.7178080081939697,
+      "patch_mean_abs_delta": 0.009998448193073273,
+      "patch_max_abs_delta": 0.2944844663143158
+    },
+    {
+      "image": "images/poke/leather_000040_d126b9b31d92.png",
+      "image_sha256": "f9a0619bb2e77c3bd64f8a52a11df115377bb755bb241ddfddb76a1c9bc23c97",
+      "label": 1,
+      "float_topk": 0.7200232148170471,
+      "quant_topk": 0.7362782955169678,
+      "patch_mean_abs_delta": 0.009910103864967823,
+      "patch_max_abs_delta": 0.30034318566322327
+    },
+    {
+      "image": "images/poke/leather_000041_02be3226b3d8.png",
+      "image_sha256": "be15474ee25219687972607be9fdfa907cdf6cf7c28253730a91ef04c7485ae9",
+      "label": 1,
+      "float_topk": 0.6334880590438843,
+      "quant_topk": 0.6958478689193726,
+      "patch_mean_abs_delta": 0.009855984710156918,
+      "patch_max_abs_delta": 0.2900996804237366
+    },
+    {
+      "image": "images/poke/leather_000042_58e02de4166c.png",
+      "image_sha256": "447833296437a7239b3279ad8e79c10f997b142bd22b816ed08b2668d34098e8",
+      "label": 1,
+      "float_topk": 0.6829200387001038,
+      "quant_topk": 0.7199991345405579,
+      "patch_mean_abs_delta": 0.009866778738796711,
+      "patch_max_abs_delta": 0.2971732020378113
+    },
+    {
+      "image": "images/poke/leather_000043_f75b6c8d5958.png",
+      "image_sha256": "d1bc06172b0500c1c505eff67ccb4db5baea5f47af7526d1278d06351f9bf3bb",
+      "label": 1,
+      "float_topk": 0.6214478611946106,
+      "quant_topk": 0.6733506321907043,
+      "patch_mean_abs_delta": 0.009716183878481388,
+      "patch_max_abs_delta": 0.2913466691970825
+    },
+    {
+      "image": "images/poke/leather_000044_98204ee8a3f3.png",
+      "image_sha256": "8cfff008667be4e4e8fbd3b2967af08575a791019c00070882032116990dacb1",
+      "label": 1,
+      "float_topk": 0.6979496479034424,
+      "quant_topk": 0.7140430808067322,
+      "patch_mean_abs_delta": 0.00976620428264141,
+      "patch_max_abs_delta": 0.27592647075653076
+    },
+    {
+      "image": "images/poke/leather_000045_35e458f5e801.png",
+      "image_sha256": "aee2e53d0a4abab0ed500feaab85e7101724aa1a1e7cd1697d84508dd97d33ca",
+      "label": 1,
+      "float_topk": 0.6699908375740051,
+      "quant_topk": 0.7264624834060669,
+      "patch_mean_abs_delta": 0.009849783964455128,
+      "patch_max_abs_delta": 0.3356311321258545
+    },
+    {
+      "image": "images/poke/leather_000046_fc135a9e7a6e.png",
+      "image_sha256": "24ac9704a9a6eb19329ec4acd0338c50f429b5765fc7192aa1f8441528fe8730",
+      "label": 1,
+      "float_topk": 0.6802269816398621,
+      "quant_topk": 0.7045372128486633,
+      "patch_mean_abs_delta": 0.01015546452254057,
+      "patch_max_abs_delta": 0.29399222135543823
+    },
+    {
+      "image": "images/poke/leather_000047_5ba80a9745d9.png",
+      "image_sha256": "d6874ddc1570878f434a8b30e975855c1c2e29bb0888f73d050f426b58220d27",
+      "label": 1,
+      "float_topk": 0.6242125034332275,
+      "quant_topk": 0.7190062403678894,
+      "patch_mean_abs_delta": 0.009948099963366985,
+      "patch_max_abs_delta": 0.29252707958221436
+    },
+    {
+      "image": "images/poke/leather_000048_5f8cfd1bbf33.png",
+      "image_sha256": "30bad340c9e843cbed8157d414992f2ab0c69b7604a9c042db8922964cd9a516",
+      "label": 1,
+      "float_topk": 0.6596065163612366,
+      "quant_topk": 0.7025315165519714,
+      "patch_mean_abs_delta": 0.010065387934446335,
+      "patch_max_abs_delta": 0.3076190650463104
+    },
+    {
+      "image": "images/poke/leather_000049_87e91f969835.png",
+      "image_sha256": "33071648aa9b3e04535cf9184d01a6d4e745b69ab37d85f24755f7365521386f",
+      "label": 1,
+      "float_topk": 0.6486201882362366,
+      "quant_topk": 0.6796953082084656,
+      "patch_mean_abs_delta": 0.009964024648070335,
+      "patch_max_abs_delta": 0.2979769706726074
+    },
+    {
+      "image": "images/poke/leather_000050_085f5c0c8dc5.png",
+      "image_sha256": "8165ed6cd91446dfce5779d1ea7f1f3aa663ae343316f12f3de2555fe7c9b734",
+      "label": 1,
+      "float_topk": 0.6686674952507019,
+      "quant_topk": 0.7233254313468933,
+      "patch_mean_abs_delta": 0.009974091313779354,
+      "patch_max_abs_delta": 0.2940898835659027
+    },
+    {
+      "image": "images/poke/leather_000051_60e8d608979a.png",
+      "image_sha256": "4e43b7a6e8eea695cad52c598e0adcb9ae83d15bd1a8d6248b8e214794b9eee4",
+      "label": 1,
+      "float_topk": 0.6241391897201538,
+      "quant_topk": 0.6826378107070923,
+      "patch_mean_abs_delta": 0.009753596968948841,
+      "patch_max_abs_delta": 0.29913681745529175
+    },
+    {
+      "image": "images/poke/leather_000052_fbec110f693e.png",
+      "image_sha256": "1bf380966a018e24e4b285bcbe26c3476f1e1c416c97c0624d3ada12022b6a1d",
+      "label": 1,
+      "float_topk": 0.6630882620811462,
+      "quant_topk": 0.6826712489128113,
+      "patch_mean_abs_delta": 0.0096505805850029,
+      "patch_max_abs_delta": 0.3093092441558838
+    },
+    {
+      "image": "images/poke/leather_000053_a89476b46906.png",
+      "image_sha256": "90f01f7f4e3aef045d8bc8d680ce29c84871fbf28fdf2d82c67f6514e529fd69",
+      "label": 1,
+      "float_topk": 0.6833459734916687,
+      "quant_topk": 0.7194144129753113,
+      "patch_mean_abs_delta": 0.00999059621244669,
+      "patch_max_abs_delta": 0.31234824657440186
+    },
+    {
+      "image": "images/poke/leather_000054_de28acec3032.png",
+      "image_sha256": "6bd9f6805a4fff9fe82a51db75b986c28a1d570e238d5b656fc0eb8c901b34a7",
+      "label": 1,
+      "float_topk": 0.7327173948287964,
+      "quant_topk": 0.7530543208122253,
+      "patch_mean_abs_delta": 0.009902377612888813,
+      "patch_max_abs_delta": 0.29312145709991455
+    },
+    {
+      "image": "images/poke/leather_000055_aea4819309d8.png",
+      "image_sha256": "c7622b6ca33c444940438e3a227492dafaeb24ff991209bcce8f61701fb80329",
+      "label": 1,
+      "float_topk": 0.6599170565605164,
+      "quant_topk": 0.7021608948707581,
+      "patch_mean_abs_delta": 0.01010826788842678,
+      "patch_max_abs_delta": 0.312391996383667
+    }
+  ]
+}

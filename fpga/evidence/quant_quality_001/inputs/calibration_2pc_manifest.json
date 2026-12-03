@@ -1,0 +1,156 @@
+{
+  "source": "/home/shunya/codex-gpu-work/data/mvtec_ad_materialized_v2",
+  "selection": "first two sorted train/good PNGs per category",
+  "images": [
+    {
+      "category": "bottle",
+      "archive_path": "bottle/bottle_000000_f3011c94b687.png",
+      "sha256": "fbff06966c058ae0faa3395b416d643ed0d9af39ac46af4b1401857d04d2f79e"
+    },
+    {
+      "category": "bottle",
+      "archive_path": "bottle/bottle_000001_73725b80a092.png",
+      "sha256": "bd493b87236f698f3b45bbbce264f7978889b3d73bda4aa2765efa1b281f547c"
+    },
+    {
+      "category": "cable",
+      "archive_path": "cable/cable_000000_9a43d65a7d95.png",
+      "sha256": "2c89724c15d871325fb234fccc4caf99eddd9bfd11d0321c31efcd73b28ac9e0"
+    },
+    {
+      "category": "cable",
+      "archive_path": "cable/cable_000001_07b942b17228.png",
+      "sha256": "27c02424846d43f12578293d54c883edb9ead9850c50ba5b32673a16368f4c0d"
+    },
+    {
+      "category": "capsule",
+      "archive_path": "capsule/capsule_000000_8b0831c9ae75.png",
+      "sha256": "c5ccf113b656b09b4f78b2b304291f7f16011f2463667182801fccc578066b6c"
+    },
+    {
+      "category": "capsule",
+      "archive_path": "capsule/capsule_000001_8e0d38f41e11.png",
+      "sha256": "ddeaa0df725b9c10571236e41fcc04100e1c8303d5441a211166c46689cffb6d"
+    },
+    {
+      "category": "carpet",
+      "archive_path": "carpet/carpet_000000_0ca6b978e204.png",
+      "sha256": "d386c0082c868170ff55bddd0e6ad735614c6dfab95ad35b1fa148231b90197c"
+    },
+    {
+      "category": "carpet",
+      "archive_path": "carpet/carpet_000000_5c561f30d840.png",
+      "sha256": "4f7d896520c1f351f163222a1f39b3120410b811e80d1c106ff61a1b327d22d3"
+    },
+    {
+      "category": "grid",
+      "archive_path": "grid/grid_000000_7d1c33c823bd.png",
+      "sha256": "20f9e475d33b69a1289f12edc8d1a47bf7b0d7db7a399d49853ce2d4bd06d5d2"
+    },
+    {
+      "category": "grid",
+      "archive_path": "grid/grid_000001_bf800a96eb6e.png",
+      "sha256": "c8dd741c1dffd31e56a26a96038fa7ddd450aeb9ffbbaffaaa8f01bfef72e78f"
+    },
+    {
+      "category": "hazelnut",
+      "archive_path": "hazelnut/hazelnut_000000_71cb4a094bcf.png",
+      "sha256": "5c00bf9d17b5e478a91e3b8c9a8b437906399e13510abfb96e9efbdd399d638c"
+    },
+    {
+      "category": "hazelnut",
+      "archive_path": "hazelnut/hazelnut_000001_314c423dd31a.png",
+      "sha256": "7f1fd371c89e741645c0f58aca8259c0926e37c695e7cf7baf4ecddbd41cf312"
+    },
+    {
+      "category": "leather",
+      "archive_path": "leather/leather_000000_9c721e29cce6.png",
+      "sha256": "473d5de482e4ad36c7d0382cdb39e2041b97b452e6cd84f1a18a08824a2a7aef"
+    },
+    {
+      "category": "leather",
+      "archive_path": "leather/leather_000001_e031f1d5b428.png",
+      "sha256": "ef73660782995737a6a6ba8594aa2357279424fd03180bb36fbf343296cb949a"
+    },
+    {
+      "category": "metal_nut",
+      "archive_path": "metal_nut/metal_nut_000000_516b7468da28.png",
+      "sha256": "c5d0852ef466eebc0db4c89f6d4e8c4a92cda8d82d34e50202d8f61461e614e2"
+    },
+    {
+      "category": "metal_nut",
+      "archive_path": "metal_nut/metal_nut_000001_fc593ba651c3.png",
+      "sha256": "e13d74f31e93faed663f54210cc1bf98b2687b0a5adfb5e92ef6b631b9af2070"
+    },
+    {
+      "category": "pill",
+      "archive_path": "pill/pill_000000_8573ec68205b.png",
+      "sha256": "2eaa03f2c991f7992224757ff28381f38176a55a094007b2861db6faf5e1d50f"
+    },
+    {
+      "category": "pill",
+      "archive_path": "pill/pill_000001_fd4a65a298ef.png",
+      "sha256": "f2073b3b7f281d12a290dbd576b68c742c6ec506f2511d882645ead14b795f9c"
+    },
+    {
+      "category": "screw",
+      "archive_path": "screw/screw_000000_ea248ccfeda2.png",
+      "sha256": "576dc631cb6f466a568f4d8f3b15c773c12d074754fa9b79986be73dc0b2e9e3"
+    },
+    {
+      "category": "screw",
+      "archive_path": "screw/screw_000001_5a00ded92045.png",
+      "sha256": "53f226b29dff81cdc6c8bbf35db6d956d472e7c78958f24ac519e10c40a1296c"
+    },
+    {
+      "category": "tile",
+      "archive_path": "tile/tile_000000_91867f7cbe19.png",
+      "sha256": "070a5eed2042df9691627a09393fbc5c10e3e4a40ab51aae40151c3bf2cdcf58"
+    },
+    {
+      "category": "tile",
+      "archive_path": "tile/tile_000001_2de183f67995.png",
+      "sha256": "59b4a5f8772a7dbf48a8e3ac46276a104b181051f85b4fa854fa2e98148894f6"
+    },
+    {
+      "category": "toothbrush",
+      "archive_path": "toothbrush/toothbrush_000000_66473e8eab21.png",
+      "sha256": "682d74d3150fb179cf0a02f897affc38bd0c414c192dc96001602145d0b8b433"
+    },
+    {
+      "category": "toothbrush",
+      "archive_path": "toothbrush/toothbrush_000001_4113f7393ae9.png",
+      "sha256": "2689155c673c19f4ba8d761a014afcedbff9d8c967ed5492021f2cc8e374ffbd"
+    },
+    {
+      "category": "transistor",
+      "archive_path": "transistor/transistor_000000_828ec92f4f99.png",
+      "sha256": "71f3f242b919574943f1b1d1ae47482688aa95039b3b6d1d667f4bbee484a9d1"
+    },
+    {
+      "category": "transistor",
+      "archive_path": "transistor/transistor_000001_055fd9df7a7d.png",
+      "sha256": "968397de0af722e6c10281ceb3e2c13597a40da39fabc667e61e5394958ebc56"
+    },
+    {
+      "category": "wood",
+      "archive_path": "wood/wood_000000_408a07d32ca0.png",
+      "sha256": "2afdd2c7291b790b7f88bd2fe2ada1c00835620329995b7930dab044fbb5c6e2"
+    },
+    {
+      "category": "wood",
+      "archive_path": "wood/wood_000001_b54b2519cdc8.png",
+      "sha256": "3c50ed0c3935a3d43a8a21f2215bb0db881c03716b6e0f32aa587d3b91e0bb3f"
+    },
+    {
+      "category": "zipper",
+      "archive_path": "zipper/zipper_000000_dc55d3bccda4.png",
+      "sha256": "ab5369cdc181da073b82529ff34fd7e99d175e328d9db8dcc7bf9f5d48ecb7b1"
+    },
+    {
+      "category": "zipper",
+      "archive_path": "zipper/zipper_000001_d2d22f66173d.png",
+      "sha256": "9caad967abcc0eb4aff2bab056aa607da331fbe081c752e87f251771487af651"
+    }
+  ]
+}

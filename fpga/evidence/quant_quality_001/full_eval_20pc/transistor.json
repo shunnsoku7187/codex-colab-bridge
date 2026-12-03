@@ -1,0 +1,923 @@
+{
+  "category": "transistor",
+  "scope": "all materialized test images, selected K=3000 float bank, 20pc-quantized CNN, unchanged frozen threshold",
+  "bank_raw_sha256": "0d7948949d031e52ca620267d7a7ffe690c02bf831ea5d94a672a346bc6ce56f",
+  "threshold": 0.535599,
+  "image_count": 100,
+  "good_count": 60,
+  "defect_count": 40,
+  "float_quality": {
+    "image_auroc": 0.995,
+    "good_pass_rate": 0.9833333333333333,
+    "false_pass_rate_defect": 0.025
+  },
+  "quant_quality": {
+    "image_auroc": 0.8666666666666667,
+    "good_pass_rate": 0.0,
+    "false_pass_rate_defect": 0.0
+  },
+  "score_mean_abs_delta": 0.16353603035211564,
+  "decision_disagreements": 60,
+  "rows": [
+    {
+      "image": "images/bent_lead/transistor_000020_c14665420fe8.png",
+      "image_sha256": "19baaf8db216b6de29f81c07950e4c07d1c170574f0f8fda2208e32b8b73657b",
+      "label": 1,
+      "float_topk": 0.5609990358352661,
+      "quant_topk": 0.6830395460128784,
+      "patch_mean_abs_delta": 0.01063660066574812,
+      "patch_max_abs_delta": 0.3075014650821686
+    },
+    {
+      "image": "images/bent_lead/transistor_000021_2540d44ae65a.png",
+      "image_sha256": "267ebde0cc440253ced00862ea0efdae41f52d8ee0ebbe6dd2c7ff538d917fd4",
+      "label": 1,
+      "float_topk": 0.562358021736145,
+      "quant_topk": 0.7077594995498657,
+      "patch_mean_abs_delta": 0.010794580914080143,
+      "patch_max_abs_delta": 0.3107183575630188
+    },
+    {
+      "image": "images/bent_lead/transistor_000022_19fbc831d09b.png",
+      "image_sha256": "c15d53bd8718413f61cf11f3de05d1eef7b2a7a9971b9ed7da5a68beab5c93fc",
+      "label": 1,
+      "float_topk": 0.5366263389587402,
+      "quant_topk": 0.6856525540351868,
+      "patch_mean_abs_delta": 0.010740089230239391,
+      "patch_max_abs_delta": 0.31938761472702026
+    },
+    {
+      "image": "images/bent_lead/transistor_000023_35e8f86fdb59.png",
+      "image_sha256": "8f444db3dfc4c334aea85e7863d71a0f454b2ce5e4d343af0d3043fd3c11a52a",
+      "label": 1,
+      "float_topk": 0.608322024345398,
+      "quant_topk": 0.6973129510879517,
+      "patch_mean_abs_delta": 0.010474377311766148,
+      "patch_max_abs_delta": 0.3400259017944336
+    },
+    {
+      "image": "images/bent_lead/transistor_000024_7a68171724e1.png",
+      "image_sha256": "dfb22d3c1ee8a152805841dc05e3c2f3e2410dadf9040d2969ebdd27a8d8b702",
+      "label": 1,
+      "float_topk": 0.6036970615386963,
+      "quant_topk": 0.6986424922943115,
+      "patch_mean_abs_delta": 0.01072248350828886,
+      "patch_max_abs_delta": 0.3061569631099701
+    },
+    {
+      "image": "images/bent_lead/transistor_000025_20a1097daeac.png",
+      "image_sha256": "aa1fa591eeb8a40398807ca8cb848046eb8df712ef0b8f2b9a7f0b90dbfb93e5",
+      "label": 1,
+      "float_topk": 0.6015466451644897,
+      "quant_topk": 0.707621157169342,
+      "patch_mean_abs_delta": 0.010740073397755623,
+      "patch_max_abs_delta": 0.3331543207168579
+    },
+    {
+      "image": "images/bent_lead/transistor_000026_89f6f12df1cf.png",
+      "image_sha256": "5f1571e360f29bbd1f5030185390e2842156cfcff222be5003ac8320d6d69404",
+      "label": 1,
+      "float_topk": 0.6261445879936218,
+      "quant_topk": 0.710198163986206,
+      "patch_mean_abs_delta": 0.010639162734150887,
+      "patch_max_abs_delta": 0.31389328837394714
+    },
+    {
+      "image": "images/bent_lead/transistor_000027_16c2aa3acd3d.png",
+      "image_sha256": "4048d9af802cf641b286add4c3398f4348645bb37f323acf81aabdbb40f62d01",
+      "label": 1,
+      "float_topk": 0.6276805996894836,
+      "quant_topk": 0.693346381187439,
+      "patch_mean_abs_delta": 0.010449901223182678,
+      "patch_max_abs_delta": 0.31159958243370056
+    },
+    {
+      "image": "images/bent_lead/transistor_000028_a8c282027b57.png",
+      "image_sha256": "98c8c29f09e2bb7fc081327f58f6935c7a483aa7f848dd853cad0f74ffa1ea07",
+      "label": 1,
+      "float_topk": 0.620870053768158,
+      "quant_topk": 0.7108720541000366,
+      "patch_mean_abs_delta": 0.010590939782559872,
+      "patch_max_abs_delta": 0.29946285486221313
+    },
+    {
+      "image": "images/bent_lead/transistor_000029_e0d21bfeff9b.png",
+      "image_sha256": "5236798420c59de6160efa3e93e4ecaceb4bcc044454c365a54e675a0a5ec0a9",
+      "label": 1,
+      "float_topk": 0.5888360142707825,
+      "quant_topk": 0.7106657028198242,
+      "patch_mean_abs_delta": 0.01058292482048273,
+      "patch_max_abs_delta": 0.3160591423511505
+    },
+    {
+      "image": "images/cut_lead/transistor_000030_95dc4c46fbb5.png",
+      "image_sha256": "3f03a43825d16d55294d1aad7d1d181a22a497917d1e5ae331f59eea9bd4bc24",
+      "label": 1,
+      "float_topk": 0.5788195729255676,
+      "quant_topk": 0.7140910625457764,
+      "patch_mean_abs_delta": 0.011029163375496864,
+      "patch_max_abs_delta": 0.33061954379081726
+    },
+    {
+      "image": "images/cut_lead/transistor_000031_63d8563441fe.png",
+      "image_sha256": "d517bf30f81a6bd995656057fcc207399c727ee77417ebe2b76dc449edeac849",
+      "label": 1,
+      "float_topk": 0.5855915546417236,
+      "quant_topk": 0.7182860374450684,
+      "patch_mean_abs_delta": 0.01092313602566719,
+      "patch_max_abs_delta": 0.3185105323791504
+    },
+    {
+      "image": "images/cut_lead/transistor_000032_ff0023fbc531.png",
+      "image_sha256": "ef6515635bb1b98fb8ac86c363b927ade1a5c5169dec0cc380574c2459a092f0",
+      "label": 1,
+      "float_topk": 0.5373368263244629,
+      "quant_topk": 0.6909012794494629,
+      "patch_mean_abs_delta": 0.01093438733369112,
+      "patch_max_abs_delta": 0.31820163130760193
+    },
+    {
+      "image": "images/cut_lead/transistor_000033_e1c72a72a159.png",
+      "image_sha256": "b6ac482b4f091f6a36afa3540260c6025877fd973cfd3f262cfce9a943c86f01",
+      "label": 1,
+      "float_topk": 0.5834062099456787,
+      "quant_topk": 0.6986793279647827,
+      "patch_mean_abs_delta": 0.010935449972748756,
+      "patch_max_abs_delta": 0.3130849301815033
+    },
+    {
+      "image": "images/cut_lead/transistor_000034_1b379221dbdc.png",
+      "image_sha256": "43a618999a30b7b249d6d70f0226e0bb1ecfe8d6e66f93d298025cbf2db54153",
+      "label": 1,
+      "float_topk": 0.5902400016784668,
+      "quant_topk": 0.7208871841430664,
+      "patch_mean_abs_delta": 0.011141952127218246,
+      "patch_max_abs_delta": 0.34178388118743896
+    },
+    {
+      "image": "images/cut_lead/transistor_000035_cbd088b971e5.png",
+      "image_sha256": "2ec2674ad04c032b8bc9cadd41a6033c263c93d881aa3ac455c432bc8cce8c0f",
+      "label": 1,
+      "float_topk": 0.6338379979133606,
+      "quant_topk": 0.7251114845275879,
+      "patch_mean_abs_delta": 0.010513115674257278,
+      "patch_max_abs_delta": 0.31909897923469543
+    },
+    {
+      "image": "images/cut_lead/transistor_000036_b0b98bcb07bb.png",
+      "image_sha256": "dcacc03f8befb1b303136ceefaf9b0e8a98d25bd46d944b4de4a50c88aa56da4",
+      "label": 1,
+      "float_topk": 0.5388083457946777,
+      "quant_topk": 0.6891137361526489,
+      "patch_mean_abs_delta": 0.010870585218071938,
+      "patch_max_abs_delta": 0.3247927725315094
+    },
+    {
+      "image": "images/cut_lead/transistor_000037_46892f3dc6b9.png",
+      "image_sha256": "4da524ded9c90ddf27ed5f1e118e9486112e2b144f613285f4a0307f2ecae7f5",
+      "label": 1,
+      "float_topk": 0.5454676151275635,
+      "quant_topk": 0.7163152694702148,
+      "patch_mean_abs_delta": 0.010851673781871796,
+      "patch_max_abs_delta": 0.3138590455055237
+    },
+    {
+      "image": "images/cut_lead/transistor_000038_8ef2cb736b6d.png",
+      "image_sha256": "6c7b407999f43ddd39090d1c3aca1c47685b512cebe280441bb32e781381f846",
+      "label": 1,
+      "float_topk": 0.5492610931396484,
+      "quant_topk": 0.699134349822998,
+      "patch_mean_abs_delta": 0.010653051547706127,
+      "patch_max_abs_delta": 0.33164507150650024
+    },
+    {
+      "image": "images/cut_lead/transistor_000039_b8353de986a2.png",
+      "image_sha256": "f6d4b18a2bec039e60448ff031bcab6eed571a463c29fec7f01e14d76a55cb96",
+      "label": 1,
+      "float_topk": 0.5704243183135986,
+      "quant_topk": 0.6918025016784668,
+      "patch_mean_abs_delta": 0.010976381599903107,
+      "patch_max_abs_delta": 0.3070886433124542
+    },
+    {
+      "image": "images/damaged_case/transistor_000000_f5d0d3ead29a.png",
+      "image_sha256": "7cfe83292e63e2f06ad7c056e2737fa6c4e4fc2b8ac5dab83e4974d65df730ad",
+      "label": 1,
+      "float_topk": 0.6285845041275024,
+      "quant_topk": 0.7420141696929932,
+      "patch_mean_abs_delta": 0.010837901383638382,
+      "patch_max_abs_delta": 0.3034936189651489
+    },
+    {
+      "image": "images/damaged_case/transistor_000001_18bfc2de57d8.png",
+      "image_sha256": "3822010b5965d5b08748fdb3f329e2bbd5d74c35d551dfd1f409a43578cd3d3b",
+      "label": 1,
+      "float_topk": 0.6445823311805725,
+      "quant_topk": 0.7532581090927124,
+      "patch_mean_abs_delta": 0.010991295799612999,
+      "patch_max_abs_delta": 0.3331820070743561
+    },
+    {
+      "image": "images/damaged_case/transistor_000002_ea5b76cc490d.png",
+      "image_sha256": "c71dbbef2ed6690912ddf3a7bb957ac3b1ba734e03c3b4779538fe43a5fa6cf7",
+      "label": 1,
+      "float_topk": 0.6812217831611633,
+      "quant_topk": 0.7755993604660034,
+      "patch_mean_abs_delta": 0.010593135841190815,
+      "patch_max_abs_delta": 0.3214540481567383
+    },
+    {
+      "image": "images/damaged_case/transistor_000003_b5959240fda9.png",
+      "image_sha256": "b3fae27eef67067bc786531a049c8992239f7204b1d010d074f04ce5b6e32383",
+      "label": 1,
+      "float_topk": 0.7073968648910522,
+      "quant_topk": 0.777114987373352,
+      "patch_mean_abs_delta": 0.010983913205564022,
+      "patch_max_abs_delta": 0.32058650255203247
+    },
+    {
+      "image": "images/damaged_case/transistor_000004_263c25864dc2.png",
+      "image_sha256": "142ce5ed0a3b9f9e6d29792a55adeb938f8de14f23f5f11faed93516988a7f2d",
+      "label": 1,
+      "float_topk": 0.6786047220230103,
+      "quant_topk": 0.7762075662612915,
+      "patch_mean_abs_delta": 0.01076662540435791,
+      "patch_max_abs_delta": 0.30469995737075806
+    },
+    {
+      "image": "images/damaged_case/transistor_000005_6ad1879989ff.png",
+      "image_sha256": "cd5afb05376e2a99a18c2186d49f8d79e8beb5ea7a431eca2ea0a1852b3f114d",
+      "label": 1,
+      "float_topk": 0.6831574440002441,
+      "quant_topk": 0.7871516942977905,
+      "patch_mean_abs_delta": 0.010883526876568794,
+      "patch_max_abs_delta": 0.33641281723976135
+    },
+    {
+      "image": "images/damaged_case/transistor_000006_72f415b79f4b.png",
+      "image_sha256": "5f7645045ce762f9c10ab83302c60dc5712b5e66d58ed936f569f2d6c4f20ed4",
+      "label": 1,
+      "float_topk": 0.6502315998077393,
+      "quant_topk": 0.7279541492462158,
+      "patch_mean_abs_delta": 0.010947208851575851,
+      "patch_max_abs_delta": 0.31113332509994507
+    },
+    {
+      "image": "images/damaged_case/transistor_000007_d186854cc139.png",
+      "image_sha256": "b6d6f1778cc3f61d00e108faa7e66a2ec917f5ece87697d6d7a46c8c16e623f9",
+      "label": 1,
+      "float_topk": 0.6579554080963135,
+      "quant_topk": 0.7613720893859863,
+      "patch_mean_abs_delta": 0.010957752354443073,
+      "patch_max_abs_delta": 0.3330426812171936
+    },
+    {
+      "image": "images/damaged_case/transistor_000008_55f18db62d36.png",
+      "image_sha256": "daf9ff93f6c938a105f4fae171174d350accab2c06678d02acef9de64f4f518a",
+      "label": 1,
+      "float_topk": 0.6760014295578003,
+      "quant_topk": 0.7687140703201294,
+      "patch_mean_abs_delta": 0.010592068545520306,
+      "patch_max_abs_delta": 0.32812806963920593
+    },
+    {
+      "image": "images/damaged_case/transistor_000009_9b1f7a592ba2.png",
+      "image_sha256": "1282edc2af7979ed6d82e2a05f62094c8d27042216d775e57300a5975b9a9908",
+      "label": 1,
+      "float_topk": 0.6615734100341797,
+      "quant_topk": 0.7860406041145325,
+      "patch_mean_abs_delta": 0.010293436236679554,
+      "patch_max_abs_delta": 0.3227260708808899
+    },
+    {
+      "image": "images/good/transistor_000040_6d216caa3d94.png",
+      "image_sha256": "26a5f0c48f4725e17297622d2a3c01aec7fd107a9d5d0214e138878dee39ff31",
+      "label": 0,
+      "float_topk": 0.5014864802360535,
+      "quant_topk": 0.6714678406715393,
+      "patch_mean_abs_delta": 0.010615742765367031,
+      "patch_max_abs_delta": 0.3066653907299042
+    },
+    {
+      "image": "images/good/transistor_000041_cf2242660440.png",
+      "image_sha256": "d70291a2200f31b07c69fa2c64b08b252d3d5e7a1795c6ed251d3d18b780fc49",
+      "label": 0,
+      "float_topk": 0.47456419467926025,
+      "quant_topk": 0.6784009337425232,
+      "patch_mean_abs_delta": 0.010532463900744915,
+      "patch_max_abs_delta": 0.3055458962917328
+    },
+    {
+      "image": "images/good/transistor_000042_bc616aa3ad34.png",
+      "image_sha256": "0567fbd9ccc80703ae0e4128040f68c02125872f7d18114587cdb420e097d7c1",
+      "label": 0,
+      "float_topk": 0.49886423349380493,
+      "quant_topk": 0.6960448026657104,
+      "patch_mean_abs_delta": 0.010433423332870007,
+      "patch_max_abs_delta": 0.3233450651168823
+    },
+    {
+      "image": "images/good/transistor_000043_fd65a75795c9.png",
+      "image_sha256": "67c4d3c77935f08f4cfa720772aecf5f93459d8b3aee83d228850b81a66c8fd3",
+      "label": 0,
+      "float_topk": 0.5104138851165771,
+      "quant_topk": 0.7346901893615723,
+      "patch_mean_abs_delta": 0.010636767372488976,
+      "patch_max_abs_delta": 0.32153066992759705
+    },
+    {
+      "image": "images/good/transistor_000044_a3c542d3dd71.png",
+      "image_sha256": "ff592aea14a92b830c9387c0cbe94454d7eb8c000352bedd1143f6d89023ff82",
+      "label": 0,
+      "float_topk": 0.5047153234481812,
+      "quant_topk": 0.6994198560714722,
+      "patch_mean_abs_delta": 0.010623511858284473,
+      "patch_max_abs_delta": 0.310628205537796
+    },
+    {
+      "image": "images/good/transistor_000045_ffda4f85567c.png",
+      "image_sha256": "eb7546227c9338818843f248aba08555fd4b95446788a599208dbf9d993ccb1b",
+      "label": 0,
+      "float_topk": 0.4518059194087982,
+      "quant_topk": 0.6928662657737732,
+      "patch_mean_abs_delta": 0.010805940255522728,
+      "patch_max_abs_delta": 0.32724809646606445
+    },
+    {
+      "image": "images/good/transistor_000046_48bc293e590f.png",
+      "image_sha256": "93ae59146081b4d11e49d21108fd221e16a2347ee5dba8d9c3ccea61af383d4f",
+      "label": 0,
+      "float_topk": 0.5045461654663086,
+      "quant_topk": 0.6971653699874878,
+      "patch_mean_abs_delta": 0.010597841814160347,
+      "patch_max_abs_delta": 0.31942304968833923
+    },
+    {
+      "image": "images/good/transistor_000047_7b50f9775431.png",
+      "image_sha256": "c2264a4989185a59658775406ff7f209dbc4d578a56059496759e4a1f7156ac9",
+      "label": 0,
+      "float_topk": 0.5024479627609253,
+      "quant_topk": 0.664936900138855,
+      "patch_mean_abs_delta": 0.010683446191251278,
+      "patch_max_abs_delta": 0.3027123212814331
+    },
+    {
+      "image": "images/good/transistor_000048_1f5d62bdeda0.png",
+      "image_sha256": "c6a2ffbb028c19f38c22eda810c425bebec1877bc5396aed2b1d31ca79b718b4",
+      "label": 0,
+      "float_topk": 0.5355141162872314,
+      "quant_topk": 0.6794887781143188,
+      "patch_mean_abs_delta": 0.010984818451106548,
+      "patch_max_abs_delta": 0.3313469886779785
+    },
+    {
+      "image": "images/good/transistor_000049_b0dede702db7.png",
+      "image_sha256": "6f6b247a16058139411b3ab5b1bef0f7fca3204616a462c38ab27c87f498b511",
+      "label": 0,
+      "float_topk": 0.49394315481185913,
+      "quant_topk": 0.6841608285903931,
+      "patch_mean_abs_delta": 0.010816756635904312,
+      "patch_max_abs_delta": 0.31609421968460083
+    },
+    {
+      "image": "images/good/transistor_000050_126168d92dca.png",
+      "image_sha256": "0c0b532bcf318747aede4e28e36db997695cd11e4bf4f3ce4ffb5861d017aff9",
+      "label": 0,
+      "float_topk": 0.49895310401916504,
+      "quant_topk": 0.7149713635444641,
+      "patch_mean_abs_delta": 0.01070677861571312,
+      "patch_max_abs_delta": 0.3288690745830536
+    },
+    {
+      "image": "images/good/transistor_000051_4ecadfb0ea67.png",
+      "image_sha256": "bde30f358eed844e04c1f80fa1f861e73ca0967b8a6b8358c5dbe3d14f34d7c9",
+      "label": 0,
+      "float_topk": 0.4595851004123688,
+      "quant_topk": 0.6728033423423767,
+      "patch_mean_abs_delta": 0.010748094879090786,
+      "patch_max_abs_delta": 0.3185739517211914
+    },
+    {
+      "image": "images/good/transistor_000052_93fd0465dfb7.png",
+      "image_sha256": "cfad859083ee889672810c3ceaeefbc80bf4c104189f962097279905493f3e44",
+      "label": 0,
+      "float_topk": 0.5158215761184692,
+      "quant_topk": 0.6973034143447876,
+      "patch_mean_abs_delta": 0.010697603225708008,
+      "patch_max_abs_delta": 0.299817830324173
+    },
+    {
+      "image": "images/good/transistor_000053_2299884118d7.png",
+      "image_sha256": "8292ffb8809dd73bfd8003c08a92769b90e371eafa9e3306b92e6733e37e857f",
+      "label": 0,
+      "float_topk": 0.49528348445892334,
+      "quant_topk": 0.7015047669410706,
+      "patch_mean_abs_delta": 0.010450652800500393,
+      "patch_max_abs_delta": 0.3205374479293823
+    },
+    {
+      "image": "images/good/transistor_000054_a87bef0ad2d0.png",
+      "image_sha256": "24329dd3ba7f6334adc6f7318e980c3f58161d1e9901253f59a5be65442faef6",
+      "label": 0,
+      "float_topk": 0.4888559877872467,
+      "quant_topk": 0.6925306916236877,
+      "patch_mean_abs_delta": 0.010706670582294464,
+      "patch_max_abs_delta": 0.3100754916667938
+    },
+    {
+      "image": "images/good/transistor_000055_7c4a638a5740.png",
+      "image_sha256": "f3ff4329f9a62e9d6dbb8fbe0453171804622fa219c844f36624679c4039918f",
+      "label": 0,
+      "float_topk": 0.47686633467674255,
+      "quant_topk": 0.6823477745056152,
+      "patch_mean_abs_delta": 0.010984938591718674,
+      "patch_max_abs_delta": 0.31720343232154846
+    },
+    {
+      "image": "images/good/transistor_000056_d808852a5479.png",
+      "image_sha256": "038b22c84a53b93e7191102362935c653ed7cbeeb51bb4574e45ccb9abe91f45",
+      "label": 0,
+      "float_topk": 0.46669843792915344,
+      "quant_topk": 0.6808173656463623,
+      "patch_mean_abs_delta": 0.010853216052055359,
+      "patch_max_abs_delta": 0.32755786180496216
+    },
+    {
+      "image": "images/good/transistor_000057_8d778cf44368.png",
+      "image_sha256": "2e0dd57230c9c9fd3e9b9f59823218b0a176bfb08341854efbae1ff9a3217bb7",
+      "label": 0,
+      "float_topk": 0.4502601623535156,
+      "quant_topk": 0.6858127117156982,
+      "patch_mean_abs_delta": 0.011011026799678802,
+      "patch_max_abs_delta": 0.33550000190734863
+    },
+    {
+      "image": "images/good/transistor_000058_607d16fa31ba.png",
+      "image_sha256": "b6f3f9abc28b353595643ae3c2f138afebabe4fe67da9f62bc3539e2f0124414",
+      "label": 0,
+      "float_topk": 0.4456518292427063,
+      "quant_topk": 0.6941263675689697,
+      "patch_mean_abs_delta": 0.010870161466300488,
+      "patch_max_abs_delta": 0.3375447690486908
+    },
+    {
+      "image": "images/good/transistor_000059_3b123a86ce94.png",
+      "image_sha256": "cd46d11e74310ee70b266bcc2eb377bf5cba327c0ef6c206555f964bff166758",
+      "label": 0,
+      "float_topk": 0.48568469285964966,
+      "quant_topk": 0.6828604340553284,
+      "patch_mean_abs_delta": 0.010715136304497719,
+      "patch_max_abs_delta": 0.3280399739742279
+    },
+    {
+      "image": "images/good/transistor_000060_8342451a3bfa.png",
+      "image_sha256": "655ab90ddd493252bef68d76de2ec89b4106acfbc730ef014f6b3d41f26208e4",
+      "label": 0,
+      "float_topk": 0.4956769347190857,
+      "quant_topk": 0.6677621603012085,
+      "patch_mean_abs_delta": 0.01044573076069355,
+      "patch_max_abs_delta": 0.32099220156669617
+    },
+    {
+      "image": "images/good/transistor_000061_bfb915e4df35.png",
+      "image_sha256": "f692c30e2c1c1eec5f8019185f57eff8c13b9a3f60964a231ad06fb9b44d6a43",
+      "label": 0,
+      "float_topk": 0.4552346467971802,
+      "quant_topk": 0.6921353936195374,
+      "patch_mean_abs_delta": 0.01069366279989481,
+      "patch_max_abs_delta": 0.31145426630973816
+    },
+    {
+      "image": "images/good/transistor_000062_3886ece6873c.png",
+      "image_sha256": "2cffc0e8dd2b732888f758007e17a7fdc68f55f06d524c095850cca9aedc7024",
+      "label": 0,
+      "float_topk": 0.5226143002510071,
+      "quant_topk": 0.6987137198448181,
+      "patch_mean_abs_delta": 0.01074578333646059,
+      "patch_max_abs_delta": 0.31948235630989075
+    },
+    {
+      "image": "images/good/transistor_000063_928c50a70c06.png",
+      "image_sha256": "c71ce676ef8c5febb821418b7c3308115a065da49853b74ec0ac7e05f015a5ac",
+      "label": 0,
+      "float_topk": 0.48568618297576904,
+      "quant_topk": 0.7053174376487732,
+      "patch_mean_abs_delta": 0.01057775691151619,
+      "patch_max_abs_delta": 0.3220404088497162
+    },
+    {
+      "image": "images/good/transistor_000064_af70d7c09cb2.png",
+      "image_sha256": "2401b2d2739f0918792ced0bc0886b35014aeff2510aa0aa5cd5d339d2305ac7",
+      "label": 0,
+      "float_topk": 0.5092736482620239,
+      "quant_topk": 0.7097601890563965,
+      "patch_mean_abs_delta": 0.010654480196535587,
+      "patch_max_abs_delta": 0.3247365355491638
+    },
+    {
+      "image": "images/good/transistor_000065_92daefb25922.png",
+      "image_sha256": "6c0b872b6783458f74d32b463ca9f32e8fec22390437684645bf87d4e542f5bc",
+      "label": 0,
+      "float_topk": 0.4941090941429138,
+      "quant_topk": 0.6806002259254456,
+      "patch_mean_abs_delta": 0.010588273406028748,
+      "patch_max_abs_delta": 0.31958767771720886
+    },
+    {
+      "image": "images/good/transistor_000066_70626e7f92fd.png",
+      "image_sha256": "ac2bdd79f9d5e3c0cd8330fa9dd70e32efe5f61f3a1d5eab71de91515ab9dbf9",
+      "label": 0,
+      "float_topk": 0.5033376216888428,
+      "quant_topk": 0.6908624768257141,
+      "patch_mean_abs_delta": 0.010593850165605545,
+      "patch_max_abs_delta": 0.313536673784256
+    },
+    {
+      "image": "images/good/transistor_000067_cddc029ffccd.png",
+      "image_sha256": "be1c98e532e485957e24f50db1a262e02fbd37c2fa8b4f076d4cedc032103ae9",
+      "label": 0,
+      "float_topk": 0.5304981470108032,
+      "quant_topk": 0.677742063999176,
+      "patch_mean_abs_delta": 0.01050313375890255,
+      "patch_max_abs_delta": 0.32355940341949463
+    },
+    {
+      "image": "images/good/transistor_000068_6405581104cb.png",
+      "image_sha256": "ee120f8856167a2a69647438dacfb3cf0fb4e9f4eb174b78fccae44faec17479",
+      "label": 0,
+      "float_topk": 0.4722921848297119,
+      "quant_topk": 0.6930152177810669,
+      "patch_mean_abs_delta": 0.010276634246110916,
+      "patch_max_abs_delta": 0.31921085715293884
+    },
+    {
+      "image": "images/good/transistor_000069_1264e4e23f27.png",
+      "image_sha256": "314b5ec600b19cf330cff2434eac257ecbcc908e27999e41582afa8c363a0cb9",
+      "label": 0,
+      "float_topk": 0.48310720920562744,
+      "quant_topk": 0.6755126714706421,
+      "patch_mean_abs_delta": 0.010606587864458561,
+      "patch_max_abs_delta": 0.3216909170150757
+    },
+    {
+      "image": "images/good/transistor_000070_b751cb3e08c8.png",
+      "image_sha256": "f93fcf8f3c5d04f6ec020bfc7c1715fd4b82cb4c884f6c62783f742993414f09",
+      "label": 0,
+      "float_topk": 0.4813491404056549,
+      "quant_topk": 0.6572737693786621,
+      "patch_mean_abs_delta": 0.010647734627127647,
+      "patch_max_abs_delta": 0.3137672543525696
+    },
+    {
+      "image": "images/good/transistor_000071_7816722bec5d.png",
+      "image_sha256": "153cf548be46e07b690a63f8f8fdc82b1d23282711095bfc279d121e5c1e3aa9",
+      "label": 0,
+      "float_topk": 0.5166159868240356,
+      "quant_topk": 0.6905012726783752,
+      "patch_mean_abs_delta": 0.010782229714095592,
+      "patch_max_abs_delta": 0.30314746499061584
+    },
+    {
+      "image": "images/good/transistor_000072_e7b837b968c4.png",
+      "image_sha256": "2ccb09b8c9979e34a31eb21b8a75ab4745e42ba5dc5ed2aa3afc0cdf418a1f45",
+      "label": 0,
+      "float_topk": 0.5011963844299316,
+      "quant_topk": 0.6881862878799438,
+      "patch_mean_abs_delta": 0.01078441459685564,
+      "patch_max_abs_delta": 0.3176921606063843
+    },
+    {
+      "image": "images/good/transistor_000073_f32f5bd9e6a8.png",
+      "image_sha256": "8596a67badd304ab99cf629bc182d2fb8f70eb5537a61e4015240c214cc16059",
+      "label": 0,
+      "float_topk": 0.4921424686908722,
+      "quant_topk": 0.6655568480491638,
+      "patch_mean_abs_delta": 0.010722552426159382,
+      "patch_max_abs_delta": 0.32998114824295044
+    },
+    {
+      "image": "images/good/transistor_000074_d92cb57956f3.png",
+      "image_sha256": "877bb8190b183950e7c65276f23b713b4d6685b1ec8343debce027299e9f5703",
+      "label": 0,
+      "float_topk": 0.45731890201568604,
+      "quant_topk": 0.6918822526931763,
+      "patch_mean_abs_delta": 0.0108535997569561,
+      "patch_max_abs_delta": 0.3114491105079651
+    },
+    {
+      "image": "images/good/transistor_000075_cb97381881cb.png",
+      "image_sha256": "5857a28d8e014553cd523f254ffc5bca1f0611ea92c98d8931710a703f28dc5c",
+      "label": 0,
+      "float_topk": 0.5141491293907166,
+      "quant_topk": 0.6736276745796204,
+      "patch_mean_abs_delta": 0.010714247822761536,
+      "patch_max_abs_delta": 0.33651497960090637
+    },
+    {
+      "image": "images/good/transistor_000076_eb3cf54ccb87.png",
+      "image_sha256": "8ac9857e2a9bc227ab5968bf5b3f40f5452a28be06839aed60912f99c4183776",
+      "label": 0,
+      "float_topk": 0.49721843004226685,
+      "quant_topk": 0.6664524078369141,
+      "patch_mean_abs_delta": 0.01064198836684227,
+      "patch_max_abs_delta": 0.3073481321334839
+    },
+    {
+      "image": "images/good/transistor_000077_080f9c1f857a.png",
+      "image_sha256": "beec64b0b54b458ba7c4c64fd3c8ce82bd8813b7bc041d74be183ad2b0808ca7",
+      "label": 0,
+      "float_topk": 0.5084770917892456,
+      "quant_topk": 0.6996715068817139,
+      "patch_mean_abs_delta": 0.010738695971667767,
+      "patch_max_abs_delta": 0.3180210292339325
+    },
+    {
+      "image": "images/good/transistor_000078_86b566b8de4f.png",
+      "image_sha256": "445732da62b3f8057fb70d68f7ca0c27157ead7803f0e066f5106b3172e58b6b",
+      "label": 0,
+      "float_topk": 0.4338696002960205,
+      "quant_topk": 0.693452000617981,
+      "patch_mean_abs_delta": 0.01065807230770588,
+      "patch_max_abs_delta": 0.32133206725120544
+    },
+    {
+      "image": "images/good/transistor_000079_0ff3deb2b98a.png",
+      "image_sha256": "0ffc5b13d5604ea9f470c1e4c2a0a1284d8797300439eda0691955bcf7d67548",
+      "label": 0,
+      "float_topk": 0.5470759868621826,
+      "quant_topk": 0.6921757459640503,
+      "patch_mean_abs_delta": 0.010770364664494991,
+      "patch_max_abs_delta": 0.30369850993156433
+    },
+    {
+      "image": "images/good/transistor_000080_94269fc27b8c.png",
+      "image_sha256": "a76b873ddacebb61831e40be7abdab260b763d64eb01354a08dd956047c22e16",
+      "label": 0,
+      "float_topk": 0.48644745349884033,
+      "quant_topk": 0.6907237768173218,
+      "patch_mean_abs_delta": 0.010723872110247612,
+      "patch_max_abs_delta": 0.31507667899131775
+    },
+    {
+      "image": "images/good/transistor_000081_de73f8a95315.png",
+      "image_sha256": "aea7cfc7418ebc1752a80a651b75e11242e67e31c7138db094c30b708d5696a2",
+      "label": 0,
+      "float_topk": 0.5246894359588623,
+      "quant_topk": 0.6733722686767578,
+      "patch_mean_abs_delta": 0.010571292601525784,
+      "patch_max_abs_delta": 0.3155686557292938
+    },
+    {
+      "image": "images/good/transistor_000082_f75e88c35d58.png",
+      "image_sha256": "535abfd7b623b60d4a60492c0cb0c08a732a9c36c35fa48a119cb601a9416e31",
+      "label": 0,
+      "float_topk": 0.44825875759124756,
+      "quant_topk": 0.6748086810112,
+      "patch_mean_abs_delta": 0.010628478601574898,
+      "patch_max_abs_delta": 0.3096197843551636
+    },
+    {
+      "image": "images/good/transistor_000083_b1a7485f4c97.png",
+      "image_sha256": "cd8e04bbf0392873f85723bcb62407cf6a203175095de61bf5088b1ea1591bb4",
+      "label": 0,
+      "float_topk": 0.5030115842819214,
+      "quant_topk": 0.6736242771148682,
+      "patch_mean_abs_delta": 0.010659896768629551,
+      "patch_max_abs_delta": 0.3185354173183441
+    },
+    {
+      "image": "images/good/transistor_000084_e9547d3055b5.png",
+      "image_sha256": "8d9ae5330c82dbc4619c5682ac35e86a988fb53ee49aab91c997a84d5e658b52",
+      "label": 0,
+      "float_topk": 0.5115658044815063,
+      "quant_topk": 0.6806092262268066,
+      "patch_mean_abs_delta": 0.010973981581628323,
+      "patch_max_abs_delta": 0.34407058358192444
+    },
+    {
+      "image": "images/good/transistor_000085_0682ad319371.png",
+      "image_sha256": "f7b1d058d2ba02b7f3a29491d68ed8521668877e133e388cdf7892161912853b",
+      "label": 0,
+      "float_topk": 0.4725115895271301,
+      "quant_topk": 0.6734703779220581,
+      "patch_mean_abs_delta": 0.010557254776358604,
+      "patch_max_abs_delta": 0.3218744397163391
+    },
+    {
+      "image": "images/good/transistor_000086_ccd2c8c09474.png",
+      "image_sha256": "f83ee83ea7e10cb557c876b85b72a96ff6eb849b5431464ab66a27851f600eb0",
+      "label": 0,
+      "float_topk": 0.4855080842971802,
+      "quant_topk": 0.6858642101287842,
+      "patch_mean_abs_delta": 0.010431340895593166,
+      "patch_max_abs_delta": 0.3232097923755646
+    },
+    {
+      "image": "images/good/transistor_000087_4fa6b600cee2.png",
+      "image_sha256": "cd572e48199e53d9ecf9ed9448320f88d295b2d381c99cf46b389548a83d594f",
+      "label": 0,
+      "float_topk": 0.48128166794776917,
+      "quant_topk": 0.6758168935775757,
+      "patch_mean_abs_delta": 0.010453850962221622,
+      "patch_max_abs_delta": 0.3059714734554291
+    },
+    {
+      "image": "images/good/transistor_000088_aff3bd1b3271.png",
+      "image_sha256": "3079dfa729562a2350499209493e71e430b483d8f739574c625da2899f6e4586",
+      "label": 0,
+      "float_topk": 0.4718363881111145,
+      "quant_topk": 0.6756375432014465,
+      "patch_mean_abs_delta": 0.010695258155465126,
+      "patch_max_abs_delta": 0.3270537257194519
+    },
+    {
+      "image": "images/good/transistor_000089_435b57a1f1ed.png",
+      "image_sha256": "be37dd71b80b0bebde9c8d520f550ee7642036397b70092dcbe767871282997a",
+      "label": 0,
+      "float_topk": 0.5034059882164001,
+      "quant_topk": 0.6628324389457703,
+      "patch_mean_abs_delta": 0.010924569331109524,
+      "patch_max_abs_delta": 0.32164040207862854
+    },
+    {
+      "image": "images/good/transistor_000090_3c9b55c47fba.png",
+      "image_sha256": "ead0a92bb3cb7106c0e31bb112957d3c0d4773e5b67af4cf4b8769e3310129aa",
+      "label": 0,
+      "float_topk": 0.4793316125869751,
+      "quant_topk": 0.7063248753547668,
+      "patch_mean_abs_delta": 0.010710767470300198,
+      "patch_max_abs_delta": 0.3292919993400574
+    },
+    {
+      "image": "images/good/transistor_000091_82c502cc5dd5.png",
+      "image_sha256": "70cc843b84260480d8be1ce3719d4e378d49dbe9036ba9a2df2be1553d1556f9",
+      "label": 0,
+      "float_topk": 0.4815402030944824,
+      "quant_topk": 0.6907522678375244,
+      "patch_mean_abs_delta": 0.010282277129590511,
+      "patch_max_abs_delta": 0.3260814845561981
+    },
+    {
+      "image": "images/good/transistor_000092_a1205b7f3222.png",
+      "image_sha256": "704940d5a257a6513c4f1230f0d9056a525a40473470484f483c1cee9486531d",
+      "label": 0,
+      "float_topk": 0.4532715678215027,
+      "quant_topk": 0.689254641532898,
+      "patch_mean_abs_delta": 0.010505924001336098,
+      "patch_max_abs_delta": 0.317912757396698
+    },
+    {
+      "image": "images/good/transistor_000093_f8f27aa561e8.png",
+      "image_sha256": "9acfbbede8654c8f00234df030c283b4ed0e4bd2c4dca84fd95bfb68e18c0727",
+      "label": 0,
+      "float_topk": 0.48697203397750854,
+      "quant_topk": 0.6832095384597778,
+      "patch_mean_abs_delta": 0.010508131235837936,
+      "patch_max_abs_delta": 0.3034095764160156
+    },
+    {
+      "image": "images/good/transistor_000094_21af8977af85.png",
+      "image_sha256": "7e0b63e86adb706e4e6783f1e3334e24f846f88b5c295b3340e48023a3b7fb01",
+      "label": 0,
+      "float_topk": 0.47050559520721436,
+      "quant_topk": 0.6888377666473389,
+      "patch_mean_abs_delta": 0.01055600494146347,
+      "patch_max_abs_delta": 0.30540239810943604
+    },
+    {
+      "image": "images/good/transistor_000095_002eca48e162.png",
+      "image_sha256": "26ec6e005dc7cb963cbc675cce173390e6638f324a8b68d618c53b9bd1eaa711",
+      "label": 0,
+      "float_topk": 0.42536410689353943,
+      "quant_topk": 0.6693388223648071,
+      "patch_mean_abs_delta": 0.010633451864123344,
+      "patch_max_abs_delta": 0.32536524534225464
+    },
+    {
+      "image": "images/good/transistor_000096_835104b89ccf.png",
+      "image_sha256": "b9da1b2b8b5acacd62fd2fc263f8a3df4e237301c721fd853af5ccf9c89aace6",
+      "label": 0,
+      "float_topk": 0.5234177112579346,
+      "quant_topk": 0.6858029365539551,
+      "patch_mean_abs_delta": 0.010509354993700981,
+      "patch_max_abs_delta": 0.3192988634109497
+    },
+    {
+      "image": "images/good/transistor_000097_6edc32560ea2.png",
+      "image_sha256": "88347b9f2b939a5db0ea5b890ba680f2d8a22715182e59cf6a5829550f48cccd",
+      "label": 0,
+      "float_topk": 0.4986909031867981,
+      "quant_topk": 0.6792182326316833,
+      "patch_mean_abs_delta": 0.010534027591347694,
+      "patch_max_abs_delta": 0.31176871061325073
+    },
+    {
+      "image": "images/good/transistor_000098_1c9aba809a7a.png",
+      "image_sha256": "027819a8a607caa97ad55ca31c229e01ccf4f943615aa5bf6a063e85f735b945",
+      "label": 0,
+      "float_topk": 0.4577774405479431,
+      "quant_topk": 0.663837194442749,
+      "patch_mean_abs_delta": 0.010501391254365444,
+      "patch_max_abs_delta": 0.3235761821269989
+    },
+    {
+      "image": "images/good/transistor_000099_a9fe8d2d47a1.png",
+      "image_sha256": "3b1f8bf3e449d359082ac3ceeb770eb647905c6ccfe373255937492b7f8dea0f",
+      "label": 0,
+      "float_topk": 0.4493340849876404,
+      "quant_topk": 0.6825385093688965,
+      "patch_mean_abs_delta": 0.010646769776940346,
+      "patch_max_abs_delta": 0.3287818133831024
+    },
+    {
+      "image": "images/misplaced/transistor_000010_7f74a59f3faf.png",
+      "image_sha256": "b7d47d2137763937c67bfd6a5d901185569fc8fcef765eef1180afeaa21bfe9b",
+      "label": 1,
+      "float_topk": 0.5150271058082581,
+      "quant_topk": 0.6370365619659424,
+      "patch_mean_abs_delta": 0.009899105876684189,
+      "patch_max_abs_delta": 0.2741767466068268
+    },
+    {
+      "image": "images/misplaced/transistor_000011_0f81fa0fb4c1.png",
+      "image_sha256": "3049e383e87af15652c1506cb44b937f4927fe5445e8b82031b7c509d6424d45",
+      "label": 1,
+      "float_topk": 0.5780428051948547,
+      "quant_topk": 0.6530308723449707,
+      "patch_mean_abs_delta": 0.010010615922510624,
+      "patch_max_abs_delta": 0.2614351511001587
+    },
+    {
+      "image": "images/misplaced/transistor_000012_3e15cbb95079.png",
+      "image_sha256": "4e8b14a007b29b9c1ba86f0855fd9bcc4e1990f838ed3c5451506ff658441172",
+      "label": 1,
+      "float_topk": 0.6598163843154907,
+      "quant_topk": 0.7907489538192749,
+      "patch_mean_abs_delta": 0.010884099639952183,
+      "patch_max_abs_delta": 0.30712753534317017
+    },
+    {
+      "image": "images/misplaced/transistor_000013_fc7d924d7baa.png",
+      "image_sha256": "d0eadf218aedd324cf2fb61fe6517982b458b411ecefaeb0b5b054f19b38a325",
+      "label": 1,
+      "float_topk": 0.5567549467086792,
+      "quant_topk": 0.7096091508865356,
+      "patch_mean_abs_delta": 0.01065510232001543,
+      "patch_max_abs_delta": 0.30588993430137634
+    },
+    {
+      "image": "images/misplaced/transistor_000014_77e1de8ddf28.png",
+      "image_sha256": "872f9bff9af0fa76befefd274200166a650be8292ebbb7f5cac43bb830f1e63f",
+      "label": 1,
+      "float_topk": 0.5907714366912842,
+      "quant_topk": 0.7183928489685059,
+      "patch_mean_abs_delta": 0.010662411339581013,
+      "patch_max_abs_delta": 0.31327977776527405
+    },
+    {
+      "image": "images/misplaced/transistor_000015_75853d459c8a.png",
+      "image_sha256": "8142526cd82e22631a61dc346cb5c49efc2c23826c881dfd70eb7dd8de6888da",
+      "label": 1,
+      "float_topk": 0.6757026314735413,
+      "quant_topk": 0.7956578731536865,
+      "patch_mean_abs_delta": 0.010791894048452377,
+      "patch_max_abs_delta": 0.33173903822898865
+    },
+    {
+      "image": "images/misplaced/transistor_000016_018a2ae6995d.png",
+      "image_sha256": "07e8c03cad2fbff7e634af72f6f6cc6fa08e8513325ed70739d692f14312ab7a",
+      "label": 1,
+      "float_topk": 0.7525255084037781,
+      "quant_topk": 0.8106338381767273,
+      "patch_mean_abs_delta": 0.01060472335666418,
+      "patch_max_abs_delta": 0.3397667706012726
+    },
+    {
+      "image": "images/misplaced/transistor_000017_c216d4fa6cdc.png",
+      "image_sha256": "ebfad347879d00dcdb662d042ac3c25a8c6be60569618ec7c02dc204606c753a",
+      "label": 1,
+      "float_topk": 0.5971185564994812,
+      "quant_topk": 0.7189809083938599,
+      "patch_mean_abs_delta": 0.010737817734479904,
+      "patch_max_abs_delta": 0.32118576765060425
+    },
+    {
+      "image": "images/misplaced/transistor_000018_f80ae6d1dbed.png",
+      "image_sha256": "0780c69ec56b521fa4b4edfd8998e9e07f6643c29fae91fea58cf91f657f95ca",
+      "label": 1,
+      "float_topk": 0.765178918838501,
+      "quant_topk": 0.8226441144943237,
+      "patch_mean_abs_delta": 0.010573044419288635,
+      "patch_max_abs_delta": 0.3173545300960541
+    },
+    {
+      "image": "images/misplaced/transistor_000019_913613fbb5e5.png",
+      "image_sha256": "1721bb660d6d7a226e84a533dadbc401e169d80c5193ea099846f94f1d75085d",
+      "label": 1,
+      "float_topk": 0.6229152083396912,
+      "quant_topk": 0.7635767459869385,
+      "patch_mean_abs_delta": 0.010414150543510914,
+      "patch_max_abs_delta": 0.3163022994995117
+    }
+  ]
+}

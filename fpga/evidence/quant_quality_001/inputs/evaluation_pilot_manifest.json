@@ -1,0 +1,446 @@
+{
+  "selection": "first sorted good and defect test PNG per category; exact selected float banks",
+  "specs": [
+    {
+      "category": "bottle",
+      "out_indices": [
+        2
+      ],
+      "patch_grid": 14,
+      "topk_fraction": 0.005,
+      "bank_source": "/home/shunya/codex-gpu-work/data/patchcore_publication_assets_001/banks/1f5e8a42b91d6a21fca1fe20e00fd0527915e6a94883e8b7d591183f91a72423.npy"
+    },
+    {
+      "category": "cable",
+      "out_indices": [
+        2
+      ],
+      "patch_grid": 14,
+      "topk_fraction": 0.05,
+      "bank_source": "/home/shunya/codex-gpu-work/data/patchcore_publication_assets_001/banks/9c18770cd7f411ef09e2436e8ebb80ba4d726658d17d630b3695246a677e45ca.npy"
+    },
+    {
+      "category": "capsule",
+      "out_indices": [
+        2
+      ],
+      "patch_grid": 14,
+      "topk_fraction": 0.02,
+      "bank_source": "/home/shunya/codex-gpu-work/data/patchcore_publication_assets_001/banks/c9e8f63f5757a05210285045ef28b1337a3502f5fbfd2c2068016b245a6edbe0.npy"
+    },
+    {
+      "category": "carpet",
+      "out_indices": [
+        2
+      ],
+      "patch_grid": 14,
+      "topk_fraction": 0.005,
+      "bank_source": "/home/shunya/codex-gpu-work/data/patchcore_publication_assets_001/banks/532bdf9b3c16fdafcb5ddbbfcede2dbe34fb312eabbbcd28bf7f4fd2539f3ce3.npy"
+    },
+    {
+      "category": "grid",
+      "out_indices": [
+        1,
+        2
+      ],
+      "patch_grid": 14,
+      "topk_fraction": 0.005,
+      "bank_source": "/home/shunya/codex-gpu-work/data/patchcore_publication_assets_001/banks/8ce88191e9af15211adc7d4ced1e1e76e9d7cf50a3e1f84659eb210472945763.npy"
+    },
+    {
+      "category": "hazelnut",
+      "out_indices": [
+        2
+      ],
+      "patch_grid": 14,
+      "topk_fraction": 0.005,
+      "bank_source": "/home/shunya/codex-gpu-work/data/patchcore_publication_assets_001/banks/da365eb115253e974f682e6cf507e211668c39d5393224dca172e1db39f2cca3.npy"
+    },
+    {
+      "category": "leather",
+      "out_indices": [
+        2
+      ],
+      "patch_grid": 14,
+      "topk_fraction": 0.005,
+      "bank_source": "/home/shunya/codex-gpu-work/data/patchcore_publication_assets_001/banks/ffc1a93d342a71cb5f6fdf3133ebc317b040634c107d956fad4e6931955c40e7.npy"
+    },
+    {
+      "category": "metal_nut",
+      "out_indices": [
+        2
+      ],
+      "patch_grid": 14,
+      "topk_fraction": 0.005,
+      "bank_source": "/home/shunya/codex-gpu-work/data/patchcore_publication_assets_001/banks/cd6e8fb5182ea3d7fd95222d35c0c268feab940ba36a88da14c1040fa80c2a54.npy"
+    },
+    {
+      "category": "pill",
+      "out_indices": [
+        1,
+        2
+      ],
+      "patch_grid": 14,
+      "topk_fraction": 0.01,
+      "bank_source": "/home/shunya/codex-gpu-work/data/patchcore_publication_assets_001/banks/6ed00d8946eb74dc37854f5ea4362e881215786582709f0bcbd2e6be2b93c562.npy"
+    },
+    {
+      "category": "screw",
+      "out_indices": [
+        2
+      ],
+      "patch_grid": 14,
+      "topk_fraction": 0.01,
+      "bank_source": "/home/shunya/codex-gpu-work/data/patchcore_publication_assets_001/banks/96e741707a8b026746096cb218b7e73a517c6e3f850066632a4bb0ef6516137d.npy"
+    },
+    {
+      "category": "tile",
+      "out_indices": [
+        2
+      ],
+      "patch_grid": 14,
+      "topk_fraction": 0.005,
+      "bank_source": "/home/shunya/codex-gpu-work/data/patchcore_publication_assets_001/banks/862690205aeb7848c1c7be3551e48e9d0e4198fd37bdf48e1d3430f5da7200e5.npy"
+    },
+    {
+      "category": "toothbrush",
+      "out_indices": [
+        1,
+        2
+      ],
+      "patch_grid": 14,
+      "topk_fraction": 0.05,
+      "bank_source": "/home/shunya/codex-gpu-work/data/patchcore_publication_assets_001/banks/acf15fb25b4dfe9fd55449f0eb5cb73d92ab814006fa4508918252e0bd1d76ed.npy"
+    },
+    {
+      "category": "transistor",
+      "out_indices": [
+        2
+      ],
+      "patch_grid": 14,
+      "topk_fraction": 0.01,
+      "bank_source": "/home/shunya/codex-gpu-work/data/patchcore_publication_assets_001/banks/4992fdca098941a6a765423dacf5d5f8eb910335073b599451999279b6bfc812.npy"
+    },
+    {
+      "category": "wood",
+      "out_indices": [
+        1,
+        2
+      ],
+      "patch_grid": 14,
+      "topk_fraction": 0.01,
+      "bank_source": "/home/shunya/codex-gpu-work/data/patchcore_publication_assets_001/banks/b790e7577ccf1a2fe9c5278cdb170000ce777082b649519899a1fd62fef7e960.npy"
+    },
+    {
+      "category": "zipper",
+      "out_indices": [
+        2
+      ],
+      "patch_grid": 14,
+      "topk_fraction": 0.005,
+      "bank_source": "/home/shunya/codex-gpu-work/data/patchcore_publication_assets_001/banks/77933c1a573d99c9f55ff16c636186d599be24b5c73ff17b11f597318234ad84.npy"
+    }
+  ],
+  "files": [
+    {
+      "type": "image",
+      "category": "bottle",
+      "label": 0,
+      "archive_path": "images/bottle/good/bottle_000042_ab41806460c9.png",
+      "sha256": "4931edb84fc75687f953199ec778641b0f71dd18cb2837d04a074cd5c4281dce"
+    },
+    {
+      "type": "image",
+      "category": "bottle",
+      "label": 1,
+      "archive_path": "images/bottle/broken_large/bottle_000022_daa334934d7e.png",
+      "sha256": "8be8fc2bc662f56698d016479dc36e0b7345d2d0c62a07769f3d424419dfa0b6"
+    },
+    {
+      "type": "bank",
+      "category": "bottle",
+      "archive_path": "banks/bottle.npy",
+      "sha256": "e71beb1f7acfae28ef541149a8dc107454c73c5f25f6f3aad379a9187ec37a01"
+    },
+    {
+      "type": "image",
+      "category": "cable",
+      "label": 0,
+      "archive_path": "images/cable/good/cable_000032_f2944589cd64.png",
+      "sha256": "11e5ffab934e01e13191b62bc5b7ebdc7f4e961c4ee823a1dbae7a67ed3e8bd7"
+    },
+    {
+      "type": "image",
+      "category": "cable",
+      "label": 1,
+      "archive_path": "images/cable/bent_wire/cable_000112_9273929fc82f.png",
+      "sha256": "0d38ca0cb4eaa64948252e669ecab5e214930742c76cf5a3360e3e311b991218"
+    },
+    {
+      "type": "bank",
+      "category": "cable",
+      "archive_path": "banks/cable.npy",
+      "sha256": "320315e22f3e79e74d8d7c61519f493355aad1a2faa356667c1d4ed2ba301c3e"
+    },
+    {
+      "type": "image",
+      "category": "capsule",
+      "label": 0,
+      "archive_path": "images/capsule/good/capsule_000067_468ce364979a.png",
+      "sha256": "89fec99f8f5955ef27042050409bfb35903e3de5599bacf2d568462992e77ced"
+    },
+    {
+      "type": "image",
+      "category": "capsule",
+      "label": 1,
+      "archive_path": "images/capsule/crack/capsule_000000_45875a72acaf.png",
+      "sha256": "f43c74e2d9744ff668ac186ebdf0893d50b54d9a79453bd8e66e1ae0029662e0"
+    },
+    {
+      "type": "bank",
+      "category": "capsule",
+      "archive_path": "banks/capsule.npy",
+      "sha256": "49d68b185c468ab538290be8508510311a5d084be793baef5815deb9ca645426"
+    },
+    {
+      "type": "image",
+      "category": "carpet",
+      "label": 0,
+      "archive_path": "images/carpet/good/carpet_000036_6732f467f316.png",
+      "sha256": "638a9a228edce710a2b64a1434addf6d25cad7cb94bd8bafacc1e5726e7d5311"
+    },
+    {
+      "type": "image",
+      "category": "carpet",
+      "label": 1,
+      "archive_path": "images/carpet/color/carpet_000000_e99820e33445.png",
+      "sha256": "d660e02994fc219f540b6a02618b6670ce7c4d70d707bd90978ba0b56d04719b"
+    },
+    {
+      "type": "bank",
+      "category": "carpet",
+      "archive_path": "banks/carpet.npy",
+      "sha256": "c114a2c195269416308bea3630b19eabc5f51f6d64589ea7653fe434280f8c5f"
+    },
+    {
+      "type": "image",
+      "category": "grid",
+      "label": 0,
+      "archive_path": "images/grid/good/grid_000034_a1c355da84eb.png",
+      "sha256": "680d16d8d8ab150aabb0a4823392d0e52b884ff6a461caded3e7e29f7f2aea34"
+    },
+    {
+      "type": "image",
+      "category": "grid",
+      "label": 1,
+      "archive_path": "images/grid/bent/grid_000055_5a78e12d05d8.png",
+      "sha256": "314e495afdf86b95af591be3db79577716695c5b1fae8736af7a1df22ea2b833"
+    },
+    {
+      "type": "bank",
+      "category": "grid",
+      "archive_path": "banks/grid.npy",
+      "sha256": "ee32f6900ddb907393f7d58b01c2a3c4b1658ac8f30efc1f88a4fdeaa2097f57"
+    },
+    {
+      "type": "image",
+      "category": "hazelnut",
+      "label": 0,
+      "archive_path": "images/hazelnut/good/hazelnut_000035_2802c8e04b8c.png",
+      "sha256": "7ea246d303b9cb626b39f522262f6a7c155311183873a3d2ea4474d1a7d38d48"
+    },
+    {
+      "type": "image",
+      "category": "hazelnut",
+      "label": 1,
+      "archive_path": "images/hazelnut/crack/hazelnut_000000_52689017cce1.png",
+      "sha256": "f665cadf214a877819b78892cd7c5517b4e29775a58d47e8c5987618c1eb375f"
+    },
+    {
+      "type": "bank",
+      "category": "hazelnut",
+      "archive_path": "banks/hazelnut.npy",
+      "sha256": "dbf83470a7a0a7028641f6318ba7d0e9a2648c2db6814d29d20ac920224e2df1"
+    },
+    {
+      "type": "image",
+      "category": "leather",
+      "label": 0,
+      "archive_path": "images/leather/good/leather_000056_dbd1c6df09c9.png",
+      "sha256": "59fd71e0d3f4c4ad18bf82a6899ffddcaab58854b7f46531c5ede600137f2d38"
+    },
+    {
+      "type": "image",
+      "category": "leather",
+      "label": 1,
+      "archive_path": "images/leather/color/leather_000019_8615774ca18f.png",
+      "sha256": "a0c13c4463aaf19c924f4c809de7b320ca49dcc1f2ffd8aba2b62f86a558c691"
+    },
+    {
+      "type": "bank",
+      "category": "leather",
+      "archive_path": "banks/leather.npy",
+      "sha256": "449d2d36927c4b4b83077daf4d36ae7421b95503e5a885fa58d561e447fb8a3e"
+    },
+    {
+      "type": "image",
+      "category": "metal_nut",
+      "label": 0,
+      "archive_path": "images/metal_nut/good/metal_nut_000068_38a436e96306.png",
+      "sha256": "9b11254e93e6a87f2553e1719ee78c4f7c7621132a7b4a2a6b50a14b5c694564"
+    },
+    {
+      "type": "image",
+      "category": "metal_nut",
+      "label": 1,
+      "archive_path": "images/metal_nut/bent/metal_nut_000090_2d4af4e111fc.png",
+      "sha256": "b05c34ebf0a87bc2c7641b049d22c2791fbafb946ff13af0de8acabdd20aa8a6"
+    },
+    {
+      "type": "bank",
+      "category": "metal_nut",
+      "archive_path": "banks/metal_nut.npy",
+      "sha256": "c032d62c2b0c620a6fc7bf8252af86cb3673d94acea6f839640234da974fc757"
+    },
+    {
+      "type": "image",
+      "category": "pill",
+      "label": 0,
+      "archive_path": "images/pill/good/pill_000075_7d9ac9a9aa6f.png",
+      "sha256": "cd6b28391c89582c3d5312f104b2dab62a4d74065237de4b83744131d651ad12"
+    },
+    {
+      "type": "image",
+      "category": "pill",
+      "label": 1,
+      "archive_path": "images/pill/color/pill_000026_5e0fe266afb5.png",
+      "sha256": "5944d0e744f524412c10c58e98dc6812cef180b8c1d8a0e80d92d8c6f4b3253e"
+    },
+    {
+      "type": "bank",
+      "category": "pill",
+      "archive_path": "banks/pill.npy",
+      "sha256": "3391ff94a84b44e3fb8075451cf0f3d7b6470cdaafa12d446a152f00373636fc"
+    },
+    {
+      "type": "image",
+      "category": "screw",
+      "label": 0,
+      "archive_path": "images/screw/good/screw_000072_aff8e516b539.png",
+      "sha256": "289968148aa884e92bb6d4702de1ca946ef7a97ed7b5fe62849285a99ce8777f"
+    },
+    {
+      "type": "image",
+      "category": "screw",
+      "label": 1,
+      "archive_path": "images/screw/manipulated_front/screw_000048_336ea0760d3b.png",
+      "sha256": "409692b9a6417df414857b227fcfa8998bfb0e803f948fd90a0df322ddf48c0b"
+    },
+    {
+      "type": "bank",
+      "category": "screw",
+      "archive_path": "banks/screw.npy",
+      "sha256": "9b6cf515a7be3fd454dd5957ecdfafd50d95b834d0d6a6729094d154b04d5283"
+    },
+    {
+      "type": "image",
+      "category": "tile",
+      "label": 0,
+      "archive_path": "images/tile/good/tile_000032_774fb05ecea2.png",
+      "sha256": "0a4aebba611f162aafc91d7e250303521a7c6bea471b6af17bf4242b074e5d5b"
+    },
+    {
+      "type": "image",
+      "category": "tile",
+      "label": 1,
+      "archive_path": "images/tile/crack/tile_000000_2737ac454aae.png",
+      "sha256": "0efad0f1c1fca04f85a456fd0a7fddf78d36ce690ada8982b12c33fcd99291ae"
+    },
+    {
+      "type": "bank",
+      "category": "tile",
+      "archive_path": "banks/tile.npy",
+      "sha256": "d98b50cac4f6dc634eabcc2174246dfe7b1fccae6fa492de54015bd1823c0e81"
+    },
+    {
+      "type": "image",
+      "category": "toothbrush",
+      "label": 0,
+      "archive_path": "images/toothbrush/good/toothbrush_000030_7f4190207812.png",
+      "sha256": "89f04b5258ee3602dffeed4322fdd4064e7c0e07b749ce75557c428a1ae6527f"
+    },
+    {
+      "type": "image",
+      "category": "toothbrush",
+      "label": 1,
+      "archive_path": "images/toothbrush/defective/toothbrush_000000_de2278322791.png",
+      "sha256": "302e006317f07eec99266bd18d1a8947d869d956be4a96a7f972b315c2e6d434"
+    },
+    {
+      "type": "bank",
+      "category": "toothbrush",
+      "archive_path": "banks/toothbrush.npy",
+      "sha256": "d294a5cf8623a9dc28b54dd4bb7196897df04157c9ab6d21a97a47594d329f28"
+    },
+    {
+      "type": "image",
+      "category": "transistor",
+      "label": 0,
+      "archive_path": "images/transistor/good/transistor_000040_6d216caa3d94.png",
+      "sha256": "26a5f0c48f4725e17297622d2a3c01aec7fd107a9d5d0214e138878dee39ff31"
+    },
+    {
+      "type": "image",
+      "category": "transistor",
+      "label": 1,
+      "archive_path": "images/transistor/bent_lead/transistor_000020_c14665420fe8.png",
+      "sha256": "19baaf8db216b6de29f81c07950e4c07d1c170574f0f8fda2208e32b8b73657b"
+    },
+    {
+      "type": "bank",
+      "category": "transistor",
+      "archive_path": "banks/transistor.npy",
+      "sha256": "f3dd80e4560ff8bd1d2aa8df37bff8480b261ced6a6e21775fcddb26f4a4a17b"
+    },
+    {
+      "type": "image",
+      "category": "wood",
+      "label": 0,
+      "archive_path": "images/wood/good/wood_000039_eb8e9a0df4d9.png",
+      "sha256": "e2c4fc7a80356d216240e401ee93606d80d39203d05362ff039f81f501dea68c"
+    },
+    {
+      "type": "image",
+      "category": "wood",
+      "label": 1,
+      "archive_path": "images/wood/color/wood_000000_8e82209afc57.png",
+      "sha256": "ac20efe8969c48617174978d3455ac71d594bdd1b1f66542de7ccb782bb0484b"
+    },
+    {
+      "type": "bank",
+      "category": "wood",
+      "archive_path": "banks/wood.npy",
+      "sha256": "efc3dfd7ebe88db14b5c1af6d405b6108f7bd7a5fba23cec878327996494781b"
+    },
+    {
+      "type": "image",
+      "category": "zipper",
+      "label": 0,
+      "archive_path": "images/zipper/good/zipper_000086_e5ea118e69d8.png",
+      "sha256": "abb156dc908fe850719f17489101c9e033046bf2273bd866501310ef1e706e17"
+    },
+    {
+      "type": "image",
+      "category": "zipper",
+      "label": 1,
+      "archive_path": "images/zipper/broken_teeth/zipper_000000_2c48c026e597.png",
+      "sha256": "96db9d380f685d0dfaa11ce66733bf40fec8fa76e2dd4fbf564ff9da76b01ba7"
+    },
+    {
+      "type": "bank",
+      "category": "zipper",
+      "archive_path": "banks/zipper.npy",
+      "sha256": "aa05881b056c392d51001cf9ecede003ab6889e5300dc00e73b4e096e1882fde"
+    }
+  ]
+}

@@ -1,0 +1,1076 @@
+{
+  "category": "tile",
+  "scope": "all materialized test images, selected K=3000 float bank, 20pc-quantized CNN, unchanged frozen threshold",
+  "bank_raw_sha256": "80b250612a04d02bcd58ce1483dca094350718ff942689e1d91f47b28d9ba120",
+  "threshold": 0.561533,
+  "image_count": 117,
+  "good_count": 33,
+  "defect_count": 84,
+  "float_quality": {
+    "image_auroc": 0.9992784992784993,
+    "good_pass_rate": 0.9696969696969697,
+    "false_pass_rate_defect": 0.023809523809523808
+  },
+  "quant_quality": {
+    "image_auroc": 1.0,
+    "good_pass_rate": 0.0,
+    "false_pass_rate_defect": 0.0
+  },
+  "score_mean_abs_delta": 0.07074106885836674,
+  "decision_disagreements": 34,
+  "rows": [
+    {
+      "image": "images/crack/tile_000000_2737ac454aae.png",
+      "image_sha256": "0efad0f1c1fca04f85a456fd0a7fddf78d36ce690ada8982b12c33fcd99291ae",
+      "label": 1,
+      "float_topk": 0.7684755325317383,
+      "quant_topk": 0.8039352297782898,
+      "patch_mean_abs_delta": 0.009111931547522545,
+      "patch_max_abs_delta": 0.2346736490726471
+    },
+    {
+      "image": "images/crack/tile_000001_4ed4829a16ce.png",
+      "image_sha256": "4fe1038c0011d7a07aa41a7c864a1e7b25b7ca7f70aa47f3fa383b69be1c4d1c",
+      "label": 1,
+      "float_topk": 0.7384652495384216,
+      "quant_topk": 0.7851616144180298,
+      "patch_mean_abs_delta": 0.009450816549360752,
+      "patch_max_abs_delta": 0.23360644280910492
+    },
+    {
+      "image": "images/crack/tile_000002_d3cf85b63dce.png",
+      "image_sha256": "015c919c9a9d6a0fa4bab3dfe68028802a5bd6aad7e3f58ed899ae94bc1b2d96",
+      "label": 1,
+      "float_topk": 0.7593717575073242,
+      "quant_topk": 0.7773568034172058,
+      "patch_mean_abs_delta": 0.009649833664298058,
+      "patch_max_abs_delta": 0.24402114748954773
+    },
+    {
+      "image": "images/crack/tile_000003_d564e3378a6c.png",
+      "image_sha256": "521fcd4e77248de4732e42306d75d2ff884940d7e1d23209413a641025e8e134",
+      "label": 1,
+      "float_topk": 0.6899451017379761,
+      "quant_topk": 0.7359292507171631,
+      "patch_mean_abs_delta": 0.009734061546623707,
+      "patch_max_abs_delta": 0.23390604555606842
+    },
+    {
+      "image": "images/crack/tile_000004_0df72c405151.png",
+      "image_sha256": "5e2db8741f16499ea08d8b2ac9c8fe17f691ba7960d71dc28e1cd4ef512b871d",
+      "label": 1,
+      "float_topk": 0.7662767171859741,
+      "quant_topk": 0.7905982732772827,
+      "patch_mean_abs_delta": 0.009547557681798935,
+      "patch_max_abs_delta": 0.24852684140205383
+    },
+    {
+      "image": "images/crack/tile_000005_386f0c2373b0.png",
+      "image_sha256": "98fa27ef9c36807f38f710b7cc93499a844b61dfda21acf34684347ca2232b87",
+      "label": 1,
+      "float_topk": 0.7651395201683044,
+      "quant_topk": 0.7836811542510986,
+      "patch_mean_abs_delta": 0.009406176395714283,
+      "patch_max_abs_delta": 0.23605258762836456
+    },
+    {
+      "image": "images/crack/tile_000006_800f5a98d716.png",
+      "image_sha256": "5a51d0476496ea3cf56166da8137e51b45a3ebd788a96401daa853e1dd7e4f30",
+      "label": 1,
+      "float_topk": 0.7353744506835938,
+      "quant_topk": 0.767738938331604,
+      "patch_mean_abs_delta": 0.009477213956415653,
+      "patch_max_abs_delta": 0.23501244187355042
+    },
+    {
+      "image": "images/crack/tile_000007_8458b5052880.png",
+      "image_sha256": "c96b17807b2506309ec2257b3b7ed320941ec07c6bc14a911630f5e1dabf2880",
+      "label": 1,
+      "float_topk": 0.7739501595497131,
+      "quant_topk": 0.7992015480995178,
+      "patch_mean_abs_delta": 0.00911483634263277,
+      "patch_max_abs_delta": 0.22043690085411072
+    },
+    {
+      "image": "images/crack/tile_000008_9f2165d4be10.png",
+      "image_sha256": "3ed7c79f8bda9139b86fbb3fd20e2826f9859d28267e6daf2cac8c30d49e2a0c",
+      "label": 1,
+      "float_topk": 0.7376044392585754,
+      "quant_topk": 0.7602797746658325,
+      "patch_mean_abs_delta": 0.009355365298688412,
+      "patch_max_abs_delta": 0.22197575867176056
+    },
+    {
+      "image": "images/crack/tile_000009_d1753e0e30af.png",
+      "image_sha256": "ba0f702483fefb7d6946e280fcb812265519f1ef629dff0e2d944e9b93132179",
+      "label": 1,
+      "float_topk": 0.722687840461731,
+      "quant_topk": 0.7464249730110168,
+      "patch_mean_abs_delta": 0.009387793950736523,
+      "patch_max_abs_delta": 0.23422406613826752
+    },
+    {
+      "image": "images/crack/tile_000010_ac1ebb78152f.png",
+      "image_sha256": "7d114f1c937501b68ee3f5a8b12868905518fa8babbc1d151e2baa113338f1ec",
+      "label": 1,
+      "float_topk": 0.7169846296310425,
+      "quant_topk": 0.7682113647460938,
+      "patch_mean_abs_delta": 0.009369694627821445,
+      "patch_max_abs_delta": 0.22374549508094788
+    },
+    {
+      "image": "images/crack/tile_000011_6ee384393adb.png",
+      "image_sha256": "0b5e3e10640e7cb958ed70bf89d69b5200adccb5cb013b847a3e46f5e15ef916",
+      "label": 1,
+      "float_topk": 0.7846670746803284,
+      "quant_topk": 0.8104116916656494,
+      "patch_mean_abs_delta": 0.009382924064993858,
+      "patch_max_abs_delta": 0.2171223908662796
+    },
+    {
+      "image": "images/crack/tile_000012_3a3581048262.png",
+      "image_sha256": "cfa86588ab151edbd6d6b7a352dde40d39a256590f765c23fd1c7ae5fd775ab3",
+      "label": 1,
+      "float_topk": 0.7402146458625793,
+      "quant_topk": 0.7691605687141418,
+      "patch_mean_abs_delta": 0.009185463190078735,
+      "patch_max_abs_delta": 0.23435185849666595
+    },
+    {
+      "image": "images/crack/tile_000013_0724c77c2547.png",
+      "image_sha256": "72f075685ef8cb2f075a34839d9eef788d1117ab7ccd820ba50c7e6395bb2ec4",
+      "label": 1,
+      "float_topk": 0.7698425650596619,
+      "quant_topk": 0.7891085147857666,
+      "patch_mean_abs_delta": 0.009233676828444004,
+      "patch_max_abs_delta": 0.2318592071533203
+    },
+    {
+      "image": "images/crack/tile_000014_5c37b2dc8b3a.png",
+      "image_sha256": "a4c2c5f6c146e7446cdf64128077c8a6ca4f22979163bb423681a3d29d8f9c3e",
+      "label": 1,
+      "float_topk": 0.8056161999702454,
+      "quant_topk": 0.8155051469802856,
+      "patch_mean_abs_delta": 0.009487884119153023,
+      "patch_max_abs_delta": 0.2619101405143738
+    },
+    {
+      "image": "images/crack/tile_000015_de8a7513dafb.png",
+      "image_sha256": "b4f169a178c5b547bfa282f272bce29986f25c78477f09783081e678b585fb41",
+      "label": 1,
+      "float_topk": 0.7397260665893555,
+      "quant_topk": 0.7787781357765198,
+      "patch_mean_abs_delta": 0.0095767080783844,
+      "patch_max_abs_delta": 0.24358080327510834
+    },
+    {
+      "image": "images/crack/tile_000016_ceb008713e95.png",
+      "image_sha256": "24d08893b48da331b4236c562c833a93596b5372318df567a3882440d2432ff6",
+      "label": 1,
+      "float_topk": 0.7467900514602661,
+      "quant_topk": 0.7772901058197021,
+      "patch_mean_abs_delta": 0.009084845893085003,
+      "patch_max_abs_delta": 0.22421056032180786
+    },
+    {
+      "image": "images/glue_strip/tile_000081_64ec81152a9c.png",
+      "image_sha256": "91231d7f16d48b5cd457c3677bed8d2668cdffd11dba7148fed9b72e7eff03d2",
+      "label": 1,
+      "float_topk": 0.6772239804267883,
+      "quant_topk": 0.7470540404319763,
+      "patch_mean_abs_delta": 0.00974497850984335,
+      "patch_max_abs_delta": 0.23498186469078064
+    },
+    {
+      "image": "images/glue_strip/tile_000082_4500b512de4f.png",
+      "image_sha256": "40949c2a00063e102f8ac7d2947e1cfce923a37f90437b1d92870e19e8f03b32",
+      "label": 1,
+      "float_topk": 0.7141405940055847,
+      "quant_topk": 0.7798831462860107,
+      "patch_mean_abs_delta": 0.009368859231472015,
+      "patch_max_abs_delta": 0.2338699996471405
+    },
+    {
+      "image": "images/glue_strip/tile_000083_5de5a927f3a4.png",
+      "image_sha256": "879944f818b5b816eae755d3848f0498297a1905440f89f9b946d87d3a6607e7",
+      "label": 1,
+      "float_topk": 0.7777493000030518,
+      "quant_topk": 0.8056579828262329,
+      "patch_mean_abs_delta": 0.009576214477419853,
+      "patch_max_abs_delta": 0.24651554226875305
+    },
+    {
+      "image": "images/glue_strip/tile_000084_ca9a29237f98.png",
+      "image_sha256": "3da7c057f8dbf6e30822fd1bb32dab00024b1e3d3a085bcf4a91d7d94024b3e1",
+      "label": 1,
+      "float_topk": 0.6965001225471497,
+      "quant_topk": 0.7627235651016235,
+      "patch_mean_abs_delta": 0.010142821818590164,
+      "patch_max_abs_delta": 0.2516995966434479
+    },
+    {
+      "image": "images/glue_strip/tile_000085_8ca8b516e1b3.png",
+      "image_sha256": "0cad96c3b0126e504fee9f1220738d52a7d29cb1f10ed19da5781482dc03b637",
+      "label": 1,
+      "float_topk": 0.7145211100578308,
+      "quant_topk": 0.7555156350135803,
+      "patch_mean_abs_delta": 0.009644494391977787,
+      "patch_max_abs_delta": 0.2517433762550354
+    },
+    {
+      "image": "images/glue_strip/tile_000086_9737648be029.png",
+      "image_sha256": "a35274d0adff86ac51774cc6b1522299f17546b7d245cef3cbb34c4339ee3c54",
+      "label": 1,
+      "float_topk": 0.739504337310791,
+      "quant_topk": 0.7868503928184509,
+      "patch_mean_abs_delta": 0.009880496188998222,
+      "patch_max_abs_delta": 0.24745391309261322
+    },
+    {
+      "image": "images/glue_strip/tile_000087_cff7c5f75446.png",
+      "image_sha256": "3ca866ccc49889c451d52acf13b622a4b73048e0eaa39263c8c872784fa36054",
+      "label": 1,
+      "float_topk": 0.7740737199783325,
+      "quant_topk": 0.8224649429321289,
+      "patch_mean_abs_delta": 0.009807261638343334,
+      "patch_max_abs_delta": 0.25533297657966614
+    },
+    {
+      "image": "images/glue_strip/tile_000088_a818aa2ef953.png",
+      "image_sha256": "11929bbe69260aef87e4e06c2b0c0e33892006f7d0b74f2d1eb871b8ff0e81b4",
+      "label": 1,
+      "float_topk": 0.7164970636367798,
+      "quant_topk": 0.7619719505310059,
+      "patch_mean_abs_delta": 0.009787225164473057,
+      "patch_max_abs_delta": 0.2437085211277008
+    },
+    {
+      "image": "images/glue_strip/tile_000089_244aee89811f.png",
+      "image_sha256": "dcf53226643edb5717bd760363be9b9269d96d109b5aa6758691a2572d24df58",
+      "label": 1,
+      "float_topk": 0.7336007952690125,
+      "quant_topk": 0.748273491859436,
+      "patch_mean_abs_delta": 0.009778697043657303,
+      "patch_max_abs_delta": 0.24307598173618317
+    },
+    {
+      "image": "images/glue_strip/tile_000090_3fd241a43d7b.png",
+      "image_sha256": "2102d8a1366956c9aa08e61e1f6ab6aa624238779bab6567d62f90cb88d576b9",
+      "label": 1,
+      "float_topk": 0.7549365758895874,
+      "quant_topk": 0.7896688580513,
+      "patch_mean_abs_delta": 0.009496768936514854,
+      "patch_max_abs_delta": 0.2477056384086609
+    },
+    {
+      "image": "images/glue_strip/tile_000091_a34e41e9aefa.png",
+      "image_sha256": "4c0dbf9d3a19352cf2baeb4acfbda98e1116f39a120ec3ae0d76247a6134e566",
+      "label": 1,
+      "float_topk": 0.6858623027801514,
+      "quant_topk": 0.755943238735199,
+      "patch_mean_abs_delta": 0.00955961924046278,
+      "patch_max_abs_delta": 0.23151302337646484
+    },
+    {
+      "image": "images/glue_strip/tile_000092_78c9bcccb79a.png",
+      "image_sha256": "a510bd6fd29a18cae875adcd1b6b4e4f909fbd0e5310fcbc14b4f73e10c34d8f",
+      "label": 1,
+      "float_topk": 0.7426526546478271,
+      "quant_topk": 0.7902361750602722,
+      "patch_mean_abs_delta": 0.009528713300824165,
+      "patch_max_abs_delta": 0.23778082430362701
+    },
+    {
+      "image": "images/glue_strip/tile_000093_5ad9bd44449c.png",
+      "image_sha256": "020eebbebe18ac20671bdcdd7ca9a7e1337cf1e4de3e175ef1efa5914254f5f0",
+      "label": 1,
+      "float_topk": 0.7097405195236206,
+      "quant_topk": 0.7942452430725098,
+      "patch_mean_abs_delta": 0.009449582546949387,
+      "patch_max_abs_delta": 0.22584600746631622
+    },
+    {
+      "image": "images/glue_strip/tile_000094_8b8336c69ff2.png",
+      "image_sha256": "ad123688a8c1f75fae19db60df0fdef46878923ac07203fcd5da142566753329",
+      "label": 1,
+      "float_topk": 0.7163183093070984,
+      "quant_topk": 0.7587114572525024,
+      "patch_mean_abs_delta": 0.00969468243420124,
+      "patch_max_abs_delta": 0.23421627283096313
+    },
+    {
+      "image": "images/glue_strip/tile_000095_7dc06422896e.png",
+      "image_sha256": "8e282ca590d1fa44e79b6387040e91312b540f63af1dd77702a119995948a623",
+      "label": 1,
+      "float_topk": 0.7703853845596313,
+      "quant_topk": 0.795864999294281,
+      "patch_mean_abs_delta": 0.009623260237276554,
+      "patch_max_abs_delta": 0.23954936861991882
+    },
+    {
+      "image": "images/glue_strip/tile_000096_43d90b48aae4.png",
+      "image_sha256": "f831b86d97d46063e1acc81b47bae0859e197a6d242670336559d6f91729d698",
+      "label": 1,
+      "float_topk": 0.7546373009681702,
+      "quant_topk": 0.7828706502914429,
+      "patch_mean_abs_delta": 0.009811658412218094,
+      "patch_max_abs_delta": 0.23750987648963928
+    },
+    {
+      "image": "images/glue_strip/tile_000097_27b01b6dfbd3.png",
+      "image_sha256": "affc1672491b62c68c1d374b5a8e59ac78313641055c78f161039122dd193232",
+      "label": 1,
+      "float_topk": 0.7414596080780029,
+      "quant_topk": 0.7800987958908081,
+      "patch_mean_abs_delta": 0.009560399688780308,
+      "patch_max_abs_delta": 0.24828436970710754
+    },
+    {
+      "image": "images/glue_strip/tile_000098_790be4ff8b25.png",
+      "image_sha256": "b9409ba4a17f08dacdae6c688a2f4c769e7d4eac0d6fba8d108ee3499a71b358",
+      "label": 1,
+      "float_topk": 0.7441433072090149,
+      "quant_topk": 0.7868837118148804,
+      "patch_mean_abs_delta": 0.009388875216245651,
+      "patch_max_abs_delta": 0.22019411623477936
+    },
+    {
+      "image": "images/good/tile_000032_774fb05ecea2.png",
+      "image_sha256": "0a4aebba611f162aafc91d7e250303521a7c6bea471b6af17bf4242b074e5d5b",
+      "label": 0,
+      "float_topk": 0.5063048005104065,
+      "quant_topk": 0.6232947707176208,
+      "patch_mean_abs_delta": 0.009713203646242619,
+      "patch_max_abs_delta": 0.2207750678062439
+    },
+    {
+      "image": "images/good/tile_000033_7b4061dc55db.png",
+      "image_sha256": "3c8a5c2170c954a2b85dbdf3c07878ece66ae6602caa66c2518eb0979a1c0073",
+      "label": 0,
+      "float_topk": 0.5198794603347778,
+      "quant_topk": 0.6109772324562073,
+      "patch_mean_abs_delta": 0.009368897415697575,
+      "patch_max_abs_delta": 0.21061529219150543
+    },
+    {
+      "image": "images/good/tile_000034_7eef4fa2a07e.png",
+      "image_sha256": "40569ba6119d0908760111e9fe64038badf3c23bd77ff36b77c2611a58d1088a",
+      "label": 0,
+      "float_topk": 0.5249577164649963,
+      "quant_topk": 0.6048837304115295,
+      "patch_mean_abs_delta": 0.009603409096598625,
+      "patch_max_abs_delta": 0.23394693434238434
+    },
+    {
+      "image": "images/good/tile_000035_ecfe695fae63.png",
+      "image_sha256": "9cc83e4402f8534f26116945c6047819d21a31fa64a782edaae6787aad4347a3",
+      "label": 0,
+      "float_topk": 0.4940575063228607,
+      "quant_topk": 0.6022506356239319,
+      "patch_mean_abs_delta": 0.009586481377482414,
+      "patch_max_abs_delta": 0.22562465071678162
+    },
+    {
+      "image": "images/good/tile_000036_2a3c609debc9.png",
+      "image_sha256": "9db9c73a34cfe6d416046f873e3dc1b415f5b5e854b12c2d48fbcb154fcded9b",
+      "label": 0,
+      "float_topk": 0.5110805034637451,
+      "quant_topk": 0.5998497009277344,
+      "patch_mean_abs_delta": 0.00944097712635994,
+      "patch_max_abs_delta": 0.22387823462486267
+    },
+    {
+      "image": "images/good/tile_000037_832171dccc4b.png",
+      "image_sha256": "cd323a1d963fa8883c5e6c71f92be190585b9df381f288d68368f2f74d20749c",
+      "label": 0,
+      "float_topk": 0.5233288407325745,
+      "quant_topk": 0.6203848123550415,
+      "patch_mean_abs_delta": 0.009771543554961681,
+      "patch_max_abs_delta": 0.22622312605381012
+    },
+    {
+      "image": "images/good/tile_000038_c82259f493bb.png",
+      "image_sha256": "4acbed8f655f893213ba3880a81117422f39f5b26f02275a3ffaf44cd07d0ccd",
+      "label": 0,
+      "float_topk": 0.5020348429679871,
+      "quant_topk": 0.6147567629814148,
+      "patch_mean_abs_delta": 0.009668865241110325,
+      "patch_max_abs_delta": 0.21674460172653198
+    },
+    {
+      "image": "images/good/tile_000039_4f5e0c2949d0.png",
+      "image_sha256": "5d8b0ad16f61742ce09ae624e32a6657bb7ff531532d3f4073e71e42b3df7fe7",
+      "label": 0,
+      "float_topk": 0.48113733530044556,
+      "quant_topk": 0.6154009103775024,
+      "patch_mean_abs_delta": 0.009677999652922153,
+      "patch_max_abs_delta": 0.24313604831695557
+    },
+    {
+      "image": "images/good/tile_000040_34d74e935dd5.png",
+      "image_sha256": "2f3fbe2b013f0a3e5a64535a46ac70da984c020ad30854c963331afaac6ee18e",
+      "label": 0,
+      "float_topk": 0.49398401379585266,
+      "quant_topk": 0.6063400506973267,
+      "patch_mean_abs_delta": 0.009570064954459667,
+      "patch_max_abs_delta": 0.222706601023674
+    },
+    {
+      "image": "images/good/tile_000041_db8c22f7cb30.png",
+      "image_sha256": "d678ab703e5835f75599f86c885dfe79ffecbd645eadcd0a8261703f5d76c37e",
+      "label": 0,
+      "float_topk": 0.5131204128265381,
+      "quant_topk": 0.6147487759590149,
+      "patch_mean_abs_delta": 0.009762649424374104,
+      "patch_max_abs_delta": 0.24508249759674072
+    },
+    {
+      "image": "images/good/tile_000042_11f42e4fda7c.png",
+      "image_sha256": "e61f4fcf7b6eb25ebe3fe7adc71ba1a177abf3b7e1700913ecef7660b471c4ca",
+      "label": 0,
+      "float_topk": 0.49227988719940186,
+      "quant_topk": 0.6279044151306152,
+      "patch_mean_abs_delta": 0.009636190719902515,
+      "patch_max_abs_delta": 0.22807545959949493
+    },
+    {
+      "image": "images/good/tile_000043_042a97e5b5d5.png",
+      "image_sha256": "94d070e20fe2c53042a8b09b3f8ce8db08f587be0e005184b246ccdc5dab9c90",
+      "label": 0,
+      "float_topk": 0.4990709722042084,
+      "quant_topk": 0.6074309945106506,
+      "patch_mean_abs_delta": 0.009585782885551453,
+      "patch_max_abs_delta": 0.21882057189941406
+    },
+    {
+      "image": "images/good/tile_000044_389a71c8bb22.png",
+      "image_sha256": "3341d350c1f8fb6e451d10f706f97f57a2b4b3dee03b1fea141d5ad1f85f9a31",
+      "label": 0,
+      "float_topk": 0.5041516423225403,
+      "quant_topk": 0.6099903583526611,
+      "patch_mean_abs_delta": 0.009760268032550812,
+      "patch_max_abs_delta": 0.22886504232883453
+    },
+    {
+      "image": "images/good/tile_000045_baefcecf14d6.png",
+      "image_sha256": "e74a88accf298669fc843ec319841e5bcb35c14286d9d49c28d210a991ab8d26",
+      "label": 0,
+      "float_topk": 0.5616377592086792,
+      "quant_topk": 0.6131801605224609,
+      "patch_mean_abs_delta": 0.009562340565025806,
+      "patch_max_abs_delta": 0.2151467353105545
+    },
+    {
+      "image": "images/good/tile_000046_7ec3a631e158.png",
+      "image_sha256": "b97eb280d8ac90e326269f34ed6ecb9e721174dfc519a0d6e9f8fda1bfbd9848",
+      "label": 0,
+      "float_topk": 0.5247365236282349,
+      "quant_topk": 0.6015708446502686,
+      "patch_mean_abs_delta": 0.009617971256375313,
+      "patch_max_abs_delta": 0.2160242646932602
+    },
+    {
+      "image": "images/good/tile_000047_b7f79e1893d2.png",
+      "image_sha256": "55f0ccb961dbb52f422d9da1cef7c1159690cac0d8e0aae873b4612f2d9b16fa",
+      "label": 0,
+      "float_topk": 0.5063230395317078,
+      "quant_topk": 0.6228018999099731,
+      "patch_mean_abs_delta": 0.009529194794595242,
+      "patch_max_abs_delta": 0.2220696359872818
+    },
+    {
+      "image": "images/good/tile_000048_dbe5720dd023.png",
+      "image_sha256": "0d62bb47b374851bc442f1829b1c1fa6b318b86b8e74ee3ec2ed177d8219a30b",
+      "label": 0,
+      "float_topk": 0.5414860844612122,
+      "quant_topk": 0.6130793690681458,
+      "patch_mean_abs_delta": 0.009183584712445736,
+      "patch_max_abs_delta": 0.20977623760700226
+    },
+    {
+      "image": "images/good/tile_000049_7752b5646bd2.png",
+      "image_sha256": "da7582f841d9428d3b75e32cd060cfc264d4ba438a34763d87b201c75137074b",
+      "label": 0,
+      "float_topk": 0.5247901678085327,
+      "quant_topk": 0.6293472647666931,
+      "patch_mean_abs_delta": 0.009622473269701004,
+      "patch_max_abs_delta": 0.22494491934776306
+    },
+    {
+      "image": "images/good/tile_000050_36efb073ba5a.png",
+      "image_sha256": "53ddc9f150821e6c60b16aaefd0da4647357c015dbbd8f274151b533a5d052c0",
+      "label": 0,
+      "float_topk": 0.5160292983055115,
+      "quant_topk": 0.6152089834213257,
+      "patch_mean_abs_delta": 0.009556122124195099,
+      "patch_max_abs_delta": 0.2503620684146881
+    },
+    {
+      "image": "images/good/tile_000051_50c5eeba3de6.png",
+      "image_sha256": "e2a6a32ed6439dcfd8881a5a82036c21638968eb1ca84138024a39dfc0761ce6",
+      "label": 0,
+      "float_topk": 0.5445365905761719,
+      "quant_topk": 0.614142119884491,
+      "patch_mean_abs_delta": 0.009804973378777504,
+      "patch_max_abs_delta": 0.23807385563850403
+    },
+    {
+      "image": "images/good/tile_000052_45aa44c28cd6.png",
+      "image_sha256": "6124c88a2570ed5419ecfb7bf2c627487546f962616b61b4edee2fbc36cd5ecf",
+      "label": 0,
+      "float_topk": 0.49342942237854004,
+      "quant_topk": 0.615402340888977,
+      "patch_mean_abs_delta": 0.009486365132033825,
+      "patch_max_abs_delta": 0.2215549796819687
+    },
+    {
+      "image": "images/good/tile_000053_ff73cfebf340.png",
+      "image_sha256": "5714121e8fa9cec5646161290e1394519083ee6ccf0b5c32ac54e3ce1606d684",
+      "label": 0,
+      "float_topk": 0.5083155632019043,
+      "quant_topk": 0.6080923080444336,
+      "patch_mean_abs_delta": 0.009697823785245419,
+      "patch_max_abs_delta": 0.22178010642528534
+    },
+    {
+      "image": "images/good/tile_000054_ed57c2fec35b.png",
+      "image_sha256": "00c0f63f468927038e0dd12ba14cc3499afcce737ddf2f93b18374c970666104",
+      "label": 0,
+      "float_topk": 0.4985602796077728,
+      "quant_topk": 0.6045793294906616,
+      "patch_mean_abs_delta": 0.009623371064662933,
+      "patch_max_abs_delta": 0.23110845685005188
+    },
+    {
+      "image": "images/good/tile_000055_38d373b82a25.png",
+      "image_sha256": "c2d5a40edaea41f5f0dc8678594f3a4aadb52474c244e673d3e5bdf898b4e362",
+      "label": 0,
+      "float_topk": 0.5113092660903931,
+      "quant_topk": 0.6296151280403137,
+      "patch_mean_abs_delta": 0.009994177147746086,
+      "patch_max_abs_delta": 0.23366552591323853
+    },
+    {
+      "image": "images/good/tile_000056_2b83dccf3d29.png",
+      "image_sha256": "012e6d939948926bdf49f985b54e4fafb6de7eb9698cdcb4fc523574709e1d08",
+      "label": 0,
+      "float_topk": 0.5192028880119324,
+      "quant_topk": 0.6209723353385925,
+      "patch_mean_abs_delta": 0.009429050609469414,
+      "patch_max_abs_delta": 0.22199170291423798
+    },
+    {
+      "image": "images/good/tile_000057_9ec4770db0c2.png",
+      "image_sha256": "747d64bdd5beee7b30240864f3945adda278d11c4a835d773d221df48851deab",
+      "label": 0,
+      "float_topk": 0.5102840065956116,
+      "quant_topk": 0.6133584976196289,
+      "patch_mean_abs_delta": 0.009316077455878258,
+      "patch_max_abs_delta": 0.2194071263074875
+    },
+    {
+      "image": "images/good/tile_000058_0c0d683f33af.png",
+      "image_sha256": "f68a14ea3232201933c404b5fffd9f6510c4cb345aaa5c87a287dbdea86b3c56",
+      "label": 0,
+      "float_topk": 0.5111039280891418,
+      "quant_topk": 0.6114545464515686,
+      "patch_mean_abs_delta": 0.00944504514336586,
+      "patch_max_abs_delta": 0.21323321759700775
+    },
+    {
+      "image": "images/good/tile_000059_9d4fc6fc5fb8.png",
+      "image_sha256": "266d1c289003b54127310dae21b9bc26aa3fbe69b916a922948ede4ae2732e87",
+      "label": 0,
+      "float_topk": 0.5175179839134216,
+      "quant_topk": 0.6050900220870972,
+      "patch_mean_abs_delta": 0.009526939131319523,
+      "patch_max_abs_delta": 0.21125257015228271
+    },
+    {
+      "image": "images/good/tile_000060_e7af77494e6c.png",
+      "image_sha256": "0043e8c23a67c61e4df613008398eb2f70aa77f8069e0cef1b8e04ef16bed70a",
+      "label": 0,
+      "float_topk": 0.4947357773780823,
+      "quant_topk": 0.6068271398544312,
+      "patch_mean_abs_delta": 0.009479895234107971,
+      "patch_max_abs_delta": 0.22292393445968628
+    },
+    {
+      "image": "images/good/tile_000061_ad7ee6e1112c.png",
+      "image_sha256": "b3af4428afdfae5a4147c427a99937c97677fe866bbc81eb02a7afcf158b3ed7",
+      "label": 0,
+      "float_topk": 0.5382145047187805,
+      "quant_topk": 0.6229809522628784,
+      "patch_mean_abs_delta": 0.009639554657042027,
+      "patch_max_abs_delta": 0.24584442377090454
+    },
+    {
+      "image": "images/good/tile_000062_843f89314a5a.png",
+      "image_sha256": "2abca72a57ee01793347297d74c72775ecf3ba4d5a0b0f976f1a3789c87bea33",
+      "label": 0,
+      "float_topk": 0.5054596662521362,
+      "quant_topk": 0.603895366191864,
+      "patch_mean_abs_delta": 0.009494149126112461,
+      "patch_max_abs_delta": 0.22108028829097748
+    },
+    {
+      "image": "images/good/tile_000063_03961817a9db.png",
+      "image_sha256": "aba77f3b12bcba1c3e0a72fd018ab3a134b055ee139b48162bd2172e1c70ccdd",
+      "label": 0,
+      "float_topk": 0.4995950162410736,
+      "quant_topk": 0.6203196048736572,
+      "patch_mean_abs_delta": 0.009514636360108852,
+      "patch_max_abs_delta": 0.22800610959529877
+    },
+    {
+      "image": "images/good/tile_000064_72edde35c302.png",
+      "image_sha256": "21070c15ef9751830bf3cb2e5130b39b2d359c602b0e5259d9d946db0718fa69",
+      "label": 0,
+      "float_topk": 0.5142388343811035,
+      "quant_topk": 0.61663419008255,
+      "patch_mean_abs_delta": 0.009733816608786583,
+      "patch_max_abs_delta": 0.23785242438316345
+    },
+    {
+      "image": "images/gray_stroke/tile_000065_7ce4ced83fd2.png",
+      "image_sha256": "80082df60b36de1170570ccceb28c3f215c3dacabab02f929f1af4a934af9fae",
+      "label": 1,
+      "float_topk": 0.6289673447608948,
+      "quant_topk": 0.7284504771232605,
+      "patch_mean_abs_delta": 0.009763217531144619,
+      "patch_max_abs_delta": 0.25453752279281616
+    },
+    {
+      "image": "images/gray_stroke/tile_000066_8cba8d38ad0e.png",
+      "image_sha256": "891b0e64bc842deedb673da69b983544c45281c76fceda8fc9aafa1b7a8b8215",
+      "label": 1,
+      "float_topk": 0.5595737099647522,
+      "quant_topk": 0.6899640560150146,
+      "patch_mean_abs_delta": 0.009746230207383633,
+      "patch_max_abs_delta": 0.2633657157421112
+    },
+    {
+      "image": "images/gray_stroke/tile_000067_41c4c977cfdb.png",
+      "image_sha256": "f5b47dc4a0eb64c3d6e816af8c9ee93097d241832504585ea9bf390b33cd2e75",
+      "label": 1,
+      "float_topk": 0.6589517593383789,
+      "quant_topk": 0.7144584059715271,
+      "patch_mean_abs_delta": 0.00968973245471716,
+      "patch_max_abs_delta": 0.23658670485019684
+    },
+    {
+      "image": "images/gray_stroke/tile_000068_6c0cc3ac000d.png",
+      "image_sha256": "6d16a572c1afc13d486445742d4591f85e5d3da043b09399d120910703eea49a",
+      "label": 1,
+      "float_topk": 0.5883664488792419,
+      "quant_topk": 0.720054566860199,
+      "patch_mean_abs_delta": 0.009908082894980907,
+      "patch_max_abs_delta": 0.2864878177642822
+    },
+    {
+      "image": "images/gray_stroke/tile_000069_16111789f43f.png",
+      "image_sha256": "55c931ed73f6391f718dbbfc3500a23fb4b571d85935d961a9f81cff6a830a92",
+      "label": 1,
+      "float_topk": 0.610427737236023,
+      "quant_topk": 0.722412645816803,
+      "patch_mean_abs_delta": 0.009885775856673717,
+      "patch_max_abs_delta": 0.2672906517982483
+    },
+    {
+      "image": "images/gray_stroke/tile_000070_25b8d41f53c0.png",
+      "image_sha256": "edac91729845e1fda4a58b6d68c5541dc23f04091703d5e5f34df0b6df6bf4fd",
+      "label": 1,
+      "float_topk": 0.597878098487854,
+      "quant_topk": 0.706416666507721,
+      "patch_mean_abs_delta": 0.009829471819102764,
+      "patch_max_abs_delta": 0.2847616672515869
+    },
+    {
+      "image": "images/gray_stroke/tile_000071_9f80948c8289.png",
+      "image_sha256": "ae30b470869b899e3dbeea02b1def00239326df1c0cfdf68f50a5039ef82cb53",
+      "label": 1,
+      "float_topk": 0.5896549820899963,
+      "quant_topk": 0.7068284749984741,
+      "patch_mean_abs_delta": 0.009996389038860798,
+      "patch_max_abs_delta": 0.28060367703437805
+    },
+    {
+      "image": "images/gray_stroke/tile_000072_46df37273be5.png",
+      "image_sha256": "2fa7e2718f2d1b25fe80e1c0f17b0f4d609f37b74aad0d01abfd6e5e185061e1",
+      "label": 1,
+      "float_topk": 0.604088544845581,
+      "quant_topk": 0.711918830871582,
+      "patch_mean_abs_delta": 0.009625338017940521,
+      "patch_max_abs_delta": 0.27054300904273987
+    },
+    {
+      "image": "images/gray_stroke/tile_000073_cda184a26c6a.png",
+      "image_sha256": "0301d70f47a7dc9f567ac750d5bf6d285019802007a7800c07c118fd8b6f36de",
+      "label": 1,
+      "float_topk": 0.5605137944221497,
+      "quant_topk": 0.680073618888855,
+      "patch_mean_abs_delta": 0.009621179662644863,
+      "patch_max_abs_delta": 0.27770668268203735
+    },
+    {
+      "image": "images/gray_stroke/tile_000074_ae8c04f7bba5.png",
+      "image_sha256": "64791f1a3445fbfd83d1191a025374a002323ddd61702646288445817fca9b23",
+      "label": 1,
+      "float_topk": 0.6207863688468933,
+      "quant_topk": 0.7260205745697021,
+      "patch_mean_abs_delta": 0.009642312303185463,
+      "patch_max_abs_delta": 0.276172935962677
+    },
+    {
+      "image": "images/gray_stroke/tile_000075_a7ae2ea9bb7c.png",
+      "image_sha256": "0588e8f6fb8eaa21c3bc3af67edea081f2ac19740192dcc22bbd281cb6664e7e",
+      "label": 1,
+      "float_topk": 0.6447741389274597,
+      "quant_topk": 0.7284034490585327,
+      "patch_mean_abs_delta": 0.009915610775351524,
+      "patch_max_abs_delta": 0.29979634284973145
+    },
+    {
+      "image": "images/gray_stroke/tile_000076_4a7d4a82633f.png",
+      "image_sha256": "c64067d2436534cd53ef2678202b200229ba1981421d77f6c4ff0d36d1a991a4",
+      "label": 1,
+      "float_topk": 0.6091132760047913,
+      "quant_topk": 0.6946138739585876,
+      "patch_mean_abs_delta": 0.009473597630858421,
+      "patch_max_abs_delta": 0.24183036386966705
+    },
+    {
+      "image": "images/gray_stroke/tile_000077_2319c174c66a.png",
+      "image_sha256": "f4633f585a999faaf260d34a63e65dde0590f3956a21c1088590128daeb72ea8",
+      "label": 1,
+      "float_topk": 0.5992264151573181,
+      "quant_topk": 0.6845154762268066,
+      "patch_mean_abs_delta": 0.009788576513528824,
+      "patch_max_abs_delta": 0.2515534460544586
+    },
+    {
+      "image": "images/gray_stroke/tile_000078_721815f6829f.png",
+      "image_sha256": "926ab13b760053ce82ca3e0c6bea83ed158e9cc4a0d870fde97302c2cf6ff980",
+      "label": 1,
+      "float_topk": 0.6177496910095215,
+      "quant_topk": 0.7194392681121826,
+      "patch_mean_abs_delta": 0.009458314627408981,
+      "patch_max_abs_delta": 0.26346340775489807
+    },
+    {
+      "image": "images/gray_stroke/tile_000079_221b028e5c8b.png",
+      "image_sha256": "fcd071c178932bf828b3d20a938de2b2c2bfaba2225bfe275ed2af8b2a0f8c75",
+      "label": 1,
+      "float_topk": 0.6027970910072327,
+      "quant_topk": 0.6959648728370667,
+      "patch_mean_abs_delta": 0.009869245812296867,
+      "patch_max_abs_delta": 0.2662539482116699
+    },
+    {
+      "image": "images/gray_stroke/tile_000080_9e6fdf531722.png",
+      "image_sha256": "3c7c44a6b615b3c844c9c1cdfe73bb1f1b3e345222716d498a4fbf95933dd6b6",
+      "label": 1,
+      "float_topk": 0.6069117784500122,
+      "quant_topk": 0.7380265593528748,
+      "patch_mean_abs_delta": 0.009676902554929256,
+      "patch_max_abs_delta": 0.2914270758628845
+    },
+    {
+      "image": "images/oil/tile_000099_149ac2f60ab4.png",
+      "image_sha256": "55c53704993b6b83802bfd858191fd6d9c9473f3891d6100ffd6a8dda496e722",
+      "label": 1,
+      "float_topk": 0.6489105224609375,
+      "quant_topk": 0.7040050625801086,
+      "patch_mean_abs_delta": 0.009760148823261261,
+      "patch_max_abs_delta": 0.24225762486457825
+    },
+    {
+      "image": "images/oil/tile_000100_ed18fb3c29c0.png",
+      "image_sha256": "71b0693a78f4ea407984f44b2f24553adffa157223edae156d4b124e3bf3efeb",
+      "label": 1,
+      "float_topk": 0.7018622159957886,
+      "quant_topk": 0.7375566959381104,
+      "patch_mean_abs_delta": 0.009629101492464542,
+      "patch_max_abs_delta": 0.2529551088809967
+    },
+    {
+      "image": "images/oil/tile_000101_17f5b8eac90c.png",
+      "image_sha256": "63ea7e75ef65c700596a4e7ac37142eded6536c5888d60130575ab8b412c9ef9",
+      "label": 1,
+      "float_topk": 0.6117720603942871,
+      "quant_topk": 0.6825287938117981,
+      "patch_mean_abs_delta": 0.00941367819905281,
+      "patch_max_abs_delta": 0.26231181621551514
+    },
+    {
+      "image": "images/oil/tile_000102_febedb267c44.png",
+      "image_sha256": "b0d9faefc684c75bceb03cda5e255e00d866d299edc3c3fc6e60451a5252bdc9",
+      "label": 1,
+      "float_topk": 0.6666213870048523,
+      "quant_topk": 0.7090569734573364,
+      "patch_mean_abs_delta": 0.009612482972443104,
+      "patch_max_abs_delta": 0.245574489235878
+    },
+    {
+      "image": "images/oil/tile_000103_3e782a2cf6d6.png",
+      "image_sha256": "6735e6a0d062dd14afa9a5885739dc499db3ec03f521e5649bd19841024540ac",
+      "label": 1,
+      "float_topk": 0.6854590773582458,
+      "quant_topk": 0.7094874382019043,
+      "patch_mean_abs_delta": 0.009687365032732487,
+      "patch_max_abs_delta": 0.2612808644771576
+    },
+    {
+      "image": "images/oil/tile_000104_7bfb3e362890.png",
+      "image_sha256": "00d19cb12a81d78b66e9e75086b1ed4ad86197e012184d43bcff0a3cb76eaaa2",
+      "label": 1,
+      "float_topk": 0.6899913549423218,
+      "quant_topk": 0.7373239398002625,
+      "patch_mean_abs_delta": 0.009623978286981583,
+      "patch_max_abs_delta": 0.2700425088405609
+    },
+    {
+      "image": "images/oil/tile_000105_4b6599bb7e18.png",
+      "image_sha256": "bee5421b8ec858443b237324fe1111de20d57bebd7cc0637f111e63ff1e02bd7",
+      "label": 1,
+      "float_topk": 0.6379173398017883,
+      "quant_topk": 0.7042341828346252,
+      "patch_mean_abs_delta": 0.009720386005938053,
+      "patch_max_abs_delta": 0.24689346551895142
+    },
+    {
+      "image": "images/oil/tile_000106_76da427ecc13.png",
+      "image_sha256": "16bc6dbeb637b176383c629baaa3b8603ffb78de26854845b57484dd3431684d",
+      "label": 1,
+      "float_topk": 0.6419564485549927,
+      "quant_topk": 0.6700108647346497,
+      "patch_mean_abs_delta": 0.009691417217254639,
+      "patch_max_abs_delta": 0.2547222673892975
+    },
+    {
+      "image": "images/oil/tile_000107_3c76890a3854.png",
+      "image_sha256": "77cc336aefefaba4d2acbe94d462488fbe7901ac6d775d2c3a3af0b6c97a9ee9",
+      "label": 1,
+      "float_topk": 0.6622138619422913,
+      "quant_topk": 0.7222353219985962,
+      "patch_mean_abs_delta": 0.009841968305408955,
+      "patch_max_abs_delta": 0.26050639152526855
+    },
+    {
+      "image": "images/oil/tile_000108_0375b36953d7.png",
+      "image_sha256": "bba96116b86103d3dc93c4fda2041cadb1823212f3afeb893df283ffbc53725f",
+      "label": 1,
+      "float_topk": 0.6395247578620911,
+      "quant_topk": 0.7023443579673767,
+      "patch_mean_abs_delta": 0.00955634843558073,
+      "patch_max_abs_delta": 0.26301369071006775
+    },
+    {
+      "image": "images/oil/tile_000109_65ac1659b5b6.png",
+      "image_sha256": "31e4f09c7bb5ae2191324daa90923be500d5a4ea425f055e26f5a161c52d88e1",
+      "label": 1,
+      "float_topk": 0.6508417129516602,
+      "quant_topk": 0.6974668502807617,
+      "patch_mean_abs_delta": 0.009705990552902222,
+      "patch_max_abs_delta": 0.2566640377044678
+    },
+    {
+      "image": "images/oil/tile_000110_f95deeb87fbf.png",
+      "image_sha256": "e562e18b0e535b27e51812aa3c90800e90a3ab3b4a9fb6d258d4280b9c61aeff",
+      "label": 1,
+      "float_topk": 0.6833451390266418,
+      "quant_topk": 0.7225058078765869,
+      "patch_mean_abs_delta": 0.00958986021578312,
+      "patch_max_abs_delta": 0.2571737468242645
+    },
+    {
+      "image": "images/oil/tile_000111_9a229c586e09.png",
+      "image_sha256": "67a62d51887b10822c715a8bf667a8333406adca6f46c63ca1580a1454f7c2cd",
+      "label": 1,
+      "float_topk": 0.6619734168052673,
+      "quant_topk": 0.7104550004005432,
+      "patch_mean_abs_delta": 0.009875854477286339,
+      "patch_max_abs_delta": 0.2619052529335022
+    },
+    {
+      "image": "images/oil/tile_000112_426eddb476a6.png",
+      "image_sha256": "368fb96230e4ef84b1b10baa83abd7069c3bc3be36d899e00b87a5b0772ead3d",
+      "label": 1,
+      "float_topk": 0.6654441356658936,
+      "quant_topk": 0.7067199945449829,
+      "patch_mean_abs_delta": 0.00944911502301693,
+      "patch_max_abs_delta": 0.2721690535545349
+    },
+    {
+      "image": "images/oil/tile_000113_fd6466a84981.png",
+      "image_sha256": "3c90b262065930a1f3f13e8065e50c3f43aff2506e0daae881a0035175dfd8f7",
+      "label": 1,
+      "float_topk": 0.6851515173912048,
+      "quant_topk": 0.7501999139785767,
+      "patch_mean_abs_delta": 0.00944692175835371,
+      "patch_max_abs_delta": 0.2653347849845886
+    },
+    {
+      "image": "images/oil/tile_000114_72cd0e4ff475.png",
+      "image_sha256": "88bfcf4e1269885d9c963b56db12fcf89adb19a41d3ef917cd6b6d50c5d86964",
+      "label": 1,
+      "float_topk": 0.6460670232772827,
+      "quant_topk": 0.6892587542533875,
+      "patch_mean_abs_delta": 0.00957673043012619,
+      "patch_max_abs_delta": 0.2688770294189453
+    },
+    {
+      "image": "images/oil/tile_000115_17e764a7201b.png",
+      "image_sha256": "97ef7468d1a2316a1fe72251e12139a49f9e3204682305216e54fd74d18594b9",
+      "label": 1,
+      "float_topk": 0.6660222411155701,
+      "quant_topk": 0.7291890382766724,
+      "patch_mean_abs_delta": 0.009761297143995762,
+      "patch_max_abs_delta": 0.2584105134010315
+    },
+    {
+      "image": "images/oil/tile_000116_a05471e49d5c.png",
+      "image_sha256": "07bd6d14ee1832d30c88ebe1582cb0b7c4e0c331cf47c39c617fad4e09ec9baa",
+      "label": 1,
+      "float_topk": 0.6458943486213684,
+      "quant_topk": 0.709989070892334,
+      "patch_mean_abs_delta": 0.009623087011277676,
+      "patch_max_abs_delta": 0.2545638680458069
+    },
+    {
+      "image": "images/rough/tile_000017_1a8a74c530e6.png",
+      "image_sha256": "1377a080c43fc2405d63586b28669b6d254bf6df32aa659a8a10ee95243d942c",
+      "label": 1,
+      "float_topk": 0.586536169052124,
+      "quant_topk": 0.6670299172401428,
+      "patch_mean_abs_delta": 0.009462030604481697,
+      "patch_max_abs_delta": 0.24095682799816132
+    },
+    {
+      "image": "images/rough/tile_000018_8bccdcf982fb.png",
+      "image_sha256": "2f8ed080a460be62a054a4b715ffd3a5fadf727accdf988e382c71c25239aee7",
+      "label": 1,
+      "float_topk": 0.6074783802032471,
+      "quant_topk": 0.6982623338699341,
+      "patch_mean_abs_delta": 0.009792390279471874,
+      "patch_max_abs_delta": 0.2540019452571869
+    },
+    {
+      "image": "images/rough/tile_000019_97e725cb3524.png",
+      "image_sha256": "4703ea857ad4db87646b5d81fa4ae90198aac7e0e37865e5592e5c39524a4995",
+      "label": 1,
+      "float_topk": 0.6252149343490601,
+      "quant_topk": 0.6950366497039795,
+      "patch_mean_abs_delta": 0.009394497610628605,
+      "patch_max_abs_delta": 0.2611118257045746
+    },
+    {
+      "image": "images/rough/tile_000020_917f07df4c2a.png",
+      "image_sha256": "23fb13d89f12bfad9c6e0ca9137a6a1a296d75370bdd18bd8a8abbc75f9fc494",
+      "label": 1,
+      "float_topk": 0.6435166001319885,
+      "quant_topk": 0.6920909285545349,
+      "patch_mean_abs_delta": 0.009627258405089378,
+      "patch_max_abs_delta": 0.23802119493484497
+    },
+    {
+      "image": "images/rough/tile_000021_82fed4ba3d2f.png",
+      "image_sha256": "453f4f25c2ba98683b1fc367c697dfb041db441072eff4a415b8f22dc34e7414",
+      "label": 1,
+      "float_topk": 0.6058443784713745,
+      "quant_topk": 0.6768316030502319,
+      "patch_mean_abs_delta": 0.009567762725055218,
+      "patch_max_abs_delta": 0.2305344045162201
+    },
+    {
+      "image": "images/rough/tile_000022_fcafdbad4d76.png",
+      "image_sha256": "b342ed3e900979e7de599f4e514268450a947bcdca41440b7366609709624c3d",
+      "label": 1,
+      "float_topk": 0.6696248054504395,
+      "quant_topk": 0.7111482620239258,
+      "patch_mean_abs_delta": 0.009717022068798542,
+      "patch_max_abs_delta": 0.2540818452835083
+    },
+    {
+      "image": "images/rough/tile_000023_f3fde64de13a.png",
+      "image_sha256": "4506d17536c0bed180a58fc0932355df5a988b85df61da1dbee00c071166425b",
+      "label": 1,
+      "float_topk": 0.609664261341095,
+      "quant_topk": 0.6674620509147644,
+      "patch_mean_abs_delta": 0.008949617855250835,
+      "patch_max_abs_delta": 0.22904770076274872
+    },
+    {
+      "image": "images/rough/tile_000024_8a87b18cef4a.png",
+      "image_sha256": "19b1d3b6b7ab2a91f5ed5caffe1ad07477b35ec960e80c82c3a6d74cd241fc2e",
+      "label": 1,
+      "float_topk": 0.5997160077095032,
+      "quant_topk": 0.6608039140701294,
+      "patch_mean_abs_delta": 0.009565619751811028,
+      "patch_max_abs_delta": 0.2355751395225525
+    },
+    {
+      "image": "images/rough/tile_000025_83484f41bd76.png",
+      "image_sha256": "aa03c8092c215dfad76878d37d837346fb282e2574e618a78a32c34f5d51c464",
+      "label": 1,
+      "float_topk": 0.6455981731414795,
+      "quant_topk": 0.6999080181121826,
+      "patch_mean_abs_delta": 0.00964889582246542,
+      "patch_max_abs_delta": 0.2369859516620636
+    },
+    {
+      "image": "images/rough/tile_000026_5d3d52193133.png",
+      "image_sha256": "efddd9df0ba826e32f4e5e736ef716dac688735230a323a55faf72e25e6c7b29",
+      "label": 1,
+      "float_topk": 0.6284458637237549,
+      "quant_topk": 0.6915454864501953,
+      "patch_mean_abs_delta": 0.009512316435575485,
+      "patch_max_abs_delta": 0.23380549252033234
+    },
+    {
+      "image": "images/rough/tile_000027_ecd0ff1c983d.png",
+      "image_sha256": "0cda57524c231a9366a36c39d677472517e713aeb888d287b56da235e35d9325",
+      "label": 1,
+      "float_topk": 0.6420269012451172,
+      "quant_topk": 0.7284513115882874,
+      "patch_mean_abs_delta": 0.010229067876935005,
+      "patch_max_abs_delta": 0.3009387254714966
+    },
+    {
+      "image": "images/rough/tile_000028_c1fa70e0a66b.png",
+      "image_sha256": "0d8b5d538935460b987c4e0e5c672735ab2c6988257f48eef6f29725da44df9b",
+      "label": 1,
+      "float_topk": 0.5621663331985474,
+      "quant_topk": 0.6780700087547302,
+      "patch_mean_abs_delta": 0.009902511723339558,
+      "patch_max_abs_delta": 0.2430524080991745
+    },
+    {
+      "image": "images/rough/tile_000029_e680f7f68d99.png",
+      "image_sha256": "f350e8688038a2c5ab69095755fc5a4f950b7260867dd3821ba29ee920518dac",
+      "label": 1,
+      "float_topk": 0.6006508469581604,
+      "quant_topk": 0.6718112230300903,
+      "patch_mean_abs_delta": 0.009385739453136921,
+      "patch_max_abs_delta": 0.2373243272304535
+    },
+    {
+      "image": "images/rough/tile_000030_03b074e22b8c.png",
+      "image_sha256": "54491d4ecd568ed7d4231173e4469283125d90c0e4e6f691f9d7bd4b22db9224",
+      "label": 1,
+      "float_topk": 0.634749174118042,
+      "quant_topk": 0.689731776714325,
+      "patch_mean_abs_delta": 0.00946490466594696,
+      "patch_max_abs_delta": 0.22967246174812317
+    },
+    {
+      "image": "images/rough/tile_000031_c1d170180fd5.png",
+      "image_sha256": "e9dd84898b79070f1a54985ac6887ba9d5a8fd8a6a3d2e1d59b3ec33b79ee123",
+      "label": 1,
+      "float_topk": 0.6373493075370789,
+      "quant_topk": 0.6972401738166809,
+      "patch_mean_abs_delta": 0.009801522828638554,
+      "patch_max_abs_delta": 0.26665258407592773
+    }
+  ]
+}

@@ -1,0 +1,1463 @@
+{
+  "category": "screw",
+  "scope": "all materialized test images, selected K=3000 float bank, 20pc-quantized CNN, unchanged frozen threshold",
+  "bank_raw_sha256": "1b78a5e7dc011204bd2a6eab313bfa80487a784a0fae42ce3e23b1b158ce6c75",
+  "threshold": 0.491996,
+  "image_count": 160,
+  "good_count": 41,
+  "defect_count": 119,
+  "float_quality": {
+    "image_auroc": 0.7948350071736011,
+    "good_pass_rate": 0.3902439024390244,
+    "false_pass_rate_defect": 0.025210084033613446
+  },
+  "quant_quality": {
+    "image_auroc": 0.40418118466898956,
+    "good_pass_rate": 0.0,
+    "false_pass_rate_defect": 0.0
+  },
+  "score_mean_abs_delta": 0.12703500147908925,
+  "decision_disagreements": 19,
+  "rows": [
+    {
+      "image": "images/good/screw_000072_aff8e516b539.png",
+      "image_sha256": "289968148aa884e92bb6d4702de1ca946ef7a97ed7b5fe62849285a99ce8777f",
+      "label": 0,
+      "float_topk": 0.4989947974681854,
+      "quant_topk": 0.6643836498260498,
+      "patch_mean_abs_delta": 0.013843340799212456,
+      "patch_max_abs_delta": 0.24986234307289124
+    },
+    {
+      "image": "images/good/screw_000073_bc8e2ea702fa.png",
+      "image_sha256": "ac40440549dc60ece2a69ae0cab804630f383bbed102e20acdf762808ff71b21",
+      "label": 0,
+      "float_topk": 0.5123143196105957,
+      "quant_topk": 0.660143256187439,
+      "patch_mean_abs_delta": 0.0139738405123353,
+      "patch_max_abs_delta": 0.2526032030582428
+    },
+    {
+      "image": "images/good/screw_000074_a77fdfbe88ef.png",
+      "image_sha256": "bcbdd0322ea4a41d8dc99c31514fc68b98739459a9bed05c7fd4be7f09e2cef0",
+      "label": 0,
+      "float_topk": 0.5556697845458984,
+      "quant_topk": 0.6790099740028381,
+      "patch_mean_abs_delta": 0.013790869154036045,
+      "patch_max_abs_delta": 0.24271610379219055
+    },
+    {
+      "image": "images/good/screw_000075_1c435613019e.png",
+      "image_sha256": "61b3094430ec947b10722283d7510a3d639950152a8b7054d73b8d11cebe13b4",
+      "label": 0,
+      "float_topk": 0.5109127163887024,
+      "quant_topk": 0.6643637418746948,
+      "patch_mean_abs_delta": 0.013376148417592049,
+      "patch_max_abs_delta": 0.2411302626132965
+    },
+    {
+      "image": "images/good/screw_000076_a210205fc3c6.png",
+      "image_sha256": "0424a6bf2e2a522505f7a11ebb03709feba794db4ac871dd22ceec0b8c3b3e12",
+      "label": 0,
+      "float_topk": 0.4969859719276428,
+      "quant_topk": 0.6542685031890869,
+      "patch_mean_abs_delta": 0.013653131201863289,
+      "patch_max_abs_delta": 0.2695430517196655
+    },
+    {
+      "image": "images/good/screw_000077_c84cd88ea185.png",
+      "image_sha256": "3d0da6e303681ebf97bedb905401d6b64f58c8c1c954ae58d1643c76134d3b7a",
+      "label": 0,
+      "float_topk": 0.586703896522522,
+      "quant_topk": 0.6893800497055054,
+      "patch_mean_abs_delta": 0.013991315849125385,
+      "patch_max_abs_delta": 0.2885621190071106
+    },
+    {
+      "image": "images/good/screw_000078_6915aadd2715.png",
+      "image_sha256": "cb453fc3e5308536d800e343ae65246d541a8aa3d2f16a5a577ffc46b548c841",
+      "label": 0,
+      "float_topk": 0.46870696544647217,
+      "quant_topk": 0.6585738658905029,
+      "patch_mean_abs_delta": 0.013734611682593822,
+      "patch_max_abs_delta": 0.2528364956378937
+    },
+    {
+      "image": "images/good/screw_000079_fa83ea7e97d5.png",
+      "image_sha256": "f3e559850beb17f5272b7ad156a5c4b9cc15891f5d52f486abf450d234958c58",
+      "label": 0,
+      "float_topk": 0.4550083875656128,
+      "quant_topk": 0.6625203490257263,
+      "patch_mean_abs_delta": 0.013562588021159172,
+      "patch_max_abs_delta": 0.2668152153491974
+    },
+    {
+      "image": "images/good/screw_000080_de2f08fc24ad.png",
+      "image_sha256": "3478301be122e196cb59822effa8692d7c53cf591a6b5404e9f8d7dc9432d45c",
+      "label": 0,
+      "float_topk": 0.523323655128479,
+      "quant_topk": 0.675541877746582,
+      "patch_mean_abs_delta": 0.013939691707491875,
+      "patch_max_abs_delta": 0.26181045174598694
+    },
+    {
+      "image": "images/good/screw_000081_f7a90cc426aa.png",
+      "image_sha256": "9863d687882ce69547210fe58b928abc3f6521a7e7aba70cc1089ca977c0ea3b",
+      "label": 0,
+      "float_topk": 0.45523709058761597,
+      "quant_topk": 0.6593272686004639,
+      "patch_mean_abs_delta": 0.013794807717204094,
+      "patch_max_abs_delta": 0.2518749237060547
+    },
+    {
+      "image": "images/good/screw_000082_6e2056367618.png",
+      "image_sha256": "99c813a59d59ac2f3a5a9dc99d898f082c44d16924a35f92b430c0e136fbc83d",
+      "label": 0,
+      "float_topk": 0.47852981090545654,
+      "quant_topk": 0.6615992784500122,
+      "patch_mean_abs_delta": 0.014118969440460205,
+      "patch_max_abs_delta": 0.25883927941322327
+    },
+    {
+      "image": "images/good/screw_000083_58ba2da39a0d.png",
+      "image_sha256": "63a94c57d74170a3881ed17ef9dbea48eb292549f68d2f693c13282578ee86d5",
+      "label": 0,
+      "float_topk": 0.5053155422210693,
+      "quant_topk": 0.6573418378829956,
+      "patch_mean_abs_delta": 0.013611416332423687,
+      "patch_max_abs_delta": 0.2603074610233307
+    },
+    {
+      "image": "images/good/screw_000084_fcf7733b0cb9.png",
+      "image_sha256": "aaa35d959cff8f6f2140a8f218370adacd45d6dfddf17cfef9a2f3ebea3da325",
+      "label": 0,
+      "float_topk": 0.5002350807189941,
+      "quant_topk": 0.6437995433807373,
+      "patch_mean_abs_delta": 0.013384549878537655,
+      "patch_max_abs_delta": 0.2603723704814911
+    },
+    {
+      "image": "images/good/screw_000085_6981020de39a.png",
+      "image_sha256": "326bfcb355c2ed5e92ece3b09e30fbbf007d41cecd49be5305a8fd3d0217e544",
+      "label": 0,
+      "float_topk": 0.4495302438735962,
+      "quant_topk": 0.6658514142036438,
+      "patch_mean_abs_delta": 0.014065043069422245,
+      "patch_max_abs_delta": 0.26575717329978943
+    },
+    {
+      "image": "images/good/screw_000086_73b248f94a7c.png",
+      "image_sha256": "c482942f1fee857f8b6ee607796f68156e2f885f6202d9cac69d9e97fb7efe03",
+      "label": 0,
+      "float_topk": 0.607010006904602,
+      "quant_topk": 0.6822935342788696,
+      "patch_mean_abs_delta": 0.013731852173805237,
+      "patch_max_abs_delta": 0.24040120840072632
+    },
+    {
+      "image": "images/good/screw_000087_2ce958a3b562.png",
+      "image_sha256": "f9be4a139615c0e80335ca9663d12ea700decbc47695ce83589cb3bf7423136e",
+      "label": 0,
+      "float_topk": 0.46894943714141846,
+      "quant_topk": 0.6574630737304688,
+      "patch_mean_abs_delta": 0.014048699289560318,
+      "patch_max_abs_delta": 0.2636883556842804
+    },
+    {
+      "image": "images/good/screw_000088_3c45de5239d3.png",
+      "image_sha256": "cfd425e6c4fb2242c229fe4159e9dca155956b9e1eed62bfa41eb198bd4ec596",
+      "label": 0,
+      "float_topk": 0.5043821930885315,
+      "quant_topk": 0.656265377998352,
+      "patch_mean_abs_delta": 0.013345924206078053,
+      "patch_max_abs_delta": 0.2558283507823944
+    },
+    {
+      "image": "images/good/screw_000089_a87822c36516.png",
+      "image_sha256": "bbe87e98b4daed5abee8028302c02ed2b0cbd3bb936fe31ccf085911e883082d",
+      "label": 0,
+      "float_topk": 0.5127238035202026,
+      "quant_topk": 0.6666429042816162,
+      "patch_mean_abs_delta": 0.013779073022305965,
+      "patch_max_abs_delta": 0.23733167350292206
+    },
+    {
+      "image": "images/good/screw_000090_c15a3a85ea15.png",
+      "image_sha256": "b2e436896bbad9ee1abc5a0c914ed84e0e98fc16995c0e0deb9ecf5753824bc0",
+      "label": 0,
+      "float_topk": 0.5219172239303589,
+      "quant_topk": 0.6618402004241943,
+      "patch_mean_abs_delta": 0.013334161601960659,
+      "patch_max_abs_delta": 0.23699286580085754
+    },
+    {
+      "image": "images/good/screw_000091_f5f671103c11.png",
+      "image_sha256": "2cd5386580fcc4b81c02d56b668ea09abea31b4fee0d973cd881ea1d1c60b9f3",
+      "label": 0,
+      "float_topk": 0.5685031414031982,
+      "quant_topk": 0.6714843511581421,
+      "patch_mean_abs_delta": 0.013886352069675922,
+      "patch_max_abs_delta": 0.27170878648757935
+    },
+    {
+      "image": "images/good/screw_000092_8bd0cb60eacc.png",
+      "image_sha256": "3c027f2ea1c6c058022d37bb4f6fdd024ab7abf4a720c4242dd0d78acc6bb197",
+      "label": 0,
+      "float_topk": 0.4901692271232605,
+      "quant_topk": 0.6530766487121582,
+      "patch_mean_abs_delta": 0.013902629725635052,
+      "patch_max_abs_delta": 0.2607099711894989
+    },
+    {
+      "image": "images/good/screw_000093_eb7bd14bcde4.png",
+      "image_sha256": "7ccd157962f22f7b6915e2effaed0889b391ba91126c97b54e54cfd487978b35",
+      "label": 0,
+      "float_topk": 0.4867483973503113,
+      "quant_topk": 0.6491144895553589,
+      "patch_mean_abs_delta": 0.013570194132626057,
+      "patch_max_abs_delta": 0.269021213054657
+    },
+    {
+      "image": "images/good/screw_000094_519ffc7dbaf6.png",
+      "image_sha256": "51419f26ec971ec31532365ac7ad3bb7d5a11684a05b1ac4e99e5bf40412ab15",
+      "label": 0,
+      "float_topk": 0.5658894181251526,
+      "quant_topk": 0.6860143542289734,
+      "patch_mean_abs_delta": 0.013539100997149944,
+      "patch_max_abs_delta": 0.24523326754570007
+    },
+    {
+      "image": "images/good/screw_000095_fcbe9ad34a77.png",
+      "image_sha256": "e73f9bc67443a4c0951550b5e118a78ede0b9c737117da5c45ac869818a88f26",
+      "label": 0,
+      "float_topk": 0.5205950736999512,
+      "quant_topk": 0.6633332967758179,
+      "patch_mean_abs_delta": 0.013731264509260654,
+      "patch_max_abs_delta": 0.24564366042613983
+    },
+    {
+      "image": "images/good/screw_000096_239c3cc92d32.png",
+      "image_sha256": "afbb8caf1f1d4941471471f138681378fa2670d1f0c93d6c6c72843998bc21c9",
+      "label": 0,
+      "float_topk": 0.4590601921081543,
+      "quant_topk": 0.6544175148010254,
+      "patch_mean_abs_delta": 0.013808543793857098,
+      "patch_max_abs_delta": 0.27187708020210266
+    },
+    {
+      "image": "images/good/screw_000097_6f14a2c900e3.png",
+      "image_sha256": "c6313c116d5c7e7e71f4a7276f522d5ec000d04d0caeef8ec3ac91db5bfc739e",
+      "label": 0,
+      "float_topk": 0.48170018196105957,
+      "quant_topk": 0.6439316272735596,
+      "patch_mean_abs_delta": 0.013702980242669582,
+      "patch_max_abs_delta": 0.26079127192497253
+    },
+    {
+      "image": "images/good/screw_000098_8e60185657cc.png",
+      "image_sha256": "d6054a6d7a28002b6d8661a30eae6d1fbc28c4f8bf0e6a3070fe449967f18633",
+      "label": 0,
+      "float_topk": 0.5150272846221924,
+      "quant_topk": 0.6620006561279297,
+      "patch_mean_abs_delta": 0.013637419790029526,
+      "patch_max_abs_delta": 0.2533195912837982
+    },
+    {
+      "image": "images/good/screw_000099_8fd5a193c1b2.png",
+      "image_sha256": "bf41b7e0695e957a0f8df92d4f2a4e0f36282b8c78cae529a6f1c28ef42ed8f1",
+      "label": 0,
+      "float_topk": 0.45673179626464844,
+      "quant_topk": 0.6590126752853394,
+      "patch_mean_abs_delta": 0.01386235561221838,
+      "patch_max_abs_delta": 0.25323304533958435
+    },
+    {
+      "image": "images/good/screw_000100_816c69dd0b64.png",
+      "image_sha256": "0aea4ca15a20d8dd0d3a5f0b087bac2bc4c0101e3e0bea85e0c701053a185ade",
+      "label": 0,
+      "float_topk": 0.4908103942871094,
+      "quant_topk": 0.6416347026824951,
+      "patch_mean_abs_delta": 0.013663352467119694,
+      "patch_max_abs_delta": 0.24065431952476501
+    },
+    {
+      "image": "images/good/screw_000101_e26c0b75308b.png",
+      "image_sha256": "e143c175e11fbffda11d03833b62cde5b2f881350f6b056f310fd552c49b1906",
+      "label": 0,
+      "float_topk": 0.5042440891265869,
+      "quant_topk": 0.6668987274169922,
+      "patch_mean_abs_delta": 0.014091906137764454,
+      "patch_max_abs_delta": 0.26047590374946594
+    },
+    {
+      "image": "images/good/screw_000102_9bc7aa4001bf.png",
+      "image_sha256": "f454796a09941518b838132b323f542991fc2698d870cb0e6f12ba1bd8441fa4",
+      "label": 0,
+      "float_topk": 0.49796271324157715,
+      "quant_topk": 0.6618236899375916,
+      "patch_mean_abs_delta": 0.01401840802282095,
+      "patch_max_abs_delta": 0.2569725811481476
+    },
+    {
+      "image": "images/good/screw_000103_83e5d6d9a721.png",
+      "image_sha256": "cb2518644bc7582c8b597866541ec70be8e7f026bb33663b16100cc8880b4006",
+      "label": 0,
+      "float_topk": 0.5136162042617798,
+      "quant_topk": 0.6598960757255554,
+      "patch_mean_abs_delta": 0.013937778770923615,
+      "patch_max_abs_delta": 0.2645036578178406
+    },
+    {
+      "image": "images/good/screw_000104_9f42d937c16f.png",
+      "image_sha256": "9b9055586dcf88101878f31eb3ec8329ec3141cc4c29735ec987fda23d3a6dab",
+      "label": 0,
+      "float_topk": 0.5277142524719238,
+      "quant_topk": 0.662390947341919,
+      "patch_mean_abs_delta": 0.013734115287661552,
+      "patch_max_abs_delta": 0.26890015602111816
+    },
+    {
+      "image": "images/good/screw_000105_84c8dc623f04.png",
+      "image_sha256": "c774f311354e65b7cb235245ff20e9a9987b84af52328b8d9a62cd1daaba546c",
+      "label": 0,
+      "float_topk": 0.5253240466117859,
+      "quant_topk": 0.6628992557525635,
+      "patch_mean_abs_delta": 0.013950017280876637,
+      "patch_max_abs_delta": 0.2554111182689667
+    },
+    {
+      "image": "images/good/screw_000106_27ae5dc6e8e7.png",
+      "image_sha256": "318ac52f0c0e0f26d7c2c06586a84ea67ce88ef81426a87176492ee51d64165e",
+      "label": 0,
+      "float_topk": 0.5091515183448792,
+      "quant_topk": 0.6520475745201111,
+      "patch_mean_abs_delta": 0.013906383886933327,
+      "patch_max_abs_delta": 0.27736836671829224
+    },
+    {
+      "image": "images/good/screw_000107_dac2b1951158.png",
+      "image_sha256": "f60353c25edc3781e7cee297cec8fdfe4e0f03d464924cfdd1f2f1d5ef2f391e",
+      "label": 0,
+      "float_topk": 0.464724600315094,
+      "quant_topk": 0.6585668921470642,
+      "patch_mean_abs_delta": 0.013709905557334423,
+      "patch_max_abs_delta": 0.26118728518486023
+    },
+    {
+      "image": "images/good/screw_000108_072ebcffd6c3.png",
+      "image_sha256": "00dd6b75e008ea4f7ebf4af44aacad976e40d9b972eec3c58e8abc1f523f12ec",
+      "label": 0,
+      "float_topk": 0.4866134524345398,
+      "quant_topk": 0.6568905115127563,
+      "patch_mean_abs_delta": 0.013602440245449543,
+      "patch_max_abs_delta": 0.23354919254779816
+    },
+    {
+      "image": "images/good/screw_000109_ed19138092ce.png",
+      "image_sha256": "1e5ff779a505c1d457b7454589b43d7800b2d02fc473b97c89f20806c6ba4bca",
+      "label": 0,
+      "float_topk": 0.517886221408844,
+      "quant_topk": 0.6649265289306641,
+      "patch_mean_abs_delta": 0.013541785068809986,
+      "patch_max_abs_delta": 0.25839459896087646
+    },
+    {
+      "image": "images/good/screw_000110_ad795493bc07.png",
+      "image_sha256": "6065b0eda46108565cc7f694af11f254e3f52394accab9c06f4a526b5eb51714",
+      "label": 0,
+      "float_topk": 0.5491788387298584,
+      "quant_topk": 0.6717514395713806,
+      "patch_mean_abs_delta": 0.013762088492512703,
+      "patch_max_abs_delta": 0.25858357548713684
+    },
+    {
+      "image": "images/good/screw_000111_17ea196f033d.png",
+      "image_sha256": "e66412e0af48880ea0ce8658fb4ec10cf62f7bdd417524966d6c2114c77f3d82",
+      "label": 0,
+      "float_topk": 0.4866715669631958,
+      "quant_topk": 0.6682704091072083,
+      "patch_mean_abs_delta": 0.013589812442660332,
+      "patch_max_abs_delta": 0.24163147807121277
+    },
+    {
+      "image": "images/good/screw_000112_23367a1c5b5a.png",
+      "image_sha256": "fc13d75f3109b2d994b4ad128708a878a8dc3cefd11cc5a6bc3815f5179c42fe",
+      "label": 0,
+      "float_topk": 0.4730687737464905,
+      "quant_topk": 0.661672830581665,
+      "patch_mean_abs_delta": 0.013651045970618725,
+      "patch_max_abs_delta": 0.2532336413860321
+    },
+    {
+      "image": "images/manipulated_front/screw_000048_336ea0760d3b.png",
+      "image_sha256": "409692b9a6417df414857b227fcfa8998bfb0e803f948fd90a0df322ddf48c0b",
+      "label": 1,
+      "float_topk": 0.5230883955955505,
+      "quant_topk": 0.6327208280563354,
+      "patch_mean_abs_delta": 0.013181187212467194,
+      "patch_max_abs_delta": 0.27305978536605835
+    },
+    {
+      "image": "images/manipulated_front/screw_000049_027335df96b4.png",
+      "image_sha256": "96f18280eba466fa13288f807dc2bd1d2d9c386b014272e7699969f3ee819d6e",
+      "label": 1,
+      "float_topk": 0.5202926397323608,
+      "quant_topk": 0.6436762809753418,
+      "patch_mean_abs_delta": 0.013249573297798634,
+      "patch_max_abs_delta": 0.2471747100353241
+    },
+    {
+      "image": "images/manipulated_front/screw_000050_6012bd6a5fa6.png",
+      "image_sha256": "b13907fcc76bf3b71070608ce80a4a66ae25ed050a3c6a0ded2f3a20b2957f6d",
+      "label": 1,
+      "float_topk": 0.5288723707199097,
+      "quant_topk": 0.6496348977088928,
+      "patch_mean_abs_delta": 0.013172964565455914,
+      "patch_max_abs_delta": 0.25586843490600586
+    },
+    {
+      "image": "images/manipulated_front/screw_000051_6cfbb9811fae.png",
+      "image_sha256": "013fa27f2025580495b6ee28ab28158501561d9461834b0352ec423103dceeb6",
+      "label": 1,
+      "float_topk": 0.5017542839050293,
+      "quant_topk": 0.6449482440948486,
+      "patch_mean_abs_delta": 0.013521954417228699,
+      "patch_max_abs_delta": 0.2454812079668045
+    },
+    {
+      "image": "images/manipulated_front/screw_000052_e61e033ea347.png",
+      "image_sha256": "90014c88f7f6aaf7382c7ca4b11d60cbb0dac3fe960081e6a767cd4783349807",
+      "label": 1,
+      "float_topk": 0.5282382965087891,
+      "quant_topk": 0.6346435546875,
+      "patch_mean_abs_delta": 0.013231230899691582,
+      "patch_max_abs_delta": 0.24072754383087158
+    },
+    {
+      "image": "images/manipulated_front/screw_000053_43909e77c1fd.png",
+      "image_sha256": "10e78b7c66e7238b994d5fc900ada154cbb4bb266c26477b2cb1ff6a3b796dbe",
+      "label": 1,
+      "float_topk": 0.5169470906257629,
+      "quant_topk": 0.6460591554641724,
+      "patch_mean_abs_delta": 0.013566073030233383,
+      "patch_max_abs_delta": 0.2611929476261139
+    },
+    {
+      "image": "images/manipulated_front/screw_000054_71a133dddf63.png",
+      "image_sha256": "9a49de6b78b84138751e26f30491ee66923d724e79d8e6f171e2f79c9b978bc2",
+      "label": 1,
+      "float_topk": 0.517410933971405,
+      "quant_topk": 0.6357519626617432,
+      "patch_mean_abs_delta": 0.012826720252633095,
+      "patch_max_abs_delta": 0.2492757886648178
+    },
+    {
+      "image": "images/manipulated_front/screw_000055_0b7f03f052a1.png",
+      "image_sha256": "1c5c558aa38f627db0aae033ad655da2cc4bb9afc89c5ef6aca665574330c26c",
+      "label": 1,
+      "float_topk": 0.5415475964546204,
+      "quant_topk": 0.6623972654342651,
+      "patch_mean_abs_delta": 0.013171643950045109,
+      "patch_max_abs_delta": 0.2247108519077301
+    },
+    {
+      "image": "images/manipulated_front/screw_000056_b8b141eece0e.png",
+      "image_sha256": "e637ed23883e778aa00960cd543dd693a7f7b6365196114e35ebad255f7f05a9",
+      "label": 1,
+      "float_topk": 0.5249232649803162,
+      "quant_topk": 0.6473732590675354,
+      "patch_mean_abs_delta": 0.01329090166836977,
+      "patch_max_abs_delta": 0.24400296807289124
+    },
+    {
+      "image": "images/manipulated_front/screw_000057_752a49f7f60d.png",
+      "image_sha256": "d469edc57246c668f25a53602bdd02aa1ef5f01faa9ca440357d814b40420c1f",
+      "label": 1,
+      "float_topk": 0.5472400188446045,
+      "quant_topk": 0.6593979597091675,
+      "patch_mean_abs_delta": 0.013207773678004742,
+      "patch_max_abs_delta": 0.24680757522583008
+    },
+    {
+      "image": "images/manipulated_front/screw_000058_498d187d6f22.png",
+      "image_sha256": "f45e4327caef6b99f7ad5683f39e36b38c157e8f3bbd922a960a8bc59427a576",
+      "label": 1,
+      "float_topk": 0.5597668886184692,
+      "quant_topk": 0.65546715259552,
+      "patch_mean_abs_delta": 0.013486706651747227,
+      "patch_max_abs_delta": 0.25697851181030273
+    },
+    {
+      "image": "images/manipulated_front/screw_000059_ec9d4e18e327.png",
+      "image_sha256": "97d2ab4151f590ad52c87903e1c0d288a6bd45db4f424a46104597c5c209ae64",
+      "label": 1,
+      "float_topk": 0.5117948055267334,
+      "quant_topk": 0.6439828872680664,
+      "patch_mean_abs_delta": 0.01298775989562273,
+      "patch_max_abs_delta": 0.2560269236564636
+    },
+    {
+      "image": "images/manipulated_front/screw_000060_b5249f0ad8cc.png",
+      "image_sha256": "2f42a24b1f76fd925bc06b173ac9be42be4f662df04ca6471deaf2e970e54e7d",
+      "label": 1,
+      "float_topk": 0.49873560667037964,
+      "quant_topk": 0.6539806127548218,
+      "patch_mean_abs_delta": 0.013117432594299316,
+      "patch_max_abs_delta": 0.2611103355884552
+    },
+    {
+      "image": "images/manipulated_front/screw_000061_8b5663b6e482.png",
+      "image_sha256": "4398783340c0a9c1a78a8b934d347b05200bccc9cf672bb2499e34746830ffbe",
+      "label": 1,
+      "float_topk": 0.5255003571510315,
+      "quant_topk": 0.6565146446228027,
+      "patch_mean_abs_delta": 0.013233320787549019,
+      "patch_max_abs_delta": 0.2486843764781952
+    },
+    {
+      "image": "images/manipulated_front/screw_000062_fd9d07a8919c.png",
+      "image_sha256": "cbe7157aa3321153b1ab170365c205c3609614d755c45fca56832e6fd9c4aaa5",
+      "label": 1,
+      "float_topk": 0.5209383964538574,
+      "quant_topk": 0.6471940279006958,
+      "patch_mean_abs_delta": 0.013254055753350258,
+      "patch_max_abs_delta": 0.2619718611240387
+    },
+    {
+      "image": "images/manipulated_front/screw_000063_9cb30f191324.png",
+      "image_sha256": "b1772f2cb6f0fc3137a39a3266332fcb377785e2136c95da22f03573e3612533",
+      "label": 1,
+      "float_topk": 0.5576301217079163,
+      "quant_topk": 0.6628128290176392,
+      "patch_mean_abs_delta": 0.013060525059700012,
+      "patch_max_abs_delta": 0.26195210218429565
+    },
+    {
+      "image": "images/manipulated_front/screw_000064_aae83ca52930.png",
+      "image_sha256": "c2536a0d1dfe3eec1c75c3952ce6fbe8c37ef460b4428212b78b72d5100ea033",
+      "label": 1,
+      "float_topk": 0.5224750638008118,
+      "quant_topk": 0.6787835359573364,
+      "patch_mean_abs_delta": 0.013254888355731964,
+      "patch_max_abs_delta": 0.24028567969799042
+    },
+    {
+      "image": "images/manipulated_front/screw_000065_6e68e55faadd.png",
+      "image_sha256": "25b8eb0594141793cc8ad8d78c866c84ffca6c530da2838e0efda47bca7a0c47",
+      "label": 1,
+      "float_topk": 0.5176640748977661,
+      "quant_topk": 0.65739905834198,
+      "patch_mean_abs_delta": 0.013194311410188675,
+      "patch_max_abs_delta": 0.2407434731721878
+    },
+    {
+      "image": "images/manipulated_front/screw_000066_74246b6531e6.png",
+      "image_sha256": "b401080240f370912a347a30cb1c6effe09a0279baef248f3aabe7b272e1bf8f",
+      "label": 1,
+      "float_topk": 0.5299226641654968,
+      "quant_topk": 0.6598568558692932,
+      "patch_mean_abs_delta": 0.013452069833874702,
+      "patch_max_abs_delta": 0.24431847035884857
+    },
+    {
+      "image": "images/manipulated_front/screw_000067_194f26012f67.png",
+      "image_sha256": "8baf4f0984a5a2f42f13a244fdc72303654fb49dbe0b84742201a94821d3f6a4",
+      "label": 1,
+      "float_topk": 0.46569710969924927,
+      "quant_topk": 0.6525543332099915,
+      "patch_mean_abs_delta": 0.01288649346679449,
+      "patch_max_abs_delta": 0.24608275294303894
+    },
+    {
+      "image": "images/manipulated_front/screw_000068_51fb60a631c0.png",
+      "image_sha256": "8c9d8e05afd76114aea4ebdf290f2c18256a4763ff0ccd58f8252e94d4b32235",
+      "label": 1,
+      "float_topk": 0.531871497631073,
+      "quant_topk": 0.6732972860336304,
+      "patch_mean_abs_delta": 0.013069339096546173,
+      "patch_max_abs_delta": 0.2550213038921356
+    },
+    {
+      "image": "images/manipulated_front/screw_000069_8358d4a1b5d7.png",
+      "image_sha256": "79f09fcdbd0fa7f7c27b92c95ed4e46ddb99ffd3e6eab8dd60c7203898ec2a6c",
+      "label": 1,
+      "float_topk": 0.5349140167236328,
+      "quant_topk": 0.6590749025344849,
+      "patch_mean_abs_delta": 0.012763507664203644,
+      "patch_max_abs_delta": 0.25921177864074707
+    },
+    {
+      "image": "images/manipulated_front/screw_000070_ac67d318a9b6.png",
+      "image_sha256": "132d00cf1e82ae9eec11a2bd52368ec0f8e93f1d9f80d96c2786670bf022b87f",
+      "label": 1,
+      "float_topk": 0.533049464225769,
+      "quant_topk": 0.6477862596511841,
+      "patch_mean_abs_delta": 0.013225679285824299,
+      "patch_max_abs_delta": 0.2457168847322464
+    },
+    {
+      "image": "images/manipulated_front/screw_000071_eb83b22b6902.png",
+      "image_sha256": "451fd11c9328c1c0f889f02182a028fccc249fb4865b75290dcfb72e97b27a4a",
+      "label": 1,
+      "float_topk": 0.5054833889007568,
+      "quant_topk": 0.6774798631668091,
+      "patch_mean_abs_delta": 0.013389897532761097,
+      "patch_max_abs_delta": 0.24808786809444427
+    },
+    {
+      "image": "images/scratch_head/screw_000113_e508d722aac3.png",
+      "image_sha256": "4619629127d42b547a03f03a54cf175072d8d0910252add20a252aa1d95f8199",
+      "label": 1,
+      "float_topk": 0.5124839544296265,
+      "quant_topk": 0.644946813583374,
+      "patch_mean_abs_delta": 0.01309156883507967,
+      "patch_max_abs_delta": 0.2334122508764267
+    },
+    {
+      "image": "images/scratch_head/screw_000114_d871d7628eea.png",
+      "image_sha256": "d4b9cfa06de081905782c2d5927859c39eb5ef5d07b8418f6b15c600747bca1a",
+      "label": 1,
+      "float_topk": 0.5442758798599243,
+      "quant_topk": 0.6510868072509766,
+      "patch_mean_abs_delta": 0.013062095269560814,
+      "patch_max_abs_delta": 0.2444705218076706
+    },
+    {
+      "image": "images/scratch_head/screw_000115_6f3d6fc08394.png",
+      "image_sha256": "5c8e65af3da4aba1c2955745de1409f2e13342047f7effa088af7970bd060553",
+      "label": 1,
+      "float_topk": 0.5348902940750122,
+      "quant_topk": 0.6381455659866333,
+      "patch_mean_abs_delta": 0.013225126080214977,
+      "patch_max_abs_delta": 0.253811776638031
+    },
+    {
+      "image": "images/scratch_head/screw_000116_f58f57141420.png",
+      "image_sha256": "373a774acc044c65090d84544ca31c1bcdd9c57c728185df5ec020a283ab0c2a",
+      "label": 1,
+      "float_topk": 0.5055513381958008,
+      "quant_topk": 0.6321120262145996,
+      "patch_mean_abs_delta": 0.013123469427227974,
+      "patch_max_abs_delta": 0.23670431971549988
+    },
+    {
+      "image": "images/scratch_head/screw_000117_0fc70c9d145c.png",
+      "image_sha256": "2413c5dd3818a12c75a8ca068946079e88eef22dacd53ca356910ce860a1eaae",
+      "label": 1,
+      "float_topk": 0.5529894828796387,
+      "quant_topk": 0.6631573438644409,
+      "patch_mean_abs_delta": 0.013140675611793995,
+      "patch_max_abs_delta": 0.24458584189414978
+    },
+    {
+      "image": "images/scratch_head/screw_000118_d7b741fe2df5.png",
+      "image_sha256": "b8cb719f8167808adb19d1c52a37a01d03a7e8ee90bb8d5b127945cb4f8d599c",
+      "label": 1,
+      "float_topk": 0.5497606992721558,
+      "quant_topk": 0.6686866283416748,
+      "patch_mean_abs_delta": 0.013232028111815453,
+      "patch_max_abs_delta": 0.23637472093105316
+    },
+    {
+      "image": "images/scratch_head/screw_000119_303b047d11d0.png",
+      "image_sha256": "d68548c05a47c83bf41a76288f1e41cc8be38314b679f6114211c49b924fbca5",
+      "label": 1,
+      "float_topk": 0.5464675426483154,
+      "quant_topk": 0.6619373559951782,
+      "patch_mean_abs_delta": 0.013021240010857582,
+      "patch_max_abs_delta": 0.26017260551452637
+    },
+    {
+      "image": "images/scratch_head/screw_000120_d0a991ed56d6.png",
+      "image_sha256": "1327f61a116639b3584b98341910d3c4f519358863e03e270681493848b838d0",
+      "label": 1,
+      "float_topk": 0.5076178312301636,
+      "quant_topk": 0.6383246183395386,
+      "patch_mean_abs_delta": 0.013165528886020184,
+      "patch_max_abs_delta": 0.23892991244792938
+    },
+    {
+      "image": "images/scratch_head/screw_000121_9a3ae186dd08.png",
+      "image_sha256": "b4ded59c579ed1a51992215ad4088d4825a45c914ba053a597e89c98c8c93197",
+      "label": 1,
+      "float_topk": 0.5295332670211792,
+      "quant_topk": 0.6478682160377502,
+      "patch_mean_abs_delta": 0.01282352115958929,
+      "patch_max_abs_delta": 0.24727587401866913
+    },
+    {
+      "image": "images/scratch_head/screw_000122_817357621966.png",
+      "image_sha256": "6acdb819c3cfa75162006b72320b2857a6f08a69f4db6347173d55f2b7f9d5bb",
+      "label": 1,
+      "float_topk": 0.5558899641036987,
+      "quant_topk": 0.6530221104621887,
+      "patch_mean_abs_delta": 0.012976166792213917,
+      "patch_max_abs_delta": 0.23253899812698364
+    },
+    {
+      "image": "images/scratch_head/screw_000123_3c4a2603d7ff.png",
+      "image_sha256": "45e5b745f54f50e95b3806fb33efdf3b7220f82d8b63ab702d3bd23cd32be441",
+      "label": 1,
+      "float_topk": 0.5299428701400757,
+      "quant_topk": 0.6507998704910278,
+      "patch_mean_abs_delta": 0.013174304738640785,
+      "patch_max_abs_delta": 0.24023853242397308
+    },
+    {
+      "image": "images/scratch_head/screw_000124_8a7d8ae9c32a.png",
+      "image_sha256": "3ddbfcc3aee2b6293b29969660c8b6eb8c8f255f124c1ac52aaaef8bfd17bccc",
+      "label": 1,
+      "float_topk": 0.5610949993133545,
+      "quant_topk": 0.6602494716644287,
+      "patch_mean_abs_delta": 0.013223093003034592,
+      "patch_max_abs_delta": 0.25171342492103577
+    },
+    {
+      "image": "images/scratch_head/screw_000125_1ea3aa4047f7.png",
+      "image_sha256": "4767661357455454c9b540e257bce626a746c6bf2069c23e14f613859da8f0fb",
+      "label": 1,
+      "float_topk": 0.5135062336921692,
+      "quant_topk": 0.6576118469238281,
+      "patch_mean_abs_delta": 0.013146479614078999,
+      "patch_max_abs_delta": 0.23584161698818207
+    },
+    {
+      "image": "images/scratch_head/screw_000126_00883b8ab5a0.png",
+      "image_sha256": "072a8f55b2dddf3b068d1d70ed2e4934f58d30de758c52ca4c5374e2d86ea822",
+      "label": 1,
+      "float_topk": 0.5613822340965271,
+      "quant_topk": 0.6548333168029785,
+      "patch_mean_abs_delta": 0.012880296446383,
+      "patch_max_abs_delta": 0.24547983705997467
+    },
+    {
+      "image": "images/scratch_head/screw_000127_1ec989b3df89.png",
+      "image_sha256": "1300d9cfc0558d3eef88810f4de908d6f060aced187e78238ccfdffff481298a",
+      "label": 1,
+      "float_topk": 0.5887411832809448,
+      "quant_topk": 0.6802942752838135,
+      "patch_mean_abs_delta": 0.012888905592262745,
+      "patch_max_abs_delta": 0.2310728132724762
+    },
+    {
+      "image": "images/scratch_head/screw_000128_0dcf9487c209.png",
+      "image_sha256": "04b9ac1e6a3beb162fa802ed0a7e78d261f3f940e7ab27d784c492c81dfba116",
+      "label": 1,
+      "float_topk": 0.5269402265548706,
+      "quant_topk": 0.6344025731086731,
+      "patch_mean_abs_delta": 0.01288086548447609,
+      "patch_max_abs_delta": 0.23003800213336945
+    },
+    {
+      "image": "images/scratch_head/screw_000129_e117117061a4.png",
+      "image_sha256": "0c7be8ef0d7edc52362fb61eeee130a60d906ba4f52eaf117b68baa8d744c5e3",
+      "label": 1,
+      "float_topk": 0.524000883102417,
+      "quant_topk": 0.6426113247871399,
+      "patch_mean_abs_delta": 0.01292907353490591,
+      "patch_max_abs_delta": 0.23955541849136353
+    },
+    {
+      "image": "images/scratch_head/screw_000130_abf4ac2e4341.png",
+      "image_sha256": "a67aa702c1c57d2551762eb24958897a50860e6b91a2d0c6ff4df10bb4fc266c",
+      "label": 1,
+      "float_topk": 0.49631285667419434,
+      "quant_topk": 0.6451937556266785,
+      "patch_mean_abs_delta": 0.013183258473873138,
+      "patch_max_abs_delta": 0.21967093646526337
+    },
+    {
+      "image": "images/scratch_head/screw_000131_aa2d6b66ad07.png",
+      "image_sha256": "80390a30fe01bd7e8b8c1787d1af4de9fe56add2edcba432bf0db62b2f98f127",
+      "label": 1,
+      "float_topk": 0.52083420753479,
+      "quant_topk": 0.6444147825241089,
+      "patch_mean_abs_delta": 0.013063959777355194,
+      "patch_max_abs_delta": 0.24080802500247955
+    },
+    {
+      "image": "images/scratch_head/screw_000132_5f82a31f7717.png",
+      "image_sha256": "736757bb84a9a99f9aca4965be2fa0c01f5577eac815505304789a4b96bace18",
+      "label": 1,
+      "float_topk": 0.5200831890106201,
+      "quant_topk": 0.648106575012207,
+      "patch_mean_abs_delta": 0.013171556405723095,
+      "patch_max_abs_delta": 0.24174003303050995
+    },
+    {
+      "image": "images/scratch_head/screw_000133_5af1afa71503.png",
+      "image_sha256": "7e87d67af447e21b37a7019f5429f07ca241e691404fd8e55e400fcd3de89e01",
+      "label": 1,
+      "float_topk": 0.5558260679244995,
+      "quant_topk": 0.6666918992996216,
+      "patch_mean_abs_delta": 0.013223390094935894,
+      "patch_max_abs_delta": 0.27914074063301086
+    },
+    {
+      "image": "images/scratch_head/screw_000134_fb3bf13d737e.png",
+      "image_sha256": "c7dd9f2b16cb0eb748c61e4b96ac08e66dd294c871eed50462554e17ef337b1f",
+      "label": 1,
+      "float_topk": 0.5155861377716064,
+      "quant_topk": 0.6357913017272949,
+      "patch_mean_abs_delta": 0.013112807646393776,
+      "patch_max_abs_delta": 0.26034584641456604
+    },
+    {
+      "image": "images/scratch_head/screw_000135_fd7a4283523d.png",
+      "image_sha256": "8a2e16980ada0e3eb8ea1eff1fbeb83318ab9917dec199616144a9026c723923",
+      "label": 1,
+      "float_topk": 0.5502226948738098,
+      "quant_topk": 0.6703517436981201,
+      "patch_mean_abs_delta": 0.013088627718389034,
+      "patch_max_abs_delta": 0.23410192131996155
+    },
+    {
+      "image": "images/scratch_head/screw_000136_0aaf9680f8c5.png",
+      "image_sha256": "62c54463215f1b67889cf453cdd8a48a7d9b25a52f465e05f6dcafe32c8ca389",
+      "label": 1,
+      "float_topk": 0.565697193145752,
+      "quant_topk": 0.6530489325523376,
+      "patch_mean_abs_delta": 0.013459296897053719,
+      "patch_max_abs_delta": 0.2560866177082062
+    },
+    {
+      "image": "images/scratch_neck/screw_000023_86a5004c2d1d.png",
+      "image_sha256": "151a6685b5defe7cd3cfcd3d723d8d0d938cef99af49b973759eabf6cfbe97b6",
+      "label": 1,
+      "float_topk": 0.5126703381538391,
+      "quant_topk": 0.6347629427909851,
+      "patch_mean_abs_delta": 0.01315910555422306,
+      "patch_max_abs_delta": 0.24996499717235565
+    },
+    {
+      "image": "images/scratch_neck/screw_000024_6ff722b8a333.png",
+      "image_sha256": "08a8c0b747405fca44b85526240c8c96abfc7158c89dc35b7a6ab8a451e1b942",
+      "label": 1,
+      "float_topk": 0.6162993907928467,
+      "quant_topk": 0.711528480052948,
+      "patch_mean_abs_delta": 0.01285537425428629,
+      "patch_max_abs_delta": 0.2590665817260742
+    },
+    {
+      "image": "images/scratch_neck/screw_000025_4a5b7a5b0f54.png",
+      "image_sha256": "89a2b5175745943bed14f8bfd22dcb5c42c7472178b9d591fa415626b1ccdd38",
+      "label": 1,
+      "float_topk": 0.569024384021759,
+      "quant_topk": 0.6902729272842407,
+      "patch_mean_abs_delta": 0.013004862703382969,
+      "patch_max_abs_delta": 0.26610836386680603
+    },
+    {
+      "image": "images/scratch_neck/screw_000026_d8b09ce75c50.png",
+      "image_sha256": "770d2d2c9533ec06374dc9b7e06c71e754dd0520a998ad47d8f411bf75a3b33a",
+      "label": 1,
+      "float_topk": 0.6190569400787354,
+      "quant_topk": 0.6941468715667725,
+      "patch_mean_abs_delta": 0.013149190694093704,
+      "patch_max_abs_delta": 0.23332035541534424
+    },
+    {
+      "image": "images/scratch_neck/screw_000027_2b9b3c784409.png",
+      "image_sha256": "50a459d6dc3a25b3336a45b729eeb38aa6a809818dab4b6afb042a94bdf22ecd",
+      "label": 1,
+      "float_topk": 0.637530505657196,
+      "quant_topk": 0.7196798324584961,
+      "patch_mean_abs_delta": 0.01300868671387434,
+      "patch_max_abs_delta": 0.24784424901008606
+    },
+    {
+      "image": "images/scratch_neck/screw_000028_a7ae03cf39c5.png",
+      "image_sha256": "c8bd283f925aec8c619ea9fd5bdfcc941a0c23f2401808a596c33f4dd953d047",
+      "label": 1,
+      "float_topk": 0.5914998054504395,
+      "quant_topk": 0.6855513453483582,
+      "patch_mean_abs_delta": 0.013410755433142185,
+      "patch_max_abs_delta": 0.25732994079589844
+    },
+    {
+      "image": "images/scratch_neck/screw_000029_5f29b2822d9d.png",
+      "image_sha256": "bf99ecb07335dacec0fbda570e19d8d6a82fc3f68e8e346fe86475118b8037bf",
+      "label": 1,
+      "float_topk": 0.5296615362167358,
+      "quant_topk": 0.6674664616584778,
+      "patch_mean_abs_delta": 0.014173375442624092,
+      "patch_max_abs_delta": 0.2527241110801697
+    },
+    {
+      "image": "images/scratch_neck/screw_000030_0587a74db503.png",
+      "image_sha256": "e2e427e6792220cefd797935fa9bb26936bfa4c379c5c41c68753ee0e3cca32e",
+      "label": 1,
+      "float_topk": 0.6020001173019409,
+      "quant_topk": 0.6939609050750732,
+      "patch_mean_abs_delta": 0.013120889663696289,
+      "patch_max_abs_delta": 0.2586606740951538
+    },
+    {
+      "image": "images/scratch_neck/screw_000031_85a059f0fa07.png",
+      "image_sha256": "445446a87a36127b5ae44a340e10d43d7863b0354792766536cbc219216a17fd",
+      "label": 1,
+      "float_topk": 0.5780196785926819,
+      "quant_topk": 0.6828689575195312,
+      "patch_mean_abs_delta": 0.01314279343932867,
+      "patch_max_abs_delta": 0.23151922225952148
+    },
+    {
+      "image": "images/scratch_neck/screw_000032_a48d1802dacb.png",
+      "image_sha256": "0e34910ecff8d98f139827f8aafc28a131851811f0ed72c41c5cbf78424ad669",
+      "label": 1,
+      "float_topk": 0.6199626326560974,
+      "quant_topk": 0.7005090713500977,
+      "patch_mean_abs_delta": 0.012987816706299782,
+      "patch_max_abs_delta": 0.24801398813724518
+    },
+    {
+      "image": "images/scratch_neck/screw_000033_c7164a9201b5.png",
+      "image_sha256": "5d7447ba97eeb09a7545c69fe54dd30afbde75e64fc3acd9918bbc4816d4096c",
+      "label": 1,
+      "float_topk": 0.49674415588378906,
+      "quant_topk": 0.657825767993927,
+      "patch_mean_abs_delta": 0.012846771627664566,
+      "patch_max_abs_delta": 0.24055369198322296
+    },
+    {
+      "image": "images/scratch_neck/screw_000034_cb8cfbaa96ab.png",
+      "image_sha256": "698a09276f3a3114d428f0a12368878e8d7d9927936b898165e1ede2241c0a90",
+      "label": 1,
+      "float_topk": 0.5437252521514893,
+      "quant_topk": 0.6208599209785461,
+      "patch_mean_abs_delta": 0.012507427483797073,
+      "patch_max_abs_delta": 0.2551281750202179
+    },
+    {
+      "image": "images/scratch_neck/screw_000035_da6cd132fd70.png",
+      "image_sha256": "ee37b4186275f0f90d15d0c9bbff81e6db5ad300624e44435c3a3614244d464a",
+      "label": 1,
+      "float_topk": 0.5915359854698181,
+      "quant_topk": 0.682790994644165,
+      "patch_mean_abs_delta": 0.012951082549989223,
+      "patch_max_abs_delta": 0.24227364361286163
+    },
+    {
+      "image": "images/scratch_neck/screw_000036_f8e896663ab9.png",
+      "image_sha256": "cc696e4d7226178005d1653599defc07a9b99372ff6a078c34061e1970568934",
+      "label": 1,
+      "float_topk": 0.6306601762771606,
+      "quant_topk": 0.6846721768379211,
+      "patch_mean_abs_delta": 0.012862486764788628,
+      "patch_max_abs_delta": 0.24404403567314148
+    },
+    {
+      "image": "images/scratch_neck/screw_000037_8887fbba5515.png",
+      "image_sha256": "c218afd5d300a50110c7e05f6a12b1da1eb375b1dedf7906ea216172be021163",
+      "label": 1,
+      "float_topk": 0.5702430605888367,
+      "quant_topk": 0.6605459451675415,
+      "patch_mean_abs_delta": 0.013504652306437492,
+      "patch_max_abs_delta": 0.24985170364379883
+    },
+    {
+      "image": "images/scratch_neck/screw_000038_0e8a0a7a8863.png",
+      "image_sha256": "8603c9a650a31bdfddb39051287e9ba8fa21411f8644aa7f2d7ddc01fb87db68",
+      "label": 1,
+      "float_topk": 0.5467914342880249,
+      "quant_topk": 0.6441065073013306,
+      "patch_mean_abs_delta": 0.013120566494762897,
+      "patch_max_abs_delta": 0.2537696957588196
+    },
+    {
+      "image": "images/scratch_neck/screw_000039_5ed8a0c1e8ea.png",
+      "image_sha256": "0a420fde29a20ce7f31aaef2e55239a45852088b73b3f2e538dac7408094dad0",
+      "label": 1,
+      "float_topk": 0.549094557762146,
+      "quant_topk": 0.6739723682403564,
+      "patch_mean_abs_delta": 0.01347343623638153,
+      "patch_max_abs_delta": 0.24702543020248413
+    },
+    {
+      "image": "images/scratch_neck/screw_000040_3837b5e2f21e.png",
+      "image_sha256": "a1aaf812265e01fe17c5a07758e9fc1e0fc70c26fd4c02a72e63f257d9947392",
+      "label": 1,
+      "float_topk": 0.5991982817649841,
+      "quant_topk": 0.6746604442596436,
+      "patch_mean_abs_delta": 0.012963916175067425,
+      "patch_max_abs_delta": 0.2541053295135498
+    },
+    {
+      "image": "images/scratch_neck/screw_000041_16b11f174f28.png",
+      "image_sha256": "e67a5d3e23df32abc363f46dd509f9c61cfb30a513f852a093ce93135635c110",
+      "label": 1,
+      "float_topk": 0.6480704545974731,
+      "quant_topk": 0.7403321266174316,
+      "patch_mean_abs_delta": 0.013186566531658173,
+      "patch_max_abs_delta": 0.23467054963111877
+    },
+    {
+      "image": "images/scratch_neck/screw_000042_69a51976e867.png",
+      "image_sha256": "b9934e2afecc19de8697d9f3645ef2932bc8b1371398dce6837595a7cb43b921",
+      "label": 1,
+      "float_topk": 0.5753894448280334,
+      "quant_topk": 0.6760347485542297,
+      "patch_mean_abs_delta": 0.013279139995574951,
+      "patch_max_abs_delta": 0.24998511373996735
+    },
+    {
+      "image": "images/scratch_neck/screw_000043_fc975c1ae74a.png",
+      "image_sha256": "6cd48f10fcb7f91fa569843c30a406faad5b8eab2e77c025c2e36095da95635d",
+      "label": 1,
+      "float_topk": 0.525356650352478,
+      "quant_topk": 0.6579999923706055,
+      "patch_mean_abs_delta": 0.013066684827208519,
+      "patch_max_abs_delta": 0.26794755458831787
+    },
+    {
+      "image": "images/scratch_neck/screw_000044_44d9afdb4ecd.png",
+      "image_sha256": "fccb1e5c407bf09081dac5b82f5231bbb2b68bef12f186a0eb4eefe61c23eff6",
+      "label": 1,
+      "float_topk": 0.6238238215446472,
+      "quant_topk": 0.7156498432159424,
+      "patch_mean_abs_delta": 0.01310043316334486,
+      "patch_max_abs_delta": 0.24576854705810547
+    },
+    {
+      "image": "images/scratch_neck/screw_000045_fb3d7e605ff5.png",
+      "image_sha256": "f7ae7084568f7d44584f27c2f7e7c4f0a2940e9dc95c9629a8b415f309e880f3",
+      "label": 1,
+      "float_topk": 0.5925775766372681,
+      "quant_topk": 0.6859806776046753,
+      "patch_mean_abs_delta": 0.013140802271664143,
+      "patch_max_abs_delta": 0.25360679626464844
+    },
+    {
+      "image": "images/scratch_neck/screw_000046_2b7e7b2a79eb.png",
+      "image_sha256": "f65b031f72c8edada3e9ae53aa8f3f256cf7392614c3c69aadc9660b6294b6d9",
+      "label": 1,
+      "float_topk": 0.6333694458007812,
+      "quant_topk": 0.6940931081771851,
+      "patch_mean_abs_delta": 0.013263734057545662,
+      "patch_max_abs_delta": 0.2541378140449524
+    },
+    {
+      "image": "images/scratch_neck/screw_000047_43fd0a8a7e12.png",
+      "image_sha256": "c4e4d982e50d04898d870d5024fd60242694175b063aebe34cd112d80147786c",
+      "label": 1,
+      "float_topk": 0.5799825191497803,
+      "quant_topk": 0.6810671091079712,
+      "patch_mean_abs_delta": 0.012910965830087662,
+      "patch_max_abs_delta": 0.26347315311431885
+    },
+    {
+      "image": "images/thread_side/screw_000137_39b172184f22.png",
+      "image_sha256": "d66c62e103271b3531da08c3a85918ae184bcddefa6749d475a96ad278c33264",
+      "label": 1,
+      "float_topk": 0.5672701597213745,
+      "quant_topk": 0.6669758558273315,
+      "patch_mean_abs_delta": 0.0134240398183465,
+      "patch_max_abs_delta": 0.24625276029109955
+    },
+    {
+      "image": "images/thread_side/screw_000138_99c8e359d6a7.png",
+      "image_sha256": "ecb9902659114dbff2fc83f705e054255d4f64d50388d04dd5c4dc890aff8551",
+      "label": 1,
+      "float_topk": 0.49217838048934937,
+      "quant_topk": 0.6369591951370239,
+      "patch_mean_abs_delta": 0.013042437843978405,
+      "patch_max_abs_delta": 0.24638602137565613
+    },
+    {
+      "image": "images/thread_side/screw_000139_c9f81a2af6dc.png",
+      "image_sha256": "d692e59687d6adf9a76ffd9af65674b259ba1f39738c8488a84cd69bbfb59331",
+      "label": 1,
+      "float_topk": 0.5536559820175171,
+      "quant_topk": 0.6514406204223633,
+      "patch_mean_abs_delta": 0.013113860972225666,
+      "patch_max_abs_delta": 0.25854912400245667
+    },
+    {
+      "image": "images/thread_side/screw_000140_c75ddf5dc530.png",
+      "image_sha256": "bcaf97e6d279f12af3ea1f62e46558aa81ef9f169c16ae464e622c505c4d51a3",
+      "label": 1,
+      "float_topk": 0.5757006406784058,
+      "quant_topk": 0.6758408546447754,
+      "patch_mean_abs_delta": 0.013394644483923912,
+      "patch_max_abs_delta": 0.23251661658287048
+    },
+    {
+      "image": "images/thread_side/screw_000141_4599e2a05b61.png",
+      "image_sha256": "c6429bea33275e1f448287f311b80886f532f7c934f7c26aa09e7a1313cce95a",
+      "label": 1,
+      "float_topk": 0.5067405700683594,
+      "quant_topk": 0.6575954556465149,
+      "patch_mean_abs_delta": 0.013407151214778423,
+      "patch_max_abs_delta": 0.2742006778717041
+    },
+    {
+      "image": "images/thread_side/screw_000142_a552691a7f01.png",
+      "image_sha256": "f18e2dace5e4743e066c4245ee6e55c0c7dc9aa21bffc1c4bb95b60c602fbed2",
+      "label": 1,
+      "float_topk": 0.5101915597915649,
+      "quant_topk": 0.637726902961731,
+      "patch_mean_abs_delta": 0.013027512468397617,
+      "patch_max_abs_delta": 0.2656904458999634
+    },
+    {
+      "image": "images/thread_side/screw_000143_535411719fd1.png",
+      "image_sha256": "8d43fff3fe2b4cfcb31f07f8b3a881fae70bd6693b78fab322c9207de973afc4",
+      "label": 1,
+      "float_topk": 0.5012967586517334,
+      "quant_topk": 0.6468971967697144,
+      "patch_mean_abs_delta": 0.012998578138649464,
+      "patch_max_abs_delta": 0.25533926486968994
+    },
+    {
+      "image": "images/thread_side/screw_000144_ba30b3935e31.png",
+      "image_sha256": "e56e156fc71ac766d9db66c530c7b81323d7453ee23aafa92d92843f77d99e85",
+      "label": 1,
+      "float_topk": 0.5470373630523682,
+      "quant_topk": 0.6435251832008362,
+      "patch_mean_abs_delta": 0.013365126214921474,
+      "patch_max_abs_delta": 0.2460917979478836
+    },
+    {
+      "image": "images/thread_side/screw_000145_b629327eedc9.png",
+      "image_sha256": "37417f2b3605cb625e45e28ece0398ecdd47f442a7ce374e254658d61590747a",
+      "label": 1,
+      "float_topk": 0.562904953956604,
+      "quant_topk": 0.6538503170013428,
+      "patch_mean_abs_delta": 0.0135972173884511,
+      "patch_max_abs_delta": 0.2697564959526062
+    },
+    {
+      "image": "images/thread_side/screw_000146_822027cba4c8.png",
+      "image_sha256": "d4a24c902e0062c55c2eb447592f32bdc5c1115dd2d55985b63a97d8a2c24724",
+      "label": 1,
+      "float_topk": 0.5432582497596741,
+      "quant_topk": 0.6570526361465454,
+      "patch_mean_abs_delta": 0.013113033957779408,
+      "patch_max_abs_delta": 0.2371537685394287
+    },
+    {
+      "image": "images/thread_side/screw_000147_157d9553add9.png",
+      "image_sha256": "9a40ec61eeadd4e103d2bca83964025684c0ce2c9492b9b4e88e69564950f627",
+      "label": 1,
+      "float_topk": 0.5388811826705933,
+      "quant_topk": 0.6567599177360535,
+      "patch_mean_abs_delta": 0.013555220328271389,
+      "patch_max_abs_delta": 0.2622416913509369
+    },
+    {
+      "image": "images/thread_side/screw_000148_33b637a7a582.png",
+      "image_sha256": "294f9acf3c2b6050cb8ab9c153f8136b33553a12a10cf30de84ebf42ec281b91",
+      "label": 1,
+      "float_topk": 0.5066843032836914,
+      "quant_topk": 0.6483850479125977,
+      "patch_mean_abs_delta": 0.013064373284578323,
+      "patch_max_abs_delta": 0.24437694251537323
+    },
+    {
+      "image": "images/thread_side/screw_000149_4b5cde5a294b.png",
+      "image_sha256": "def159ed41558aee6f85e5f34d98cd3a6045addc47b9e0efe686736448738163",
+      "label": 1,
+      "float_topk": 0.5331650376319885,
+      "quant_topk": 0.6715347766876221,
+      "patch_mean_abs_delta": 0.013104740530252457,
+      "patch_max_abs_delta": 0.23415373265743256
+    },
+    {
+      "image": "images/thread_side/screw_000150_57d26874ceb8.png",
+      "image_sha256": "fb28a7642e5219844a892ffa973c0523cc7c028731d208b147dcdc41053c3786",
+      "label": 1,
+      "float_topk": 0.5142441391944885,
+      "quant_topk": 0.6382802724838257,
+      "patch_mean_abs_delta": 0.01290143746882677,
+      "patch_max_abs_delta": 0.264973908662796
+    },
+    {
+      "image": "images/thread_side/screw_000151_c191c72e7b7d.png",
+      "image_sha256": "7986c2533420d5986b9fcf9b63d2d5e38b89f5237b02b88ad02135b1ddcc355b",
+      "label": 1,
+      "float_topk": 0.49276846647262573,
+      "quant_topk": 0.6376680135726929,
+      "patch_mean_abs_delta": 0.01278676837682724,
+      "patch_max_abs_delta": 0.26054590940475464
+    },
+    {
+      "image": "images/thread_side/screw_000152_7ad181c84351.png",
+      "image_sha256": "a7c50c250910419ffe4c28a3e504964a87df5b26b2e41c73887d37b871226c05",
+      "label": 1,
+      "float_topk": 0.5325947999954224,
+      "quant_topk": 0.6394009590148926,
+      "patch_mean_abs_delta": 0.013317147269845009,
+      "patch_max_abs_delta": 0.23870183527469635
+    },
+    {
+      "image": "images/thread_side/screw_000153_6a88c6821314.png",
+      "image_sha256": "0a4e10ac4733c412b370e42442ef73c9ad62154cd8a4fd7fe66bc8c3218a2106",
+      "label": 1,
+      "float_topk": 0.55193030834198,
+      "quant_topk": 0.660704493522644,
+      "patch_mean_abs_delta": 0.013247016817331314,
+      "patch_max_abs_delta": 0.2621835768222809
+    },
+    {
+      "image": "images/thread_side/screw_000154_e5a48b14b08c.png",
+      "image_sha256": "fd5f64203a1f3dcc710e668f051026313231898cbf57752886af383c9a9dc762",
+      "label": 1,
+      "float_topk": 0.5048056244850159,
+      "quant_topk": 0.6421087980270386,
+      "patch_mean_abs_delta": 0.013346504420042038,
+      "patch_max_abs_delta": 0.25154173374176025
+    },
+    {
+      "image": "images/thread_side/screw_000155_6315f67e475e.png",
+      "image_sha256": "eafde6f5ce7c1e69cc93bf93a0475c76e25b186cbafe44a2db44072cee84c822",
+      "label": 1,
+      "float_topk": 0.5342119932174683,
+      "quant_topk": 0.6814121007919312,
+      "patch_mean_abs_delta": 0.013007422909140587,
+      "patch_max_abs_delta": 0.24836532771587372
+    },
+    {
+      "image": "images/thread_side/screw_000156_ad61774e573a.png",
+      "image_sha256": "cd467f4b7ec069bdc841fdcb5b0ddd79ee6c60bdda7b1aae1b3ca0702bb39bbe",
+      "label": 1,
+      "float_topk": 0.48645609617233276,
+      "quant_topk": 0.6364072561264038,
+      "patch_mean_abs_delta": 0.013280995190143585,
+      "patch_max_abs_delta": 0.24830448627471924
+    },
+    {
+      "image": "images/thread_side/screw_000157_bf1034dfc09e.png",
+      "image_sha256": "81686f535384efee18dae8086c41b63a641e35ca3eaa1c5ad886577bd81c60aa",
+      "label": 1,
+      "float_topk": 0.5506266951560974,
+      "quant_topk": 0.6573433876037598,
+      "patch_mean_abs_delta": 0.013127242214977741,
+      "patch_max_abs_delta": 0.2519024908542633
+    },
+    {
+      "image": "images/thread_side/screw_000158_5e258f4d8811.png",
+      "image_sha256": "d9d1e932ec7a3951fb1c25700dd57cd267ad0fc0a5683ad6595f50a369bdd16c",
+      "label": 1,
+      "float_topk": 0.5342386364936829,
+      "quant_topk": 0.6502081155776978,
+      "patch_mean_abs_delta": 0.013230552896857262,
+      "patch_max_abs_delta": 0.2350192815065384
+    },
+    {
+      "image": "images/thread_side/screw_000159_2d5d523a9d24.png",
+      "image_sha256": "05a3c84a44ff5293084d284327a7d9f3cd4cd49ec299fdc3d678192eabf956f5",
+      "label": 1,
+      "float_topk": 0.5027725696563721,
+      "quant_topk": 0.6589637398719788,
+      "patch_mean_abs_delta": 0.013385456055402756,
+      "patch_max_abs_delta": 0.237290620803833
+    },
+    {
+      "image": "images/thread_top/screw_000000_c8aaba98d22f.png",
+      "image_sha256": "787e2ce5cdf9f1ca28340c9d36c857ffc6b7f1e1d8eabc90cd8bc29a5f07d0d9",
+      "label": 1,
+      "float_topk": 0.5355385541915894,
+      "quant_topk": 0.6553683876991272,
+      "patch_mean_abs_delta": 0.01335977017879486,
+      "patch_max_abs_delta": 0.23970307409763336
+    },
+    {
+      "image": "images/thread_top/screw_000001_b13252720f39.png",
+      "image_sha256": "a698eb38b91536762de0cb6d54ee4281b005d3d79ca6a775bc4ef103ae94fcbe",
+      "label": 1,
+      "float_topk": 0.5182419419288635,
+      "quant_topk": 0.6566749811172485,
+      "patch_mean_abs_delta": 0.013519919477403164,
+      "patch_max_abs_delta": 0.25304049253463745
+    },
+    {
+      "image": "images/thread_top/screw_000002_11081e22b37a.png",
+      "image_sha256": "f752330085181692fb069024f34a98ef176f374d504b2d83ad6ccc423435c571",
+      "label": 1,
+      "float_topk": 0.4625820517539978,
+      "quant_topk": 0.6349320411682129,
+      "patch_mean_abs_delta": 0.013224232010543346,
+      "patch_max_abs_delta": 0.23884835839271545
+    },
+    {
+      "image": "images/thread_top/screw_000003_ab8310226f09.png",
+      "image_sha256": "ff98d2cd7ccc196a6bc1876c7a70547eb979601540009f61cad6728e97363e2d",
+      "label": 1,
+      "float_topk": 0.5141075253486633,
+      "quant_topk": 0.6290640234947205,
+      "patch_mean_abs_delta": 0.013204796239733696,
+      "patch_max_abs_delta": 0.24005448818206787
+    },
+    {
+      "image": "images/thread_top/screw_000004_3625932e5cfc.png",
+      "image_sha256": "24a84b605e500d077545cbbd8e76bc634133282971a7c14be3414904fab9400f",
+      "label": 1,
+      "float_topk": 0.5415034294128418,
+      "quant_topk": 0.6664859652519226,
+      "patch_mean_abs_delta": 0.0133327916264534,
+      "patch_max_abs_delta": 0.23590226471424103
+    },
+    {
+      "image": "images/thread_top/screw_000005_635e6f2117d6.png",
+      "image_sha256": "b381db694d7575101f839194de98297c2821dae661032e78fa9c4e26fe2686b2",
+      "label": 1,
+      "float_topk": 0.49292856454849243,
+      "quant_topk": 0.6328891515731812,
+      "patch_mean_abs_delta": 0.012950805015861988,
+      "patch_max_abs_delta": 0.2473151534795761
+    },
+    {
+      "image": "images/thread_top/screw_000006_04902c44c4d0.png",
+      "image_sha256": "08b1466ec5ae1b5bf58793701412fb85d514b72530f78a21d50f06932fa35c07",
+      "label": 1,
+      "float_topk": 0.5294151902198792,
+      "quant_topk": 0.6446216106414795,
+      "patch_mean_abs_delta": 0.013077476993203163,
+      "patch_max_abs_delta": 0.2337525337934494
+    },
+    {
+      "image": "images/thread_top/screw_000007_52b143bebd33.png",
+      "image_sha256": "685b93404a7b927b6f397fd59e2599e04d6002960c4270b4182b0584047d6fc9",
+      "label": 1,
+      "float_topk": 0.5455361008644104,
+      "quant_topk": 0.6669290065765381,
+      "patch_mean_abs_delta": 0.013054359704256058,
+      "patch_max_abs_delta": 0.25931358337402344
+    },
+    {
+      "image": "images/thread_top/screw_000008_733500b18e47.png",
+      "image_sha256": "66ba0514908930d0343ef44c04a481688ff43ed033ff558a6f7810b65b0dc13a",
+      "label": 1,
+      "float_topk": 0.5250648260116577,
+      "quant_topk": 0.6735809445381165,
+      "patch_mean_abs_delta": 0.01307113841176033,
+      "patch_max_abs_delta": 0.24611492455005646
+    },
+    {
+      "image": "images/thread_top/screw_000009_2141f7792aad.png",
+      "image_sha256": "1fc930c498e38c7dffa7b26399cd2a54e95eb17fb07e10b36a9c47683ad5d0dc",
+      "label": 1,
+      "float_topk": 0.5692235231399536,
+      "quant_topk": 0.6643108129501343,
+      "patch_mean_abs_delta": 0.013577747158706188,
+      "patch_max_abs_delta": 0.24161265790462494
+    },
+    {
+      "image": "images/thread_top/screw_000010_5edf671bf882.png",
+      "image_sha256": "3c72aa0a4c7e55b6d6921ed8533c6bed7dd82ddb4a60efc97a13c497b0d029eb",
+      "label": 1,
+      "float_topk": 0.5165591239929199,
+      "quant_topk": 0.6543711423873901,
+      "patch_mean_abs_delta": 0.013417493551969528,
+      "patch_max_abs_delta": 0.2452641874551773
+    },
+    {
+      "image": "images/thread_top/screw_000011_06480209d725.png",
+      "image_sha256": "02e8ccc97d809265bdc0488b3b340d006cfeb6274305fd51fbfa434328493e06",
+      "label": 1,
+      "float_topk": 0.5687919855117798,
+      "quant_topk": 0.6691677570343018,
+      "patch_mean_abs_delta": 0.0130965830758214,
+      "patch_max_abs_delta": 0.27280667424201965
+    },
+    {
+      "image": "images/thread_top/screw_000012_abd9aa56e903.png",
+      "image_sha256": "6b3afe6a34e15bb98658223f5dd43d3bb2a6a5f2b495c728a15dc603cc3c59ba",
+      "label": 1,
+      "float_topk": 0.6401702165603638,
+      "quant_topk": 0.7161157131195068,
+      "patch_mean_abs_delta": 0.013494372367858887,
+      "patch_max_abs_delta": 0.2518494129180908
+    },
+    {
+      "image": "images/thread_top/screw_000013_9416611ea1b2.png",
+      "image_sha256": "098db1bde5ea890cf78755f6cd944bc78218d33c8e6b15fd6134d06a1fb584bf",
+      "label": 1,
+      "float_topk": 0.584197461605072,
+      "quant_topk": 0.68166583776474,
+      "patch_mean_abs_delta": 0.013151741586625576,
+      "patch_max_abs_delta": 0.23424500226974487
+    },
+    {
+      "image": "images/thread_top/screw_000014_a66631b302bc.png",
+      "image_sha256": "838de5d0d268761dac778e7519bbdba8f0d0fb6c0d9dd539298490dfedb06384",
+      "label": 1,
+      "float_topk": 0.5728620290756226,
+      "quant_topk": 0.6684073209762573,
+      "patch_mean_abs_delta": 0.013473868370056152,
+      "patch_max_abs_delta": 0.23534490168094635
+    },
+    {
+      "image": "images/thread_top/screw_000015_c70fef774d10.png",
+      "image_sha256": "b79f5fb87aeca97186d4d9ae37c0de5ea0f93362e6de93a7fa6d761e40662133",
+      "label": 1,
+      "float_topk": 0.5298171043395996,
+      "quant_topk": 0.6545090675354004,
+      "patch_mean_abs_delta": 0.012934088706970215,
+      "patch_max_abs_delta": 0.24468444287776947
+    },
+    {
+      "image": "images/thread_top/screw_000016_0aa41a4c19fd.png",
+      "image_sha256": "3d77efea303c07786b11d1906d166f28714df5cbb27f0c2ddaa3b2a41b9856e3",
+      "label": 1,
+      "float_topk": 0.5586526393890381,
+      "quant_topk": 0.6475621461868286,
+      "patch_mean_abs_delta": 0.013002594001591206,
+      "patch_max_abs_delta": 0.23322232067584991
+    },
+    {
+      "image": "images/thread_top/screw_000017_06d31d1d5112.png",
+      "image_sha256": "efee6e1865b3b3894263378792f8c5e3a3efd191b078aaf7900f4fd9164c0007",
+      "label": 1,
+      "float_topk": 0.5192639231681824,
+      "quant_topk": 0.6483878493309021,
+      "patch_mean_abs_delta": 0.013350308872759342,
+      "patch_max_abs_delta": 0.24861592054367065
+    },
+    {
+      "image": "images/thread_top/screw_000018_bb79143fbd38.png",
+      "image_sha256": "0df914e2092ce698e3671bd23629bd76f2d4703cc67aadcc1365835135ae20c2",
+      "label": 1,
+      "float_topk": 0.5413304567337036,
+      "quant_topk": 0.6655075550079346,
+      "patch_mean_abs_delta": 0.013267925940454006,
+      "patch_max_abs_delta": 0.24949723482131958
+    },
+    {
+      "image": "images/thread_top/screw_000019_544b794f1f2c.png",
+      "image_sha256": "1dbdbb17bb028887fa5f6e5a2e6ff79e72f64f87a2a118ac589e19da2c3aa05e",
+      "label": 1,
+      "float_topk": 0.5747988224029541,
+      "quant_topk": 0.6456258296966553,
+      "patch_mean_abs_delta": 0.013538630679249763,
+      "patch_max_abs_delta": 0.24742431938648224
+    },
+    {
+      "image": "images/thread_top/screw_000020_d72762503f27.png",
+      "image_sha256": "c1ae1ccb6988e897500537cf00b79b27c3d66aae3409419364936ecefa47df4b",
+      "label": 1,
+      "float_topk": 0.5350885391235352,
+      "quant_topk": 0.6632173657417297,
+      "patch_mean_abs_delta": 0.012839396484196186,
+      "patch_max_abs_delta": 0.24018926918506622
+    },
+    {
+      "image": "images/thread_top/screw_000021_0224c60a1e34.png",
+      "image_sha256": "4358939424cd37ce4bb877840989d6595da1acbf6ba2fc581a3022385b0e69c7",
+      "label": 1,
+      "float_topk": 0.5930492281913757,
+      "quant_topk": 0.6991753578186035,
+      "patch_mean_abs_delta": 0.013347390107810497,
+      "patch_max_abs_delta": 0.2535950541496277
+    },
+    {
+      "image": "images/thread_top/screw_000022_dabb7962252c.png",
+      "image_sha256": "eaad463787d62236e043d2cf49f05e4dc6aca62329f9aff3ae8f32fc8e24f177",
+      "label": 1,
+      "float_topk": 0.5422390699386597,
+      "quant_topk": 0.6456048488616943,
+      "patch_mean_abs_delta": 0.013460633344948292,
+      "patch_max_abs_delta": 0.24131445586681366
+    }
+  ]
+}

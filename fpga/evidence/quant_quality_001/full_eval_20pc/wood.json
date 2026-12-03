@@ -1,0 +1,734 @@
+{
+  "category": "wood",
+  "scope": "all materialized test images, selected K=3000 float bank, 20pc-quantized CNN, unchanged frozen threshold",
+  "bank_raw_sha256": "8623f04ab3c523cfc9b1b314d8e9fede766905b204c1dd06a097286e2bda5b4f",
+  "threshold": 0.480103,
+  "image_count": 79,
+  "good_count": 19,
+  "defect_count": 60,
+  "float_quality": {
+    "image_auroc": 0.9929824561403509,
+    "good_pass_rate": 0.8947368421052632,
+    "false_pass_rate_defect": 0.016666666666666666
+  },
+  "quant_quality": {
+    "image_auroc": 0.9798245614035088,
+    "good_pass_rate": 0.0,
+    "false_pass_rate_defect": 0.0
+  },
+  "score_mean_abs_delta": 0.07900794623773309,
+  "decision_disagreements": 18,
+  "rows": [
+    {
+      "image": "images/color/wood_000000_8e82209afc57.png",
+      "image_sha256": "ac20efe8969c48617174978d3455ac71d594bdd1b1f66542de7ccb782bb0484b",
+      "label": 1,
+      "float_topk": 0.5863298177719116,
+      "quant_topk": 0.6460145711898804,
+      "patch_mean_abs_delta": 0.007419879082590342,
+      "patch_max_abs_delta": 0.24381396174430847
+    },
+    {
+      "image": "images/color/wood_000001_c8188ba3a871.png",
+      "image_sha256": "c6d00a873e52217671564b59fcd2a356533e37d1835de309d85cb79cb8011c24",
+      "label": 1,
+      "float_topk": 0.6151973009109497,
+      "quant_topk": 0.6723601818084717,
+      "patch_mean_abs_delta": 0.007609183434396982,
+      "patch_max_abs_delta": 0.2430405467748642
+    },
+    {
+      "image": "images/color/wood_000002_6b35563800d2.png",
+      "image_sha256": "3a0eabdbc2b69ae9517307d8de4aa0e7d5cd552ab8747ca3aeb69e719061f31d",
+      "label": 1,
+      "float_topk": 0.5630329847335815,
+      "quant_topk": 0.6510277986526489,
+      "patch_mean_abs_delta": 0.007157044485211372,
+      "patch_max_abs_delta": 0.24149733781814575
+    },
+    {
+      "image": "images/color/wood_000003_f2591cd82cc5.png",
+      "image_sha256": "a4ff97f0a6e6769bcf473785d3762feb909bd5525072e9541cfb0a377687ef95",
+      "label": 1,
+      "float_topk": 0.5975708961486816,
+      "quant_topk": 0.6309857368469238,
+      "patch_mean_abs_delta": 0.007420687470585108,
+      "patch_max_abs_delta": 0.23920024931430817
+    },
+    {
+      "image": "images/color/wood_000004_b7bd7fe86d1a.png",
+      "image_sha256": "7d2302d107fea860c000de9c9c2248be65124bc9fdf814abb62b5499e84f7fef",
+      "label": 1,
+      "float_topk": 0.5884019136428833,
+      "quant_topk": 0.6441282629966736,
+      "patch_mean_abs_delta": 0.0074053313583135605,
+      "patch_max_abs_delta": 0.24881106615066528
+    },
+    {
+      "image": "images/color/wood_000005_707c91e4501b.png",
+      "image_sha256": "54c94cee5896ff20f62b54b25cf3da4b786ffbf59e48843834f4d78b17fbbebe",
+      "label": 1,
+      "float_topk": 0.6312053203582764,
+      "quant_topk": 0.6919423341751099,
+      "patch_mean_abs_delta": 0.007418027613312006,
+      "patch_max_abs_delta": 0.241491436958313
+    },
+    {
+      "image": "images/color/wood_000006_c3c2aec7bf48.png",
+      "image_sha256": "3a9a63f96a6a94bef0d3c9c11fce0c25aef676558cf5676fbee213ee9f279e80",
+      "label": 1,
+      "float_topk": 0.6391999125480652,
+      "quant_topk": 0.6706218719482422,
+      "patch_mean_abs_delta": 0.007594616152346134,
+      "patch_max_abs_delta": 0.24870450794696808
+    },
+    {
+      "image": "images/color/wood_000007_7a80465c6673.png",
+      "image_sha256": "6a86e3a4b2a17a692b12e009152101a452c013d1b6b3e734d5b2b24e1d557f21",
+      "label": 1,
+      "float_topk": 0.5983509421348572,
+      "quant_topk": 0.6563118696212769,
+      "patch_mean_abs_delta": 0.007735441438853741,
+      "patch_max_abs_delta": 0.24666954576969147
+    },
+    {
+      "image": "images/combined/wood_000058_4a9ffd9efad4.png",
+      "image_sha256": "3f43ba72504d6c44467f9fe1f34f8d887588f251e06885a2e60772a993bf3fd3",
+      "label": 1,
+      "float_topk": 0.6284512281417847,
+      "quant_topk": 0.6557278633117676,
+      "patch_mean_abs_delta": 0.007791947573423386,
+      "patch_max_abs_delta": 0.24516840279102325
+    },
+    {
+      "image": "images/combined/wood_000059_8fabeeb42766.png",
+      "image_sha256": "1b4b601be209c23014dde789642c98c6b18d32059fd22774eb17f06e16fba6b0",
+      "label": 1,
+      "float_topk": 0.6486659049987793,
+      "quant_topk": 0.7033039331436157,
+      "patch_mean_abs_delta": 0.007625279948115349,
+      "patch_max_abs_delta": 0.24111676216125488
+    },
+    {
+      "image": "images/combined/wood_000060_6cbd7025619b.png",
+      "image_sha256": "d3916888677bb05d665dd39256d4354dcb3ac094918473a071a0d3f72c1d3f1f",
+      "label": 1,
+      "float_topk": 0.6256383061408997,
+      "quant_topk": 0.6726720333099365,
+      "patch_mean_abs_delta": 0.007182270288467407,
+      "patch_max_abs_delta": 0.23586098849773407
+    },
+    {
+      "image": "images/combined/wood_000061_55c9f7fed398.png",
+      "image_sha256": "fcd837d94720c52c0a1ed685280f7423f618306758f263f9bc2cc60b0ab6b0f8",
+      "label": 1,
+      "float_topk": 0.68620765209198,
+      "quant_topk": 0.715008556842804,
+      "patch_mean_abs_delta": 0.00740652484819293,
+      "patch_max_abs_delta": 0.23415903747081757
+    },
+    {
+      "image": "images/combined/wood_000062_9a376570d650.png",
+      "image_sha256": "175ef91a60546ee681c02250a1c8a9b08216bdec5d43595a0a987a89998a9b85",
+      "label": 1,
+      "float_topk": 0.6657503247261047,
+      "quant_topk": 0.6978470683097839,
+      "patch_mean_abs_delta": 0.007604502607136965,
+      "patch_max_abs_delta": 0.25265222787857056
+    },
+    {
+      "image": "images/combined/wood_000063_a91d55d930bb.png",
+      "image_sha256": "50d186f559792ad7d1377a8a6f4629427990478517834b06bafc6e2b4288613d",
+      "label": 1,
+      "float_topk": 0.6155935525894165,
+      "quant_topk": 0.6954946517944336,
+      "patch_mean_abs_delta": 0.007139765657484531,
+      "patch_max_abs_delta": 0.24349376559257507
+    },
+    {
+      "image": "images/combined/wood_000064_c872750ff2d9.png",
+      "image_sha256": "18beb8062c552ddb40c75691c432bd240e50377b0124570533a9ed44e00efeeb",
+      "label": 1,
+      "float_topk": 0.6662592887878418,
+      "quant_topk": 0.6801803708076477,
+      "patch_mean_abs_delta": 0.007456883322447538,
+      "patch_max_abs_delta": 0.24494072794914246
+    },
+    {
+      "image": "images/combined/wood_000065_570bdb3d8049.png",
+      "image_sha256": "215d14c804812736ddce7a160d4ea59b82559cdef36422207ba7d5c3bad06d57",
+      "label": 1,
+      "float_topk": 0.6628843545913696,
+      "quant_topk": 0.7024734020233154,
+      "patch_mean_abs_delta": 0.007395795546472073,
+      "patch_max_abs_delta": 0.253444641828537
+    },
+    {
+      "image": "images/combined/wood_000066_7400019fc647.png",
+      "image_sha256": "a884ad98798bd8e9a8df4c871b268392f5a0764dc81de794fd944036f561bfa3",
+      "label": 1,
+      "float_topk": 0.6675539016723633,
+      "quant_topk": 0.7145670652389526,
+      "patch_mean_abs_delta": 0.007050445303320885,
+      "patch_max_abs_delta": 0.23486828804016113
+    },
+    {
+      "image": "images/combined/wood_000067_9f9b98965dd5.png",
+      "image_sha256": "1308265adf9a9122e7522a1d1ae0fc0a84ecbb8c329454099a13546903627c5f",
+      "label": 1,
+      "float_topk": 0.6736149787902832,
+      "quant_topk": 0.71136075258255,
+      "patch_mean_abs_delta": 0.007630790118128061,
+      "patch_max_abs_delta": 0.2375023365020752
+    },
+    {
+      "image": "images/combined/wood_000068_a36bbb58e620.png",
+      "image_sha256": "3db14b46c99382844e4a28ffffed13502f9869d6c995099f09beaa539539fe82",
+      "label": 1,
+      "float_topk": 0.6442235708236694,
+      "quant_topk": 0.6933398842811584,
+      "patch_mean_abs_delta": 0.007487907074391842,
+      "patch_max_abs_delta": 0.241102933883667
+    },
+    {
+      "image": "images/good/wood_000039_eb8e9a0df4d9.png",
+      "image_sha256": "e2c4fc7a80356d216240e401ee93606d80d39203d05362ff039f81f501dea68c",
+      "label": 0,
+      "float_topk": 0.39545464515686035,
+      "quant_topk": 0.5627894997596741,
+      "patch_mean_abs_delta": 0.00766059011220932,
+      "patch_max_abs_delta": 0.2391684651374817
+    },
+    {
+      "image": "images/good/wood_000040_e1401e118408.png",
+      "image_sha256": "b7f0cd386bb94e24e8c759a388ca292bddb5fc585f98faea45d8d1e02d51cd9b",
+      "label": 0,
+      "float_topk": 0.4799290895462036,
+      "quant_topk": 0.5946513414382935,
+      "patch_mean_abs_delta": 0.00745384069159627,
+      "patch_max_abs_delta": 0.23976676166057587
+    },
+    {
+      "image": "images/good/wood_000041_d0062b744fcb.png",
+      "image_sha256": "9cae7d8c2537847910ffdf55347f126a599ea5eac78ade55dd67170e5d925f58",
+      "label": 0,
+      "float_topk": 0.5022985339164734,
+      "quant_topk": 0.5888370275497437,
+      "patch_mean_abs_delta": 0.0073781562969088554,
+      "patch_max_abs_delta": 0.24120134115219116
+    },
+    {
+      "image": "images/good/wood_000042_9521bf6d2250.png",
+      "image_sha256": "0d8c91ba239e21d1ea93eb60fdbf6fa5769d0bcfcaa701d961045e2f115e3e62",
+      "label": 0,
+      "float_topk": 0.40234649181365967,
+      "quant_topk": 0.562118649482727,
+      "patch_mean_abs_delta": 0.007677804678678513,
+      "patch_max_abs_delta": 0.23911049962043762
+    },
+    {
+      "image": "images/good/wood_000043_337aca785a3a.png",
+      "image_sha256": "7b5bc98779b0f529ac7a7efe8d1fbacbdd6e8f37669f4cd7087429698ea08b44",
+      "label": 0,
+      "float_topk": 0.43670910596847534,
+      "quant_topk": 0.5720466375350952,
+      "patch_mean_abs_delta": 0.007544958032667637,
+      "patch_max_abs_delta": 0.24169191718101501
+    },
+    {
+      "image": "images/good/wood_000044_936cc9617451.png",
+      "image_sha256": "d60490f60fe2aa49bbe3e2a7faa911bea8a4dc5bb4500f5f3bfa697b59d815ce",
+      "label": 0,
+      "float_topk": 0.4185140132904053,
+      "quant_topk": 0.5585269927978516,
+      "patch_mean_abs_delta": 0.007577619515359402,
+      "patch_max_abs_delta": 0.23845815658569336
+    },
+    {
+      "image": "images/good/wood_000045_ff68223a235f.png",
+      "image_sha256": "426b80f08b992bf81e298a624b6c36c05d079cdf057a2e1e2be3c816b0e04c4d",
+      "label": 0,
+      "float_topk": 0.4258931577205658,
+      "quant_topk": 0.5653308629989624,
+      "patch_mean_abs_delta": 0.0075644077733159065,
+      "patch_max_abs_delta": 0.24640066921710968
+    },
+    {
+      "image": "images/good/wood_000046_9b7a7c3af499.png",
+      "image_sha256": "ce24e41f5ec85ff909ca7f4e26798dc84c50595a50e6caf0e8f32ab6aa56e3ef",
+      "label": 0,
+      "float_topk": 0.4507882595062256,
+      "quant_topk": 0.5729632377624512,
+      "patch_mean_abs_delta": 0.007415933068841696,
+      "patch_max_abs_delta": 0.23912401497364044
+    },
+    {
+      "image": "images/good/wood_000047_caf901d348bb.png",
+      "image_sha256": "4684dea52f6c7ae0ce492e3047bb7a0dcc6ed7041add519f3af934b24707e975",
+      "label": 0,
+      "float_topk": 0.44416165351867676,
+      "quant_topk": 0.5666160583496094,
+      "patch_mean_abs_delta": 0.0077840122394263744,
+      "patch_max_abs_delta": 0.24546515941619873
+    },
+    {
+      "image": "images/good/wood_000048_b2f304a5011b.png",
+      "image_sha256": "4cbcb4046e762bed32c006d9b52e4c9b84fc4ba416165c69f0ba92c03203dea3",
+      "label": 0,
+      "float_topk": 0.3941168785095215,
+      "quant_topk": 0.5710959434509277,
+      "patch_mean_abs_delta": 0.007654156070202589,
+      "patch_max_abs_delta": 0.23973074555397034
+    },
+    {
+      "image": "images/good/wood_000049_3ae6235d08ec.png",
+      "image_sha256": "1c99e22de368b014b844a07ce296692b1150252da61f0b0212d1dd4f0807bda5",
+      "label": 0,
+      "float_topk": 0.3967587649822235,
+      "quant_topk": 0.5637649297714233,
+      "patch_mean_abs_delta": 0.007675582077354193,
+      "patch_max_abs_delta": 0.2390880286693573
+    },
+    {
+      "image": "images/good/wood_000050_5651f0d7acf6.png",
+      "image_sha256": "fc1e27310766d40e16746a7a3fa0515271489550a09ee0e03d5e8e1eda826f9e",
+      "label": 0,
+      "float_topk": 0.4276304244995117,
+      "quant_topk": 0.5668890476226807,
+      "patch_mean_abs_delta": 0.007794066332280636,
+      "patch_max_abs_delta": 0.24771642684936523
+    },
+    {
+      "image": "images/good/wood_000051_9fe9cfd5df80.png",
+      "image_sha256": "3f071c7c2c7cf01867336c27db2ede4fb0bfc818b7f25b7ea1e20365062199d9",
+      "label": 0,
+      "float_topk": 0.47648143768310547,
+      "quant_topk": 0.5981051325798035,
+      "patch_mean_abs_delta": 0.008061393164098263,
+      "patch_max_abs_delta": 0.24307101964950562
+    },
+    {
+      "image": "images/good/wood_000052_2988cbeaf439.png",
+      "image_sha256": "cccb202573ca36e51ab696da14caf574a0d6d87f970b80c58a8b32036b377b62",
+      "label": 0,
+      "float_topk": 0.4199560880661011,
+      "quant_topk": 0.569637656211853,
+      "patch_mean_abs_delta": 0.007854393683373928,
+      "patch_max_abs_delta": 0.2437877357006073
+    },
+    {
+      "image": "images/good/wood_000053_011ec80f864e.png",
+      "image_sha256": "9ba97759dfb35d7b54a9469cbc1efac9c354eba91941eacac5d7b0c3828fe05c",
+      "label": 0,
+      "float_topk": 0.42705005407333374,
+      "quant_topk": 0.5628719925880432,
+      "patch_mean_abs_delta": 0.007741003762930632,
+      "patch_max_abs_delta": 0.24304965138435364
+    },
+    {
+      "image": "images/good/wood_000054_847a8c35ba8c.png",
+      "image_sha256": "c71c4d4ea76a3c0fc9435ca9ba55d1056c0ec80871e9bc2267ef5b8eab11bf9b",
+      "label": 0,
+      "float_topk": 0.40369701385498047,
+      "quant_topk": 0.5587713718414307,
+      "patch_mean_abs_delta": 0.007724354974925518,
+      "patch_max_abs_delta": 0.23921358585357666
+    },
+    {
+      "image": "images/good/wood_000055_b6ad4a972652.png",
+      "image_sha256": "ff32ed3da54ee9c85fb129e4f017426e96edfc5231d91a4629ababfdcab5d7e4",
+      "label": 0,
+      "float_topk": 0.4498121440410614,
+      "quant_topk": 0.5693497657775879,
+      "patch_mean_abs_delta": 0.007838647812604904,
+      "patch_max_abs_delta": 0.24459625780582428
+    },
+    {
+      "image": "images/good/wood_000056_9739fec62833.png",
+      "image_sha256": "c519ef31dd50cf344681644a6dadd81132fe5cdcb0bd5ba23e5f9e7d5a380c07",
+      "label": 0,
+      "float_topk": 0.49883198738098145,
+      "quant_topk": 0.6065332889556885,
+      "patch_mean_abs_delta": 0.007810662500560284,
+      "patch_max_abs_delta": 0.24321384727954865
+    },
+    {
+      "image": "images/good/wood_000057_5e22cb40761d.png",
+      "image_sha256": "58f7e523e4248eed7f3f7f42360352c9493f1bffd8402529f2ee824a4727e09c",
+      "label": 0,
+      "float_topk": 0.45223134756088257,
+      "quant_topk": 0.5824554562568665,
+      "patch_mean_abs_delta": 0.007455794140696526,
+      "patch_max_abs_delta": 0.23617896437644958
+    },
+    {
+      "image": "images/hole/wood_000069_753b5d89af14.png",
+      "image_sha256": "a135a54038cafb1f2932d4c17144004b9e9731ac30883612f9f0f01b77f4aa25",
+      "label": 1,
+      "float_topk": 0.6319610476493835,
+      "quant_topk": 0.6622254848480225,
+      "patch_mean_abs_delta": 0.007148982025682926,
+      "patch_max_abs_delta": 0.2416054606437683
+    },
+    {
+      "image": "images/hole/wood_000070_2fdb32cd689d.png",
+      "image_sha256": "0d3b8e8627eb81e2e6ff0c0553583a4c77e6c8adfb5c2aa227ed907efbdc64f8",
+      "label": 1,
+      "float_topk": 0.6222495436668396,
+      "quant_topk": 0.6676068305969238,
+      "patch_mean_abs_delta": 0.007387902587652206,
+      "patch_max_abs_delta": 0.24002397060394287
+    },
+    {
+      "image": "images/hole/wood_000071_20dbe577e415.png",
+      "image_sha256": "3a53711f3f8a5d177bd39a50f5327cbd69f4825dd9008bbb898aeccde2d121e6",
+      "label": 1,
+      "float_topk": 0.6341617107391357,
+      "quant_topk": 0.6937499046325684,
+      "patch_mean_abs_delta": 0.0071983952075243,
+      "patch_max_abs_delta": 0.23842082917690277
+    },
+    {
+      "image": "images/hole/wood_000072_5420a60ab409.png",
+      "image_sha256": "41aa340b61213beab1b7af3e6818d9168b8bd6cfcf370319b2a1df2f18001779",
+      "label": 1,
+      "float_topk": 0.6929260492324829,
+      "quant_topk": 0.725773811340332,
+      "patch_mean_abs_delta": 0.007464117836207151,
+      "patch_max_abs_delta": 0.23895758390426636
+    },
+    {
+      "image": "images/hole/wood_000073_72c08efac6df.png",
+      "image_sha256": "634cf6711cdb4166c31f35f682066701d7007c8fb21540f050b5399f0b624ef5",
+      "label": 1,
+      "float_topk": 0.5910539031028748,
+      "quant_topk": 0.6380724906921387,
+      "patch_mean_abs_delta": 0.007427713368088007,
+      "patch_max_abs_delta": 0.2388148158788681
+    },
+    {
+      "image": "images/hole/wood_000074_478a5d7d4f74.png",
+      "image_sha256": "4c1bdecadd16c596d13879cbbfd0dba144261f11e8076cdc000dc54eae119b1b",
+      "label": 1,
+      "float_topk": 0.4845532178878784,
+      "quant_topk": 0.5695934891700745,
+      "patch_mean_abs_delta": 0.007441581692546606,
+      "patch_max_abs_delta": 0.2416345179080963
+    },
+    {
+      "image": "images/hole/wood_000075_404ba092ff4c.png",
+      "image_sha256": "5797164a4e26f6dfd216a1f1a802be85839bea0246926ac966af7381ccd0baca",
+      "label": 1,
+      "float_topk": 0.5799071788787842,
+      "quant_topk": 0.6371498703956604,
+      "patch_mean_abs_delta": 0.007292839232832193,
+      "patch_max_abs_delta": 0.2423197329044342
+    },
+    {
+      "image": "images/hole/wood_000076_f3810af5bd11.png",
+      "image_sha256": "6410a2920cb7dffb1d755dfead21ce08243e3676d9382a3778d9e39b1cba9f60",
+      "label": 1,
+      "float_topk": 0.5392091870307922,
+      "quant_topk": 0.6069892048835754,
+      "patch_mean_abs_delta": 0.007011163979768753,
+      "patch_max_abs_delta": 0.24500373005867004
+    },
+    {
+      "image": "images/hole/wood_000077_34bbfebfc88c.png",
+      "image_sha256": "e0a10dafa226b6d98e44eded1641f256003ef285fedcea4d9af27bb8c1369aba",
+      "label": 1,
+      "float_topk": 0.6193976402282715,
+      "quant_topk": 0.6680641174316406,
+      "patch_mean_abs_delta": 0.007403097115457058,
+      "patch_max_abs_delta": 0.23691603541374207
+    },
+    {
+      "image": "images/hole/wood_000078_10b0a0f6a362.png",
+      "image_sha256": "fdfff4b235ebccf39fdaa5045966cdd231d88c46941eeacb3cbe67b22766d3cb",
+      "label": 1,
+      "float_topk": 0.641103982925415,
+      "quant_topk": 0.6836933493614197,
+      "patch_mean_abs_delta": 0.007521506864577532,
+      "patch_max_abs_delta": 0.24034632742404938
+    },
+    {
+      "image": "images/liquid/wood_000008_d0298910998e.png",
+      "image_sha256": "9438022d7f464c51bea7716670f651aec1846fe141214be011559218cde388ab",
+      "label": 1,
+      "float_topk": 0.5912020206451416,
+      "quant_topk": 0.6570451259613037,
+      "patch_mean_abs_delta": 0.00803824607282877,
+      "patch_max_abs_delta": 0.24459877610206604
+    },
+    {
+      "image": "images/liquid/wood_000009_4081f92240af.png",
+      "image_sha256": "dd6574f6ba04060923070352d22ee32e6e37792bc4915d91c41c1f52dcdace17",
+      "label": 1,
+      "float_topk": 0.5848516225814819,
+      "quant_topk": 0.6624064445495605,
+      "patch_mean_abs_delta": 0.0074191889725625515,
+      "patch_max_abs_delta": 0.2408471703529358
+    },
+    {
+      "image": "images/liquid/wood_000010_46aa2bc28676.png",
+      "image_sha256": "d4a0ab81670bc7e20f1868949a9229c646747d7dfad2b3f5d3a7ac2682de133d",
+      "label": 1,
+      "float_topk": 0.636197566986084,
+      "quant_topk": 0.6949079036712646,
+      "patch_mean_abs_delta": 0.007515559438616037,
+      "patch_max_abs_delta": 0.23581910133361816
+    },
+    {
+      "image": "images/liquid/wood_000011_1aa95e26ff30.png",
+      "image_sha256": "d13c71410f47c44729a84a6afacf30823f5080a9e50c3b00f6cb26aa8662fb26",
+      "label": 1,
+      "float_topk": 0.5818425416946411,
+      "quant_topk": 0.6668591499328613,
+      "patch_mean_abs_delta": 0.007738329935818911,
+      "patch_max_abs_delta": 0.23746441304683685
+    },
+    {
+      "image": "images/liquid/wood_000012_59c0fc011a43.png",
+      "image_sha256": "66b2e9d3d7d7af96c87a2d5c59777d8379dc2e9f51a3a59110f686225a576728",
+      "label": 1,
+      "float_topk": 0.6033616065979004,
+      "quant_topk": 0.6710857152938843,
+      "patch_mean_abs_delta": 0.007460624910891056,
+      "patch_max_abs_delta": 0.24863101541996002
+    },
+    {
+      "image": "images/liquid/wood_000013_8bc73fb7d3d0.png",
+      "image_sha256": "072a66a1c7a86818e439e6a772b77df607314d9fd7904060ea934095b5333c23",
+      "label": 1,
+      "float_topk": 0.5669882297515869,
+      "quant_topk": 0.6433212757110596,
+      "patch_mean_abs_delta": 0.007718494161963463,
+      "patch_max_abs_delta": 0.24008557200431824
+    },
+    {
+      "image": "images/liquid/wood_000014_d1dfc2c9c495.png",
+      "image_sha256": "4baf634d072caf4c44f22dfea0ba6e3a388bfe52b8564ed152d693c2e12d7fc0",
+      "label": 1,
+      "float_topk": 0.5686197280883789,
+      "quant_topk": 0.6478588581085205,
+      "patch_mean_abs_delta": 0.007528086192905903,
+      "patch_max_abs_delta": 0.23915545642375946
+    },
+    {
+      "image": "images/liquid/wood_000015_6c592dfff74e.png",
+      "image_sha256": "8cc506683b6aa3738cdb6253336f678d35b1e28eca5948238be60d922ffb16d4",
+      "label": 1,
+      "float_topk": 0.5330349206924438,
+      "quant_topk": 0.6274755597114563,
+      "patch_mean_abs_delta": 0.007666250690817833,
+      "patch_max_abs_delta": 0.24146196246147156
+    },
+    {
+      "image": "images/liquid/wood_000016_417c68e10553.png",
+      "image_sha256": "5a6cdf3e2ceccf7dfe9b8e557422fc83d625d3f82579a3b9207d06d3b8f31d61",
+      "label": 1,
+      "float_topk": 0.6421101093292236,
+      "quant_topk": 0.7061136960983276,
+      "patch_mean_abs_delta": 0.00761099997907877,
+      "patch_max_abs_delta": 0.2395935356616974
+    },
+    {
+      "image": "images/liquid/wood_000017_ba5f1bfe1a03.png",
+      "image_sha256": "4085d9b4cd46d89b7b1eef75df28e88167e328123c373601af93d3fd2671afe8",
+      "label": 1,
+      "float_topk": 0.6110916137695312,
+      "quant_topk": 0.6725417375564575,
+      "patch_mean_abs_delta": 0.007564393803477287,
+      "patch_max_abs_delta": 0.2369082272052765
+    },
+    {
+      "image": "images/scratch/wood_000018_1bdec26d16c3.png",
+      "image_sha256": "c5f0ac1e889a88cbe810c84d3ce5a1bed7f395c9a40a18f0a6facb8e58a3a33a",
+      "label": 1,
+      "float_topk": 0.5934977531433105,
+      "quant_topk": 0.661522388458252,
+      "patch_mean_abs_delta": 0.007342493627220392,
+      "patch_max_abs_delta": 0.2344990074634552
+    },
+    {
+      "image": "images/scratch/wood_000019_9ae8f084da06.png",
+      "image_sha256": "0d05547a08017aebcc6aa4bc727d57ee6e2df655ec7c4bd917fcb5f74ad4301c",
+      "label": 1,
+      "float_topk": 0.59644615650177,
+      "quant_topk": 0.6659888625144958,
+      "patch_mean_abs_delta": 0.007753572426736355,
+      "patch_max_abs_delta": 0.242918461561203
+    },
+    {
+      "image": "images/scratch/wood_000020_412a0d2340de.png",
+      "image_sha256": "53349e3bfaf913d5cc919bb163f021ff509aca9d1918d6b2a67968c0a0af6017",
+      "label": 1,
+      "float_topk": 0.591360330581665,
+      "quant_topk": 0.6559534072875977,
+      "patch_mean_abs_delta": 0.0074734752997756,
+      "patch_max_abs_delta": 0.2385675460100174
+    },
+    {
+      "image": "images/scratch/wood_000021_782935105192.png",
+      "image_sha256": "f1fcf839d474a6afde29637253c289d4badd14b804bb620797f265607341308d",
+      "label": 1,
+      "float_topk": 0.6114771366119385,
+      "quant_topk": 0.6842817068099976,
+      "patch_mean_abs_delta": 0.007314128335565329,
+      "patch_max_abs_delta": 0.23898223042488098
+    },
+    {
+      "image": "images/scratch/wood_000022_34ac9e8ef096.png",
+      "image_sha256": "043b51f216eac8977aaa54f6057b1a1c98701f6cac58d299ecd5b0babe7cd3c7",
+      "label": 1,
+      "float_topk": 0.6673381328582764,
+      "quant_topk": 0.711397647857666,
+      "patch_mean_abs_delta": 0.007574248593300581,
+      "patch_max_abs_delta": 0.24366018176078796
+    },
+    {
+      "image": "images/scratch/wood_000023_63722fbe72cf.png",
+      "image_sha256": "971758f4238ab64aeadb2ab25327c19e3a9473d60f6561bc0e125228c642c2db",
+      "label": 1,
+      "float_topk": 0.4567207098007202,
+      "quant_topk": 0.5717034339904785,
+      "patch_mean_abs_delta": 0.007747889496386051,
+      "patch_max_abs_delta": 0.24048730731010437
+    },
+    {
+      "image": "images/scratch/wood_000024_564b6fce4dd2.png",
+      "image_sha256": "d7d9ea83e6732f51f0cc82ca1c19491a3038bb68f907d764512daef6ae6ccf35",
+      "label": 1,
+      "float_topk": 0.49529901146888733,
+      "quant_topk": 0.5796675682067871,
+      "patch_mean_abs_delta": 0.007252032868564129,
+      "patch_max_abs_delta": 0.2424325942993164
+    },
+    {
+      "image": "images/scratch/wood_000025_da0040149bb6.png",
+      "image_sha256": "2415d018b9ddcb4b11fd452d6c870f883117b506fa38dbc7c8f798368fe4de15",
+      "label": 1,
+      "float_topk": 0.5506742000579834,
+      "quant_topk": 0.6343904137611389,
+      "patch_mean_abs_delta": 0.007137529086321592,
+      "patch_max_abs_delta": 0.23660725355148315
+    },
+    {
+      "image": "images/scratch/wood_000026_ae6a8453cd0e.png",
+      "image_sha256": "4eeaed2b087fb3085212a825887623c54f0ae3266c829ccfefaced59cf1924ed",
+      "label": 1,
+      "float_topk": 0.6168702840805054,
+      "quant_topk": 0.680863618850708,
+      "patch_mean_abs_delta": 0.007400495000183582,
+      "patch_max_abs_delta": 0.2380652129650116
+    },
+    {
+      "image": "images/scratch/wood_000027_fe5c10a665ab.png",
+      "image_sha256": "ea783f3c72a53678cf84de2f00f9d7f6a14f68a1f2a5f05ffedc65c2fa5637b1",
+      "label": 1,
+      "float_topk": 0.5922331213951111,
+      "quant_topk": 0.6665551662445068,
+      "patch_mean_abs_delta": 0.007148382719606161,
+      "patch_max_abs_delta": 0.23938533663749695
+    },
+    {
+      "image": "images/scratch/wood_000028_1d1689c7a484.png",
+      "image_sha256": "55b38b9ca86777ebd0fcd6827c062955039ac0f5df8a3cc0f977a1381d5d4c45",
+      "label": 1,
+      "float_topk": 0.5925666093826294,
+      "quant_topk": 0.6583472490310669,
+      "patch_mean_abs_delta": 0.0073922849260270596,
+      "patch_max_abs_delta": 0.24338936805725098
+    },
+    {
+      "image": "images/scratch/wood_000029_5181077b6b84.png",
+      "image_sha256": "26bec2a87b257214f5349ed313d01f306dff619df4388d273103bc6676bacc1d",
+      "label": 1,
+      "float_topk": 0.5620562434196472,
+      "quant_topk": 0.6548587083816528,
+      "patch_mean_abs_delta": 0.007214642595499754,
+      "patch_max_abs_delta": 0.2370530217885971
+    },
+    {
+      "image": "images/scratch/wood_000030_0f7967b2814f.png",
+      "image_sha256": "662122e16849d8122df8fef05c42d744ef8e98522541cc2e7685d3a58601bb29",
+      "label": 1,
+      "float_topk": 0.604813814163208,
+      "quant_topk": 0.6749303936958313,
+      "patch_mean_abs_delta": 0.007428861688822508,
+      "patch_max_abs_delta": 0.2346082478761673
+    },
+    {
+      "image": "images/scratch/wood_000031_68728524f59b.png",
+      "image_sha256": "737c2beb45958996e284b5cb70ac58453abfd026ee43b0b9e049664850799beb",
+      "label": 1,
+      "float_topk": 0.6105636358261108,
+      "quant_topk": 0.6644898653030396,
+      "patch_mean_abs_delta": 0.007091316394507885,
+      "patch_max_abs_delta": 0.2369018793106079
+    },
+    {
+      "image": "images/scratch/wood_000032_9854d4d479f9.png",
+      "image_sha256": "2ec5d2107cc6b8c30315d71b557543ed7ab296335ed794342f0a1c4c453cefcb",
+      "label": 1,
+      "float_topk": 0.5626437664031982,
+      "quant_topk": 0.6442312598228455,
+      "patch_mean_abs_delta": 0.007124281954020262,
+      "patch_max_abs_delta": 0.23494166135787964
+    },
+    {
+      "image": "images/scratch/wood_000033_de0fba315204.png",
+      "image_sha256": "8196dfeb0e586a1682dfdd7bf4f3fab1fb3e0906b18998213872f7f12ce39724",
+      "label": 1,
+      "float_topk": 0.506782591342926,
+      "quant_topk": 0.5954421758651733,
+      "patch_mean_abs_delta": 0.007664330303668976,
+      "patch_max_abs_delta": 0.23717425763607025
+    },
+    {
+      "image": "images/scratch/wood_000034_f79d8aac455e.png",
+      "image_sha256": "d70c0c042ad1853914d689b24ce63e2db0dfd1ed30252ab1364af1606d8bee47",
+      "label": 1,
+      "float_topk": 0.6757029294967651,
+      "quant_topk": 0.7168203592300415,
+      "patch_mean_abs_delta": 0.007774700876325369,
+      "patch_max_abs_delta": 0.24181526899337769
+    },
+    {
+      "image": "images/scratch/wood_000035_8d5d9cbd12eb.png",
+      "image_sha256": "fa2fd0d6e3def3424c6e85668f408275473533b80a232da1b9c4ac40b65fcad9",
+      "label": 1,
+      "float_topk": 0.5971966981887817,
+      "quant_topk": 0.6662459373474121,
+      "patch_mean_abs_delta": 0.007464661728590727,
+      "patch_max_abs_delta": 0.24301986396312714
+    },
+    {
+      "image": "images/scratch/wood_000036_79f344f51b06.png",
+      "image_sha256": "198847870c0058988adb54957443e24ecd8e57ceab704e663dbc0bf315ac43da",
+      "label": 1,
+      "float_topk": 0.602623701095581,
+      "quant_topk": 0.680395245552063,
+      "patch_mean_abs_delta": 0.0074633327312767506,
+      "patch_max_abs_delta": 0.24015428125858307
+    },
+    {
+      "image": "images/scratch/wood_000037_2a585141c9d8.png",
+      "image_sha256": "8f3ada6757022471b051d245b4f7f861104077dd385f02023a883636a5275abb",
+      "label": 1,
+      "float_topk": 0.6167463064193726,
+      "quant_topk": 0.675835371017456,
+      "patch_mean_abs_delta": 0.007054456975311041,
+      "patch_max_abs_delta": 0.2363857924938202
+    },
+    {
+      "image": "images/scratch/wood_000038_f3f24d4cb20e.png",
+      "image_sha256": "cfff3e2b31ffdf05ec1d56f9f499e05371a247e71b64389f5dfbbe398a8b4d3b",
+      "label": 1,
+      "float_topk": 0.6000285148620605,
+      "quant_topk": 0.6627081632614136,
+      "patch_mean_abs_delta": 0.00761443329975009,
+      "patch_max_abs_delta": 0.24235433340072632
+    }
+  ]
+}
